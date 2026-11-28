@@ -9,7 +9,7 @@ Alles läuft mit `make entities`.
 
 - **Telefonbuch:** alle Einträge ≤ 1914 mit Gemeinde (Ort `hoch` oder `mittel`, M1), Art
   `person` oder `firma`: 1 023 615 Einträge mit den Adressbüchern zusammen (Stand 20.11.2026).
-- **Adressbuch:** alle Einträge der Bände von Aarau (1867–1913), Baden (1900, 1910), Basel (1862),
+- **Adressbuch:** alle Einträge der Bände von Aarau (1867–1913), Baden (1900, 1910), Basel (1862–1874),
   Bern (1883, 1900), Lausanne (1896, 1907) und Zürich (1867–1914).
 
 Gebündelt wird je **Gemeinde 1914** und **Namensschlüssel** (Personen: Familienname,
@@ -62,13 +62,13 @@ gleich, solange dieser Eintrag zur Einheit gehört; bei geänderten Regeln kann 
 
 | | Anzahl |
 |---|---|
-| Einträge | 1 725 242 |
-| Einheiten | 603 724 (Personen 544 431, Firmen und Ämter 59 293) |
-| Einheiten mit mehr als einem Eintrag | 284 582 (mit 1 406 100 Einträgen) |
-| über mindestens 10 Jahre belegt | 38 223 |
-| im Telefon- und im Adressbuch | 16 371 |
+| Einträge | 1 774 090 |
+| Einheiten | 629 366 (Personen 568 962, Firmen und Ämter 60 404) |
+| Einheiten mit mehr als einem Eintrag | 293 081 (mit 1 437 805 Einträgen) |
+| über mindestens 10 Jahre belegt | 39 563 |
+| im Telefon- und im Adressbuch | 16 859 |
 
-Stand 27.11.2026, 19:10 MEZ (`data/norm/cluster_stats.json`), mit Bern 1864 (7 088 Einträge, Fraktur, Gemini; adressbuecher-bern 69bd7da; davor 1 718 154 Einträge und 602 576 Einheiten), nach der Berichtigung der Berner Fraktur-Bände (adressbuecher-bern 4e11d4d: tz-Ligatur und Z-Rubriken; Einträge gleich, davor 602 589 Einheiten), mit Aarau 1901 und 1913 (12 526 Einträge, adressbuecher-aarau 151689f; davor 1 705 701 Einträge und 597 654 Einheiten), nach den neuen Regeln in Zürich (adressbuecher-zuerich 1493f4a: Allianzname aus «— -Name», Firmen mit «&» ganz, Trennstrich im Beruf, Gewerbe-Verband im Berufsregister; Einträge gleich, davor 600 031 Einheiten), mit Bern 1867 (8 382 Einträge, Fraktur, Gemini; adressbuecher-bern d393c25; davor 1 697 319 Einträge und 598 904 Einheiten), mit Bern 1866, 1868, 1870, 1871, 1873, 1875, 1877 und 1879 (74 583 Einträge, Fraktur, Gemini; adressbuecher-bern f3711e7; dazu im Berufsregister 1862 68 Wirthschaften weniger; davor 1 622 804 Einträge und 575 229 Einheiten), mit Bern 1863 und 1865 (13 809 Einträge, Fraktur, Gemini; adressbuecher-bern f38b2c7; davor 1 608 995 Einträge und 570 381 Einheiten), mit Bern 1861 und 1862 (13 202 Einträge, Fraktur, Gemini; adressbuecher-bern d8fadda; davor 1 595 795 Einträge und 561 283 Einheiten), mit Zürich 1913 (80 039 Einträge, adressbuecher-zuerich 8396b7b; davor 1 515 778 Einträge und 550 624 Einheiten), mit Montreux bei Le Châtelard-Montreux (davor 1 511 686 Einträge und 549 188 Einheiten), nach der Neulesung der Bände 1 und 3 1911–1914 ([neulesung_13.md](neulesung_13.md); davor 1 488 236 Einträge und 568 645 Einheiten), mit Zürich 1911 (77 121 Einträge, adressbuecher-zuerich c3545ec; davor 1 411 128 Einträge und 558 776 Einheiten), mit Zürich 1902 (67 929 Einträge, adressbuecher-zuerich 144354d; davor 1 023 615 Einträge und 492 457 Einheiten), Zürich 1901 (74 787 Einträge, adressbuecher-zuerich 9db327f) und
+Stand 28.11.2026 (`data/norm/cluster_stats.json`), mit Basel 1865, 1868, 1870 und 1874 (48 811 Einträge, Fraktur, Gemini, tz-Ligatur berichtigt; dazu 89 neu erkannte Bewohner 1862; adressbuecher-basel 77f08f9; davor 1 725 242 Einträge und 603 724 Einheiten), mit Bern 1864 (7 088 Einträge, Fraktur, Gemini; adressbuecher-bern 69bd7da; davor 1 718 154 Einträge und 602 576 Einheiten), nach der Berichtigung der Berner Fraktur-Bände (adressbuecher-bern 4e11d4d: tz-Ligatur und Z-Rubriken; Einträge gleich, davor 602 589 Einheiten), mit Aarau 1901 und 1913 (12 526 Einträge, adressbuecher-aarau 151689f; davor 1 705 701 Einträge und 597 654 Einheiten), nach den neuen Regeln in Zürich (adressbuecher-zuerich 1493f4a: Allianzname aus «— -Name», Firmen mit «&» ganz, Trennstrich im Beruf, Gewerbe-Verband im Berufsregister; Einträge gleich, davor 600 031 Einheiten), mit Bern 1867 (8 382 Einträge, Fraktur, Gemini; adressbuecher-bern d393c25; davor 1 697 319 Einträge und 598 904 Einheiten), mit Bern 1866, 1868, 1870, 1871, 1873, 1875, 1877 und 1879 (74 583 Einträge, Fraktur, Gemini; adressbuecher-bern f3711e7; dazu im Berufsregister 1862 68 Wirthschaften weniger; davor 1 622 804 Einträge und 575 229 Einheiten), mit Bern 1863 und 1865 (13 809 Einträge, Fraktur, Gemini; adressbuecher-bern f38b2c7; davor 1 608 995 Einträge und 570 381 Einheiten), mit Bern 1861 und 1862 (13 202 Einträge, Fraktur, Gemini; adressbuecher-bern d8fadda; davor 1 595 795 Einträge und 561 283 Einheiten), mit Zürich 1913 (80 039 Einträge, adressbuecher-zuerich 8396b7b; davor 1 515 778 Einträge und 550 624 Einheiten), mit Montreux bei Le Châtelard-Montreux (davor 1 511 686 Einträge und 549 188 Einheiten), nach der Neulesung der Bände 1 und 3 1911–1914 ([neulesung_13.md](neulesung_13.md); davor 1 488 236 Einträge und 568 645 Einheiten), mit Zürich 1911 (77 121 Einträge, adressbuecher-zuerich c3545ec; davor 1 411 128 Einträge und 558 776 Einheiten), mit Zürich 1902 (67 929 Einträge, adressbuecher-zuerich 144354d; davor 1 023 615 Einträge und 492 457 Einheiten), Zürich 1901 (74 787 Einträge, adressbuecher-zuerich 9db327f) und
 nach der Neulesung von Band 2a 1911–1914 ([neulesung_2a.md](neulesung_2a.md)); dazu zählen rund 2 900 Einträge neu mit,
 deren Ortschaft jetzt eine Gemeinde hat (`data/ref/place_aliases.csv`). Die Neulesung allein: rund 4 000
 Einheiten weniger bei 3 500 Einträgen mehr (vorher 1 017 210 Einträge und 495 788 Einheiten), weil Einträge von
@@ -82,8 +82,8 @@ Rund 43 000 Einträge, deren Ort vorher `unsicher` war, zählen jetzt mit. Am Ab
 13 000 Einträge dazu (Ortschaften mit eindeutiger Gemeinde von 1914, Band 2c neu gelesen), und die
 Personen nahmen um rund 8 500 zu, Firmen und Ämter um 6 400 ab, weil die Namenszeilen besser zerlegt werden. Beim Abschluss von M3
 (10.11.2026, nur Aarau 1884–1899 und Basel 1862 als Adressbücher) waren es 523 913 Einträge,
-181 215 Einheiten und 466 Einheiten in beiden Quellen. Basel trägt weiterhin wenig bei: Dort gibt
-es nur den Band 1862, 19 Jahre vor dem ersten Telefonbuch.
+181 215 Einheiten und 466 Einheiten in beiden Quellen. Basel trug damals wenig bei: Es gab
+nur den Band 1862, 19 Jahre vor dem ersten Telefonbuch. Seit 28.11.2026 kommen 1865–1874 dazu (Stand oben).
 
 ## Messung
 

@@ -14,7 +14,7 @@ Klassen zu. Beides läuft im Pages-Workflow und mit `make site`.
 **Jahre:** Jede Karte und die Berufssuche haben einen Regler mit zwei Griffen: ein Jahr
 oder ein Bereich. **Quelle:** Die Karten «Berufe» und «Namen» lassen wählen, ob das
 Telefonbuch, das Adressbuch oder beide zählen; die Adressbücher decken nur Aarau
-(1884–1899) und Basel (1862). Die Karte «Wer bekam wann ein Telefon» zählt nur das
+(1867–1913) und Basel (1862–1874). Die Karte «Wer bekam wann ein Telefon» zählt nur das
 Telefonbuch.
 
 ## Die drei Karten (`#/karten`)

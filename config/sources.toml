@@ -42,7 +42,7 @@ files = [
 id = "basel"
 label = "Basel"
 repo = "thodel/adressbuecher-basel"
-commit = "00c3f8e33afdc0d0c82616532a24bae414d078f4"
+commit = "77f08f93898f82cdf87684904a8686674f75e2ea"
 site = "https://thodel.github.io/adressbuecher-basel/"
 authority = "data/csv/10_authority_links.csv"
 volumes = "data/csv/00_volumes.csv"
@@ -53,11 +53,17 @@ officeholders = "data/csv/30_authority_candidates.csv"
 zuzuege = "data/csv/60_zuzuege.csv"
 zuzuege_stats = "data/csv/60_zuzuege_stats.csv"
 # Digitalisate der Bände (Staatsarchiv Basel-Stadt, Digitaler Lesesaal)
-volume_urls = { "1862" = "https://dls.staatsarchiv.bs.ch/records/1225927" }
+volume_urls = { "1862" = "https://dls.staatsarchiv.bs.ch/records/1225927", "1865" = "https://dls.staatsarchiv.bs.ch/records/1225928", "1868" = "https://dls.staatsarchiv.bs.ch/records/1225929", "1870" = "https://dls.staatsarchiv.bs.ch/records/1225930", "1874" = "https://dls.staatsarchiv.bs.ch/records/1225931" }
 files = [
   { path = "data/csv/04_entries.csv",   kind = "einwohner" },
   { path = "data/csv/04_berufe.csv",    kind = "berufe" },
   { path = "data/csv/05_residents.csv", kind = "bewohner" },
+  # Fraktur-Bände 1865, 1868, 1870, 1874 mit gemini-3.5-flash gelesen (Prompt v2, tz-Ligatur nachträglich berichtigt,
+  # Flag korr_tz); ohne Häuserverzeichnis, Berufsregister nur 1874. Stichproben am Seitenbild voll korrekt: 1865 17/20,
+  # 1868 16/20, 1870 15/20, 1874 33/40 (zusammen 81/100; 1870 unter 80 %, auf Entscheid übernommen 28.11.2026).
+  # Keine Zuzüge: die Basler Zuzüge rechnet das Quell-Repo, bisher nur bis 1862.
+  { path = "data/csv/04_entries_fraktur.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_fraktur.csv",  kind = "berufe" },
 ]
 
 [[city]]

@@ -149,13 +149,12 @@ e35f56f989f,Q94920696,Gottlieb Zehnder,1820,1901,024456,1064724140,wahrscheinlic
 e364a5b5db4,Q78067806,Johann Peter Oswald,1808,1885,029915,1080996583,wahrscheinlich,stadt,Basel-Bezug,"bestätigt: Speditions- und Bankunternehmer = Kaufmann 1862; ∞ 1833 Linder = Oswald-Linder. J. Ch. Oswald (Färber), Oswald-Kurz andere Personen",basel:1862-einwohner-389-L031
 e372db2aa50,Q141563330,Emil Wick,1816,1894,,,wahrscheinlich,stadt,Basel-Bezug,,basel:1862-einwohner-424-L074
 e37c8b672ad,Q78065149,Josef Lonstroff,1863,1941,029542,108067859X,möglich,stadt,Aarau-Bezug (HLS-Artikel noch nicht geprüft),ungeprüft,aarau:1913-einwohner-185-L039
-e3814ff17f1,Q55680101,Adolf Burckhardt,1834,1886,,1021101885,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-331-L119
+e3814ff17f1,Q55680101,Adolf Burckhardt,1834,1886,,1021101885,möglich,stadt,Basel-Bezug+Basler Amt,,basel:C00160-1862
 e389cb346e9,Q1329903,Elisabeth Flühmann,1851,1929,020344,1050118065,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug,"bestätigt: 1880–1915 Lehrerin am Aarauer Lehrerinnenseminar, von Saxeten.",aarau:1913-einwohner-157-L018
 e38ae5d49a0,Q215353,Wilhelm Wackernagel,1806,1869,011697,118805851,wahrscheinlich,stadt,Basel-Bezug,bestätigt: o. Prof. für deutsche Sprache und Literatur ab 1835 = 1841; ∞ 2) 1850 Sarasin = Wackernagel-S[arasin] 1850,basel:1862-einwohner-420-L051
 e38ccbe9cf7,Q62098691,Johann Jakob Schneider,1822,1889,,1015350887,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-404-L103
 e393d6cc98a,Q107000468,Johann Jakob Burckhardt,1836,1890,005947,1048084728,möglich,stadt,Basel-Bezug+Basler Amt,ungeprüft,basel:C00216-1862
 e394327cabf,Q1696019,Johann Rudolf Geigy-Merian,1830,1917,004500,116495898,möglich,stadt,Basel-Bezug (Namensvetter im Band),"bestätigt: Zivilrichter 1857-64 = Civilgericht 1862, Kaufmann; ∞ Merian. Achtung: Einträge J. J./Joh. Ludw./Joh. Merian ohne Geigy sind andere Personen",basel:1862-einwohner-380-L098
-e3964707098,Q123861,Johann Jakob Bachofen,1815,1887,011480,118505645,möglich,stadt,Basel-Bezug,"bestätigt: Dr. iur. 1837, Prof. 1841 = «J. U. Dr» 1841. Tuchscherer, Traiteur und Bachofen-Brenner sind andere Personen (∞ erst 1865 Burckhardt)",basel:1862-gebaeude-077-L019
 e39b5334349,Q15455167,Emil Adolf Hoffmann,1879,1963,,134892380,wahrscheinlich,stadt,Aarau-Bezug,,aarau:1913-einwohner-173-L024
 e39c31fc09f,Q92373,Ernst Ludwig Rochholz,1809,1892,011676,116578335,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug+Heimatort,"bestätigt: Lehrer an der Kantonsschule Aarau und 1866–1889 Leiter des Antiquariums, aus Ansbach.",aarau:1877-gebaeude-027-E023
 e3a5b64b060,Q2077023,Peter Merian,1795,1883,007175,116892048,möglich,stadt,Basel-Bezug (Namensvetter im Band),bestätigt: Kl. Rat 1836-66 = Rathsherr 1841; Prof. Univ. Basel; ∞ Thurneysen = Merian-Thurneisen 1850. Merian-Legrand (Kaufmann) andere Person,basel:1862-einwohner-381-L037
@@ -320,7 +319,6 @@ e6feb1f2154,Q1363157,Erwin Kurz,1846,1901,003777,136222854,wahrscheinlich,stadt,
 e700194154c,Q62098691,Johann Jakob Schneider,1822,1889,,1015350887,möglich,stadt,Basel-Bezug,,basel:1862-gebaeude-263-L005
 e709fd363ff,Q98399981,Johann Ludwig Meyer,1858,1935,,1181732182,möglich,stadt,Aarau-Bezug+Beruf,,aarau:1901-einwohner-124-L041
 e70d19612b0,Q62130471,Johann Rudolf Gemuseus,1832,1912,,1274665981,möglich,stadt,Basel-Bezug (Namensvetter im Band),,basel:1862-gebaeude-108-L048
-e7126ffe866,Q55680101,Adolf Burckhardt,1834,1886,,1021101885,möglich,stadt,Basel-Bezug+Basler Amt,,basel:C00160-1862
 e713a53f2b2,Q41221993,Salomon Bleuler,1829,1886,003612,135549485,möglich,stadt,Heimatort,ungeprüft,aarau:1867-gebaeude-010-E026
 e7143636c0c,Q122986,Johann Jakob Balmer,1825,1898,028774,124495044,wahrscheinlich,stadt,Basel-Bezug,"bestätigt: Dr. phil. 1849, ab 1850 Lehrer Töchterschule = Phil. Dr., Lehrer 1862; ∞ 1850 Rinck = Balmer-Rinck",basel:1862-einwohner-321-L025
 e714955ee26,Q1696023,Johann Rudolf Kölner,1800,1877,020949,1047356597,möglich,stadt,Basel-Bezug (Namensvetter im Band),"bestätigt: ∞ 1823 Langmesser = Joh. Rud. Kölner-Langmesser, Geschäftsmann 1862; zeitweise in Basel. Joh. Emil Kölner (Commis) andere Person",basel:1862-einwohner-370-L043
@@ -345,7 +343,7 @@ e780d6e7924,Q121991,Carl Gustav Bernoulli,1834,1878,,119547635,möglich,stadt,Ba
 e7861dca4dc,Q1696019,Johann Rudolf Geigy-Merian,1830,1917,004500,116495898,möglich,stadt,Basel-Bezug+Basler Amt,"bestätigt: Zivilrichter 1857-64 = Civilgericht 1862, Kaufmann; ∞ Merian. Achtung: Einträge J. J./Joh. Ludw./Joh. Merian ohne Geigy sind andere Personen",basel:C00728-1862
 e78bfce95f2,Q94920282,Johann Jakob Bischoff,1785,1864,,1089793723,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,,basel:C00101-1862
 e78e212ef09,Q55131148,Johann Jacob Bischoff,1841,1892,014298,135549035,möglich,stadt,Basel-Bezug,ungeprüft,basel:1862-einwohner-325-L051
-e7980d28886,Q120757,Samuel Preiswerk,1799,1871,010790,116282150,möglich,stadt,Basel-Bezug+Beruf (Namensvetter im Band),"bestätigt: 1839 Gemeiner Helfer, 1840 Pfarrer St. Leonhard = Gemeinhelfer/Diakon 1841; Antistes 1859 = Pfarrer und Antistes",basel:1862-gebaeude-161-L021
+e7980d28886,Q120757,Samuel Preiswerk,1799,1871,010790,116282150,möglich,stadt,Basel-Bezug+Beruf (Namensvetter im Band),"bestätigt: 1839 Gemeiner Helfer, 1840 Pfarrer St. Leonhard = Gemeinhelfer/Diakon 1841; Antistes 1859 = Pfarrer und Antistes",basel:1862-gebaeude-084-L004
 e79acc8a3bf,Q118030,Karl Rudolf Hagenbach,1801,1874,010655,119152711,möglich,stadt,Basel-Bezug+Basler Amt+Beruf (Namensvetter im Band),"bestätigt: Ordinarius Kirchengeschichte ab 1828, Dr. theol. = Theologie Dr. und Professor 1841, Rector/Kirchenrath 1862",basel:C00425-1862
 e7a7f239ded,Q52155973,Adolf Weibel,1870,1952,,108929056X,wahrscheinlich,stadt,Aarau-Bezug+Heimatort,,aarau:1899-gebaeude-054-L024
 e7a8a4d4ca3,Q1461227,Friedrich Mühlberg,1840,1915,028890,123978130,möglich,stadt,Aarau-Bezug+Heimatort (HLS-Artikel noch nicht geprüft),ungeprüft,aarau:1877-gebaeude-031-E012
@@ -355,7 +353,6 @@ e7b6e6cc9ea,Q1337730,Johann Jakob Frey,1813,1865,022299,119498731,möglich,stadt
 e7b71da9212,Q1705626,Josef Schetty,1824,1894,029871,1015370748,wahrscheinlich,stadt,Basel-Bezug+Beruf,"bestätigt: Färber, 1853 Firma Schetty & Söhne = Seidenfärber 1862; ∞ 1846 Ammann = Schetty-Ammann",basel:1862-einwohner-401-L071
 e7b737a1d57,Q1731009,Karl Franz Sebastian Fahrländer,1836,1907,003756,1051067812,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug,"bestätigt: Dr. iur., 1885–1907 Regierungsrat, ab 1860 von Laufenburg – passt zu «Dr. Jur. Regierungsrath von Laufenburg».",aarau:1869-gebaeude-026-E022
 e7c694665fd,Q78070738,Johann Jakob Schäublin,1822,1901,046156,123237890,wahrscheinlich,stadt,Basel-Bezug+Basler Amt+Beruf,"bestätigt: ab 1846 Lehrer an der Realschule Basel = J. J. Schäublin, Lehrer 1850. Einträge 1841 (Lehenmann, Schuster, Schäublin-Meyer) andere Personen",basel:C00963-1862
-e7c75e34ffc,Q113791446,Emanuel Preiswerk,1825,1904,,173927521,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,,basel:C00863-1862
 e7c813368dd,Q55194535,Johann Georg Müller,1800,1875,,137826141,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-386-L038
 e7cfb7bb7eb,Q1529558,Max Wolfinger,1837,1913,,1089646674,wahrscheinlich,stadt,Aarau-Bezug+Heimatort,,aarau:1884-einwohner-056-L011
 e7d2d9003f4,Q57360086,Rudolf Sarasin,1831,1905,014809,139484434,wahrscheinlich,stadt,Basel-Bezug,bestätigt: Seidenbandfabrikant (ab 1855 in der Firma) = Bandfabrikant 1862; ∞ 1856 Stehlin = Sarasin-Stehlin,basel:1862-einwohner-398-L058
@@ -378,6 +375,7 @@ e8359ae125e,Q78071710,Carl Sprecher,1868,1938,029581,1081691336,wahrscheinlich,s
 e836adedbc3,Q123437,Johann Jakob Bernoulli,1831,1919,,120208016,wahrscheinlich,stadt,Basel-Bezug,,basel:1862-einwohner-323-L102
 e8392a4c0de,Q78065838,Traugott Markwalder,1854,1915,024018,1078433690,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug+Beruf,"bestätigt: 1879–1896 Instruktionsoffizier der Kavallerie, 1895 Oberst, von Aarau – deckt sich mit Stabsmajor/Oberstlt./Oberst, Kavallerie-Instruktor.",aarau:1892-einwohner-127-L010
 e8480689354,Q136632387,,1834,1916,,1015177069,wahrscheinlich,stadt,Basel-Bezug,,basel:1862-einwohner-406-L061
+e84cf199ea8,Q113791446,Emanuel Preiswerk,1825,1904,,173927521,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,,basel:C00863-1862
 e84e383afc1,Q1696019,Johann Rudolf Geigy-Merian,1830,1917,004500,116495898,wahrscheinlich,stadt,Basel-Bezug+Basler Amt+Allianzname,"bestätigt: Zivilrichter 1857-64 = Civilgericht 1862, Kaufmann; ∞ Merian. Achtung: Einträge J. J./Joh. Ludw./Joh. Merian ohne Geigy sind andere Personen",basel:C00371-1862
 e8515ee8810,Q87063553,Wilhelm Legrand,1794,1874,010729,120624982,wahrscheinlich,stadt,Basel-Bezug,bestätigt: Vorsteher des Alumneums Basel 1844-73 = Pfarrer u. Inspector d. Alumneums 1862,basel:1862-einwohner-373-L120
 e8548df1fec,Q138836290,Georg Friedrich Frey,1818,1885,,,möglich,stadt,Basel-Bezug (Namensvetter im Band),,basel:1862-einwohner-344-L078
@@ -393,7 +391,6 @@ e8a0d2a534a,Q113791446,Emanuel Preiswerk,1825,1904,,173927521,möglich,stadt,Bas
 e8a298c2ab2,Q103824573,Friedrich Siebenmann,1851,1901,023080,,möglich,stadt,Aarau-Bezug (HLS-Artikel noch nicht geprüft),ungeprüft,aarau:1877-gebaeude-015-E019
 e8a3b91e8a9,Q55680101,Adolf Burckhardt,1834,1886,,1021101885,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-331-L118
 e8ae6a9833e,Q2571798,Wilhelm Bachofen,1841,1922,,1208663275,wahrscheinlich,stadt,Basel-Bezug,,basel:1862-einwohner-320-L066
-e8ba13fc478,Q55679758,Samuel Minder,1782,1868,007178,1018676996,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,bestätigt: Kleinrat 1830-58 = Rathsherr 1841/50; Meister zu Schmieden 1834-63; ∞ Merian = Minder-Merian 1862,basel:C00781-1862
 e8bab12ded8,Q87392801,Franz Fröhlich,1849,1912,,1055138862,wahrscheinlich,stadt,Aarau-Bezug+Heimatort,,aarau:1879-gebaeude-037-E011
 e8baf299154,Q1303505,Johann Konrad Kern,1808,1888,004072,118561529,möglich,stadt,Basler Amt,ungeprüft,basel:C00585-1862
 e8bb6fd88a9,Q23061637,Balthasar Reber,1805,1875,029450,10081896X,möglich,stadt,Basel-Bezug+Basler Amt (Namensvetter im Band),"bestätigt: ordinierter Theologe, Lehrer, ab 1855 ao. Prof. Schweizer Geschichte; ∞ 1832 Sulger = Reber-Sulger 1841/50",basel:C00880-1862
@@ -424,7 +421,6 @@ e947e223cb4,Q131583308,Samuel Merian,1803,1875,,1089904991,möglich,stadt,Basel-
 e9489ff1f8e,Q1542665,Jakob Robert Steiger,1801,1862,004206,118570617,möglich,stadt,Basler Amt,ungeprüft,basel:C01112-1862
 e9569b275fd,Q30005282,Carl Ferdinand Zimmermann,1816,1889,,1113614269,wahrscheinlich,stadt,Basel-Bezug,,basel:1862-einwohner-428-L059
 e9569e7af2f,Q15627219,Albrecht Müller,1819,1890,028891,11756995X,möglich,stadt,Basel-Bezug+Basler Amt,"bestätigt: Geologe, Dr. h.c. 1852, ao. Prof. 1861 = Mineralog 1850, Phil. Dr. Geolog 1862; ∞ 1860 Hetzel. Müller-Schölly (Wechsel-Sensal) 1841 = Vater",basel:C00794-1862
-e95c3696233,Q120757,Samuel Preiswerk,1799,1871,010790,116282150,möglich,stadt,Basel-Bezug+Beruf (Namensvetter im Band),"bestätigt: 1839 Gemeiner Helfer, 1840 Pfarrer St. Leonhard = Gemeinhelfer/Diakon 1841; Antistes 1859 = Pfarrer und Antistes",basel:1862-gebaeude-084-L004
 e95edfe7618,Q1337730,Johann Jakob Frey,1813,1865,022299,119498731,möglich,stadt,Basel-Bezug,ungeprüft,basel:1862-einwohner-344-L008
 e961e03571e,Q108812200,Johann Gottlieb Linder,1842,1912,,1017710554,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-375-L053
 e963e1fd4e9,Q96404073,Rudolf Starke,1835,1865,014816,,möglich,stadt,Basel-Bezug,"zweifelhaft: Fergger passt zu «Ferger u. Cigarrenhändler» 1862, aber ∞ 1865 Jenni ≠ Starke-Weissenburger (evtl. frühere Ehe)",basel:1862-einwohner-411-L030
@@ -474,6 +470,7 @@ ea21cd637aa,Q115569,Alfred Escher,1819,1882,003626,118830295,wahrscheinlich,stad
 ea274cf628d,Q92373,Ernst Ludwig Rochholz,1809,1892,011676,116578335,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug+Heimatort,"bestätigt: Lehrer an der Kantonsschule Aarau und 1866–1889 Leiter des Antiquariums, aus Ansbach.",aarau:1879-gebaeude-039-E044
 ea2b2d0a1c1,Q122604,Albert Immer,1804,1884,010689,1045801526,möglich,stadt,Basler Amt,"zweifelhaft: ab 1850 Prof. in Bern, kein Basel-Bezug; «Präses — Vorstand» 1862 allenfalls eines schweiz. Vereins, nicht belegt",basel:C00538-1862
 ea2c28848c8,Q998080,Olivier Zschokke,1826,1898,003808,138527431,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug,"bestätigt: Ingenieur, 1880–1898 Inhaber von Zschokke & Cie. in Aarau.",aarau:1867-gebaeude-025-E014
+ea301684460,Q55194535,Johann Georg Müller,1800,1875,,137826141,möglich,stadt,Basel-Bezug+Basler Amt+Beruf (Namensvetter im Band),,basel:C00798-1862
 ea32afefee8,Q55681773,Rudolf Falkner,1827,1898,005944,1048085457,wahrscheinlich,stadt,Basel-Bezug,bestätigt: Katastergeometer Basel 1855-73 = Geometer 1862; ∞ Bridel 1855,basel:1862-einwohner-341-L098
 ea34b79e710,Q764164,August Stähelin,1812,1886,004708,138494541,möglich,stadt,Basel-Bezug+Basler Amt (Namensvetter im Band),"bestätigt: Ständerat 1861-66 = Ständerath 1862, Kleinrat 1849-53; ∞ 1) Vischer 1838, 2) Brunner 1850 = Stähelin-Vischer 1841/50, -Brunner 1862",basel:C01078-1862
 ea3a1529535,Q116830,Johann Jakob Stehlin der Ältere,1803,1879,004743,1012440257,wahrscheinlich,stadt,Basel-Bezug+Beruf,"bestätigt: Zimmermeister, Nationalrat ab 1853, Bürgermeister 1858-73, eidg. Oberst; ∞ Hagenbach. «J. J. sel. Stehlin» 1841 = verstorbener Vater",basel:1862-einwohner-411-L082
@@ -515,6 +512,7 @@ eaca62305f5,Q107044161,Daniel Ecklin,1814,1881,014019,1049493230,wahrscheinlich,
 eacca6c84e2,Q695904,Arnold Otto Aepli,1816,1897,003958,11600925X,wahrscheinlich,stadt,Basler Amt,"bestätigt: Bundesrichter 1857-66, Präsident 1862 = Präsident Bundesgericht 1862 (eidg. Behörde)",basel:C00003-1862
 eacd746437f,Q125846473,Karl Fisch,1850,1930,023679,1208254936,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug,"bestätigt: Gymnasiallehrer für Alte Sprachen in Aarau, dann 1892–1901 Instruktionsoffizier der Infanterie – passt zu Professor (1884/88) und Instruktor I. Kl. (1892/96).",aarau:1881-gebaeude-032-E002
 ead2d13eccf,Q55753978,Ludwig August Burckhardt,1808,1863,,101891350,wahrscheinlich,stadt,Basel-Bezug,,basel:1862-gebaeude-135-L006
+eada5f22048,Q113791446,Emanuel Preiswerk,1825,1904,,173927521,möglich,stadt,Basel-Bezug (Namensvetter im Band),,basel:1862-gebaeude-266-L053
 eadce8abb1a,Q125846473,Karl Fisch,1850,1930,023679,1208254936,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug,"bestätigt: Gymnasiallehrer für Alte Sprachen in Aarau, dann 1892–1901 Instruktionsoffizier der Infanterie – passt zu Professor (1884/88) und Instruktor I. Kl. (1892/96).",aarau:1877-gebaeude-052-E035
 eadd30b19a4,Q2739430,Karl Gustav Jung,1794,1864,014424,130921572,möglich,stadt,Basel-Bezug+Basler Amt (Namensvetter im Band),"bestätigt: ab 1822 o. Prof. Medizin Basel = Med. Dr. und Professor 1841, M. et Ch. Dr. 1862",basel:C00560-1862
 eadec0aa940,Q695558,Arnold Keller,1841,1934,023942,119057212,möglich,stadt,Heimatort,ungeprüft,aarau:1867-gebaeude-028-E038
@@ -631,7 +629,6 @@ ed460a92c71,Q133087704,,1856,1927,,1073419371,wahrscheinlich,stadt,Aarau-Bezug,,
 ed4824d29a8,Q117975,Fritz Müller,1834,1895,,1018867228,möglich,stadt,Basel-Bezug+Basler Amt,,basel:C00792-1862
 ed5014653c8,Q118013,Friedrich Erismann,1842,1915,014346,118685171,möglich,stadt,Aarau-Bezug+Heimatort (HLS-Artikel noch nicht geprüft),ungeprüft,aarau:1879-gebaeude-020-E008
 ed536b66832,Q56007279,Gottlieb Hasler,1805,1864,,1042335672,wahrscheinlich,stadt,Basel-Bezug+Beruf,,basel:1862-einwohner-355-L114
-ed54f5c3138,Q113791446,Emanuel Preiswerk,1825,1904,,173927521,möglich,stadt,Basel-Bezug (Namensvetter im Band),,basel:1862-gebaeude-266-L053
 ed6032636cc,Q111325617,Johann Rudolf Wölfflin,1801,1882,,1122758472,wahrscheinlich,stadt,Basel-Bezug,,basel:1862-einwohner-426-L085
 ed6634f6247,Q2597747,Xaver Fischer,1837,1921,027544,1069188956,wahrscheinlich,stadt,HLS-Artikel bestätigt+HLS-Heimatort+Aarau-Bezug+Heimatort+Beruf,"bestätigt: Ab 1877 erster christkatholischer Pfarrer in Aarau, von Triengen.",aarau:1913-einwohner-157-L007
 ed672604a1d,Q123778,Carl Roman Abt,1850,1933,027685,116004835,möglich,stadt,Heimatort+Beruf (HLS-Artikel noch nicht geprüft),ungeprüft,aarau:1877-gebaeude-046-E049
@@ -676,7 +673,7 @@ ee1373564b6,Q65997485,Julius Frey,1855,1925,042084,1017289751,wahrscheinlich,sta
 ee1af25c50a,Q138758573,Hans Hassler,1865,1922,029511,1124163999,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug,bestätigt: Gründete 1894 in Aarau das Linoleum-Engrosgeschäft Hans Hassler & Co. – passt zu «Kaufm.» 1896.,aarau:1896-einwohner-125-L002
 ee1b88d84a1,Q2077023,Peter Merian,1795,1883,007175,116892048,möglich,stadt,Basel-Bezug (Namensvetter im Band),bestätigt: Kl. Rat 1836-66 = Rathsherr 1841; Prof. Univ. Basel; ∞ Thurneysen = Merian-Thurneisen 1850. Merian-Legrand (Kaufmann) andere Person,basel:1862-gebaeude-124-L043
 ee25961bdd4,Q107044261,Peter Feddersen,1812,1874,041601,1047348632,wahrscheinlich,stadt,Basel-Bezug,bestätigt: ab 1848 Redaktor in Basel (Tagblatt/Volksfreund) = Redactor 1862; ∞ Daverio Possenti = Feddersen-Possenti,basel:1862-einwohner-342-L010
-ee283a4fee2,Q55679758,Samuel Minder,1782,1868,007178,1018676996,wahrscheinlich,stadt,Basel-Bezug,bestätigt: Kleinrat 1830-58 = Rathsherr 1841/50; Meister zu Schmieden 1834-63; ∞ Merian = Minder-Merian 1862,basel:1862-gebaeude-246-L021
+ee283a4fee2,Q55679758,Samuel Minder,1782,1868,007178,1018676996,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,bestätigt: Kleinrat 1830-58 = Rathsherr 1841/50; Meister zu Schmieden 1834-63; ∞ Merian = Minder-Merian 1862,basel:C00781-1862
 ee35b1c61d5,Q5588059,Gottlieb Burckhardt,1836,1907,014314,13061517X,wahrscheinlich,stadt,Basel-Bezug,"bestätigt: Dr. med. Basel 1860, 1862 PD und praktizierender Arzt = M. et Ch. D 1862",basel:1862-einwohner-332-L058
 ee365e3ceb8,Q78057990,Emil Blattner,1874,1950,031898,1068158913,möglich,stadt,Aarau-Bezug,ungeprüft,aarau:1901-einwohner-099-L033
 ee3785565d2,Q19214199,Johann Ulrich Walser,1798,1866,015098,1060062720,möglich,stadt,Basel-Bezug (Namensvetter im Band),"bestätigt: 1860 Übersiedlung nach Basel; ∞ 1818 Hurter = J. Ulrich Walser-Hurter, Part. 1862. Walser-Bloch (Obsthandlung) andere Person",basel:1862-einwohner-421-L033
@@ -776,7 +773,6 @@ e049ccea48b,Q55681599,Wilhelm Hanauer,1854-02-13,1930-05-27,019860,1046358723,wa
 e04a50158e7,Q110522136,François Schüle,1860-11-24,1925-01-04,031665,1022353861,möglich,telefonbuch,vorname:initiale+sterbeort+wirkungsort+beruf,,
 e04a7dce21d,Q131739330,Alfred Hablützel,1866-01-01,,,,möglich,telefonbuch,vorname:gleich+wohnort,,
 e04a80995bb,Q77577312,Otto Tschumi,1878-11-22,1960-08-09,009592,117432806,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
-e06193d344e,Q20605300,Leonhard Friedrich,1852-02-17,1918-08-07,,1089122608,wahrscheinlich,telefonbuch,vorname:gleich+wirkungsort+beruf,,
 e070a8aeec4,Q78072722,August Sulger,1856-10-17,1922-07-11,014817,1011751666,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
 e07489c7868,Q3047840,Edmond Gilliard,1875-10-10,1969-03-11,016075,143708201,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e075d8a7ec2,Q1649154,Norbert Bosset,1883-08-14,1969-11-17,004872,1053343922,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
@@ -853,8 +849,8 @@ e1a23c71976,Q124383,René Thury,1860-08-07,1938-04-23,030003,129424226,möglich,
 e1a66a60bcc,Q136632747,Walter Scherz,1886-06-15,1953-11-16,024278,1079247661,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e1a66b82418,Q15301643,Alfred Fischer,1858-12-17,1913-03-27,,117508411,möglich,telefonbuch,vorname:gleich+wirkungsort,,
 e1abffcddd6,Q28331319,Eugen Curti,1865-02-14,1951-02-05,044467,1059898772,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
+e1af7f2ee4c,Q62098691,Johann Jakob Schneider,1822-01-01,1889-01-01,,1015350887,möglich,telefonbuch,vorname:initiale+sterbeort+wirkungsort+beruf,,
 e1b130acba1,Q124845370,Heinrich Friedrich Flügel,1869-09-05,1947-05-20,,1023785331,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
-e1b24cc73fe,Q1467388,Fritz Lotz,1842-01-01,1894-10-10,,,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e1ba18e581e,Q2039709,Otto Lang,1863-07-15,1936-03-23,023015,118726307,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e1ba8c4ffb8,Q19753774,Artur Weese,1868-06-09,1934-05-30,,104069279,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e1bcc1a7b0c,Q27517774,Walter Wyssling,1862-01-12,1945-02-22,031718,129565989,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
@@ -982,6 +978,7 @@ e3747c9af1b,Q695792,Arnold Meyer,1877-07-29,1959-03-27,006514,104713747X,wahrsch
 e37f225c858,Q78069123,Tobie de Raemy,1863-03-29,1949-05-20,007879,1070135410,möglich,telefonbuch,vorname:gleich+sterbeort+wirkungsort,,
 e3813cd8b10,Q17305236,Hans Weber,1839-11-26,1918-05-30,003805,1050805860,möglich,telefonbuch,vorname:gleich+sterbeort+wirkungsort,,
 e3849187fe7,Q1606503,Henry Baudin,1876-01-31,1929-10-30,042780,188442049,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
+e385633803d,Q1696019,Johann Rudolf Geigy-Merian,1830-03-04,1917-02-17,004500,116495898,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
 e388bfceef1,Q41165690,Robert Schöpfer,1869-09-27,1941-12-27,003047,104922843X,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
 e3890e323bc,Q125020,Alfred Gysi,1865-08-31,1957-11-09,044447,119237148,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
 e38ab4fcec5,Q55842627,Adrian von Arx,1847-11-15,1919-09-20,003052,126137595,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
@@ -995,7 +992,6 @@ e3b6f2290cd,Q94861886,Ernst Gottfried Miescher,1848-02-19,1930-01-30,,1018662227
 e3b7451223c,Q125878543,Heinrich Stamm,1860-12-10,1940-04-01,,,möglich,telefonbuch,vorname:gleich+wohnort,,
 e3c2c8d4874,Q95257138,André Delebecque,1861-12-14,1947-01-01,,117631434,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e3c4eedb2fe,Q15447175,Otto Bridler,1864-05-09,1938-05-14,005029,128010614,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
-e3d0a530eeb,Q120141,August Socin,1837-02-21,1899-01-22,014644,118761633,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
 e3d1578a0c3,Q1555645,Gustav Benz,1866-08-02,1937-01-25,010531,101533475X,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e3d77ecb32c,Q131671690,Alexander Wanner,1838-01-22,1919-05-12,,,möglich,telefonbuch,vorname:abkürzung+wohnort,,
 e3e026822bb,Q99286,John Meier,1864-06-14,1953-05-03,011673,118732609,möglich,telefonbuch,vorname:abkürzung+wirkungsort,,
@@ -1021,6 +1017,7 @@ e4208d1e245,Q124301001,Carl Sebastian Haegler,1862-06-20,1916-08-04,,1055451978,
 e421066759a,Q43232442,Albert Schmid,1847-02-10,1915-01-14,,122645731,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e421172b519,Q43268874,Carl Locher,1843-01-01,1915-01-01,,117075051,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e4252a94947,Q96322082,Emil Kirchhofer,1871-10-15,1944-08-13,043798,1059899310,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
+e42984c0ad1,Q1467388,Fritz Lotz,1842-01-01,1894-10-10,,,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e42bd90f599,Q131721086,Wilhelm Brütsch,1851-01-01,,,,möglich,telefonbuch,vorname:gleich+wohnort,,
 e42c7834e15,Q19513886,William Silberschmidt,1869-01-17,1947-04-08,,118848089,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e431f34e55b,Q42328414,H. Frey,1864-01-01,1928-01-01,,,möglich,telefonbuch,vorname:gleich+wirkungsort,,
@@ -1101,13 +1098,11 @@ e51735fe2cd,Q116957,Emil Welti,1825-04-23,1899-02-24,003813,118766767,möglich,t
 e517a39d611,Q75743624,Heinrich Meili-Wapf,1860-07-20,1927-07-28,019899,1046847627,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
 e51da2bbdef,Q118013,Friedrich Erismann,1842-11-24,1915-11-13,014346,118685171,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e521142ce9e,Q2004080,Gustav Keller,1867-11-29,1932-04-21,005909,1051617537,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
-e522dd8c44b,Q62098691,Johann Jakob Schneider,1822-01-01,1889-01-01,,1015350887,möglich,telefonbuch,vorname:initiale+sterbeort+wirkungsort+beruf,,
 e524a8e458e,Q78103386,Eugène Olivier,1868-10-23,1955-09-16,014577,1064712762,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e52541054dd,Q1599407,Heinrich Zangger,1874-12-06,1957-03-15,014703,118772228,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e5281be6f2f,Q78075367,Ernst Winterstein,1865-06-17,1949-07-04,028983,117411159,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e52c5925dd0,Q667758,Arthur Hoffmann,1857-06-18,1927-07-23,003991,124376363,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e52e8d3c38e,Q112678909,Heinrich Honegger,1862-02-06,1940-07-06,043782,1049454316,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
-e5342fa7340,Q108201633,Albert Huber,1847-05-29,1917-04-17,014803,1016389035,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e536527d253,Q1466203,Friedrich Fichter,1869-07-06,1952-06-06,044499,116489499,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e53af66f8b3,Q124571127,Friedrich Berbig,1845-01-01,1923-10-07,,1090164637,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e53ed7af245,Q1039829,Carl Moser,1867-05-23,1959-11-20,004617,1052428657,möglich,telefonbuch,vorname:initiale+sterbeort+wirkungsort+beruf,,
@@ -1138,7 +1133,6 @@ e588f972c6f,Q16214283,Bernhard Studer,1820-04-07,1911-10-19,028958,1046341030,m�
 e589c6d04fd,Q15857053,Carl Moser,1873-01-01,1961-03-26,032169,1064712711,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e58c77da157,Q121366,Frederick Pearson Treadwell,1857-02-05,1918-06-24,028967,11763512X,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e590cea8801,Q78070801,Emil Scheitlin,1876-01-10,1963-12-01,031681,117194786,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
-e59120b920b,Q2637721,Albert Burckhardt,1854-11-18,1911-08-02,005951,117161152,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e5953ad466e,Q15996166,Carl Spahn,1863-02-25,1943-02-19,004241,1049724585,möglich,telefonbuch,vorname:initiale+sterbeort+wohnort+beruf,,
 e5963bf4842,Q55673602,Edouard Monnier,1875-01-03,1940-02-10,,102812446,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e5a683db91a,Q78058300,Heinrich Bolli,1858-05-21,1938-09-15,004224,127425993,möglich,telefonbuch,vorname:initiale+wohnort+beruf,,
@@ -1164,7 +1158,6 @@ e5db3eb9025,Q47518530,Adolf Thürlings,1844-07-01,1915-02-14,027560,117359106,m�
 e5e5247b201,Q96364372,Adolf Füchslin,1850-11-04,1925-11-17,047593,1062511204,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e5e7bea0685,Q55674887,Paul Hindermann,1868-05-28,1925-07-24,,116896604,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e5e8a29e34b,Q57361258,Johann Feuerstein,1871-01-30,1945-08-12,029464,127837752,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
-e5f72f7eff7,Q76977668,Carl Burckhardt,1839-04-24,1912-07-15,,1089625235,möglich,telefonbuch,vorname:gleich+wirkungsort,,
 e6020f4e0b2,Q111166597,Jean Hellé,1876-10-15,1967-10-13,,,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e6052de9221,Q136635026,Niklaus Feigenwinter,1840-01-01,1912-01-01,,108066369X,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e60eb0ee661,Q55452616,Ernst Linck,1874-02-13,1963-02-21,,1056304219,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
@@ -1177,6 +1170,7 @@ e625375ff48,Q97154,Heinrich Burkhardt,1861-10-15,1914-11-02,043107,117173967,mö
 e62950254a5,Q139009084,Hans Häusermann,1868-02-05,1922-02-28,,134395123,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e63c5a412ed,Q105071648,Auguste Gampert,1870-07-29,1936-12-26,011121,1055489223,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e63cdfb9c61,Q96190511,Fritz Fick,1871-01-01,1929-12-24,,1055162399,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
+e63db61ca27,Q136632971,Johann Jungmann,1840-04-06,1892-01-01,,1089780753,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e643910fd02,Q85841760,Friedrich Klingelfuss,1859-05-24,1932-06-21,046484,1017141843,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e644fae4ce9,Q17575831,Howard Eugster-Züst,1861-11-14,1932-04-18,004144,11870253X,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e6454f2a341,Q2114778,Heinrich Ernst,1847-08-12,1934-03-27,005908,1051586402,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
@@ -1357,12 +1351,10 @@ e904a0deed2,Q78248576,Elias Haffter,1851-02-13,1909-08-04,032488,116370327,wahrs
 e905c7276ba,Q131413002,Marie Wolf,1868-04-20,1935-02-28,,1347307826,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e907bb60f92,Q62571041,Edouard Béguelin,1869-06-08,1945-08-05,016274,117582344,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e919c2a1b43,Q72062536,Hans Bodmer,1863-09-15,1948-09-18,029442,116216328,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
-e91bead4066,Q1583611,Paul Reber,1835-11-15,1908-10-29,019914,12396993X,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+wirkungsort+beruf,,
 e924c389fe7,Q42328414,H. Frey,1864-01-01,1928-01-01,,,möglich,telefonbuch,vorname:gleich+wirkungsort,,
 e92687e96c8,Q122002,Arthur Piaget,1865-11-25,1952-04-15,031588,117685747,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e938d0f5c0b,Q1336264,Emil Huber-Stockar,1865-07-15,1939-05-09,030985,117535680,möglich,telefonbuch,vorname:abkürzung+sterbeort+wirkungsort,,
 e93978c1976,Q15810590,Friedrich Fissler,1875-11-06,1964-02-18,,1020504773,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
-e93a8aabed6,Q1696019,Johann Rudolf Geigy-Merian,1830-03-04,1917-02-17,004500,116495898,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
 e93f8e24d4d,Q55400901,Maurice Roch,1878-02-23,1967-03-13,014598,137341725,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e93fc263734,Q125036913,Balthasar Decurtins,1835-01-01,1914-01-01,,,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e940181ee73,Q15621531,Louis Henri Maillard,1838-02-20,1923-04-06,045845,1046617478,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
@@ -1399,7 +1391,6 @@ e9bfd3f82fc,Q118234113,Léon Boillot,1871-01-01,1956-03-10,,,möglich,telefonbuc
 e9c22d366a4,Q78071703,Johannes Spörri,1837-02-26,1921-11-28,030930,1081690666,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e9c47678bae,Q15454097,Albert Barth,1874-02-20,1927-05-14,009004,116063033,möglich,telefonbuch,vorname:abkürzung+wirkungsort,,
 e9ca561862b,Q16832502,Ulrich Meister junior,1838-01-04,1917-02-03,003665,136806678,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
-e9cb0ba4dee,Q57338574,Johann Jakob Burckhardt,1809-08-15,1888-04-12,007162,137562268,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e9d37b287ea,Q84849,Hugo Blümner,1844-08-09,1919-01-01,043584,116205849,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e9d815e8aad,Q116313091,Georg Maximilian Zeller,1834-02-25,1912-01-16,,1206667435,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
 e9df229710c,Q15621610,Eduard Walser,1863-10-15,1949-02-13,005348,1052412521,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
@@ -1475,6 +1466,7 @@ ead23a4cb09,Q136634441,Albert Quinche,1867-01-01,1944-01-01,,1277550336,wahrsche
 ead34a49a0a,Q124151,Adolf Frey,1855-02-18,1920-02-12,011796,116782544,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ead57aaf9f1,Q1672127,Max Lüdin,1883-07-13,1960-07-06,,1274950309,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ead8b9c506d,Q106527440,Ernest Martin,1849-03-25,1910-02-01,011259,1080093885,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
+ead92bd1ad2,Q62098691,Johann Jakob Schneider,1822-01-01,1889-01-01,,1015350887,möglich,telefonbuch,vorname:gleich+sterbeort+wirkungsort,,
 eadb2403b8d,Q96364087,Heinrich Fehlmann,1880-04-15,1952-08-21,029591,1080528431,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 eadcd3c3399,Q52155342,Franz Vettiger,1846-01-15,1917-06-06,046336,1020089989,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 eadcfe97749,Q666875,Aurel Stodola,1859-05-10,1942-12-25,031674,119072181,möglich,telefonbuch,vorname:initiale+sterbeort+wirkungsort+beruf,,
@@ -1557,7 +1549,6 @@ ebebbf658fc,Q139007685,Oskar Bosshardt,1873-10-11,1950-07-16,,1089495994,wahrsch
 ebed5024394,Q125861337,Albert Biedermann,1854-01-01,1932-11-21,,,wahrscheinlich,telefonbuch,vorname:abkürzung+wohnort+beruf,,
 ebf3ebb7092,Q123054423,Robert Schweizer,1875-01-01,1936-07-26,,,möglich,telefonbuch,vorname:initiale+wirkungsort+beruf,,
 ebf68958855,Q1539300,Gottfried Kunz,1859-12-12,1930-01-05,004577,1052921663,möglich,telefonbuch,vorname:initiale+sterbeort+wirkungsort+beruf,,
-ebf96ab1415,Q136632971,Johann Jungmann,1840-04-06,1892-01-01,,1089780753,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ebf99863f25,Q131739460,Heinrich Stamm,1881-01-01,,,,möglich,telefonbuch,vorname:abkürzung+wohnort,,
 ebfc83e55e9,Q3184620,Joseph Bobst,1862-11-21,1935-02-26,030780,1080381082,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ebfdc7dfa44,Q20676096,Carl Theodor Meyer-Basel,1860-05-15,1932-08-28,022523,117003859,möglich,telefonbuch,vorname:gleich+wirkungsort,,
@@ -1613,6 +1604,7 @@ ec93b731477,Q78062301,Baptiste Gianadda,1876-07-02,1956-03-18,030852,1080566368,
 ec94149a204,Q118234113,Léon Boillot,1871-01-01,1956-03-10,,,möglich,telefonbuch,vorname:initiale+wirkungsort+beruf,,
 ec9617741d6,Q1451056,François Guisan,1880-02-19,1953-04-11,016251,102019665,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 ec9797b7b9a,Q55679572,August Jenny,1866-05-20,1916-11-05,,1016625898,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
+eca7ba089bd,Q113786308,Theophil Iselin,1862-07-24,1939-07-26,,117205664,möglich,telefonbuch,vorname:gleich+wirkungsort,,
 ecaafcc3f50,Q15857053,Carl Moser,1873-01-01,1961-03-26,032169,1064712711,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ecab0c809ab,Q80709565,Hugo Dietschi,1864-09-10,1955-05-03,003037,138994889,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ecaba7e306a,Q1732563,Karl Paul Täuber,1867-04-04,1948-02-19,046322,1070944491,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
@@ -1636,9 +1628,9 @@ ecc909caf82,Q30050991,Auguste Reverdin,1848-12-02,1908-06-18,014594,117526509,wa
 ecc9546813a,Q1733024,Johann Karl Bossard,1846-10-11,1914-12-27,022166,124634648,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 eccac855234,Q133057418,Johannes Naef,1860-09-09,1927-11-05,,1016835795,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 eccd198733b,Q80802662,Adolf Schild,1844-01-21,1915-12-08,030404,139569650,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
-ecd00fc69e2,Q134585124,Theodor Hoffmann,1860-01-01,1925-01-01,,,möglich,telefonbuch,vorname:abkürzung+wirkungsort,,
 ecd26c8d9ac,Q1039829,Carl Moser,1867-05-23,1959-11-20,004617,1052428657,möglich,telefonbuch,vorname:gleich+sterbeort+wirkungsort,,
 ecd5cb5f32c,Q2624664,Carl Eduard Cramer,1831-03-04,1901-11-24,028804,117664340,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
+ecd6f467c79,Q108201633,Albert Huber,1847-05-29,1917-04-17,014803,1016389035,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ecd8565f1fc,Q139198359,Carl Bindschedler,1862-05-22,1959-12-02,,140405224,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ece07be895d,Q94883355,Paul Fink,1875-04-06,1946-11-21,,1123668337,möglich,telefonbuch,vorname:gleich+wirkungsort,,
 ece4d13329c,Q1730362,Karl August Hiller,1852-02-27,1901-04-19,,1018389334,möglich,telefonbuch,vorname:initiale+sterbeort+wirkungsort+beruf,,
@@ -1720,6 +1712,7 @@ edf5e0fd1d1,Q103960977,Josef Traub,1860-01-01,1934-01-01,,,wahrscheinlich,telefo
 edf7ef9f4b7,Q671472,Hermann Suter,1870-04-28,1926-06-22,020753,119549220,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 edfa870103d,Q2032909,Oscar Rapin,1847-08-04,1902-12-21,014588,1047891190,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 edfc4c580fa,Q28740251,Horace de Saussure,1859-05-15,1926-09-18,,117020044,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
+ee05ba49229,Q94831574,Richard Temme,1843-07-16,1919-07-19,,1012189384,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ee07b824416,Q27869511,Frédéric Verdier,1853-05-27,1932-01-03,,,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 ee0aec7d854,Q28537402,Jules-Louis Verrey,1822-04-15,1896-03-07,,,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ee0b3aeca02,Q58233072,Gottfried Kümmerly,1822-04-10,1884-01-02,029744,136588204,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
@@ -1758,7 +1751,6 @@ ee6545001f6,Q96297219,Hermann Cuénod,1857-12-27,1933-10-04,031331,107058861X,m�
 ee656f8df79,Q1959066,Adolf Streuli,1868-08-25,1953-04-24,005914,1051853966,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 ee65951cd13,Q55676517,Otto Ingold,1883-10-04,1943-02-20,019867,127772456,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 ee6cb482463,Q44112825,Friedrich Widmer,1870-09-19,1943-05-14,046546,130121630,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
-ee6ccae89d9,Q123437,Johann Jakob Bernoulli,1831-01-18,1919-07-22,,120208016,möglich,telefonbuch,vorname:initiale+sterbeort+wirkungsort+beruf,,
 ee70cd802bd,Q1443056,Karl Mellinger,1858-11-26,1917-05-21,,1055368795,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 ee721dd20c0,Q3887293,Otto Maraini,1863-11-08,1944-01-16,033555,104684752X,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 ee7350ee027,Q114184896,Jakob Schlumpf,1857-08-07,1916-05-21,,1089341172,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
@@ -1819,7 +1811,6 @@ ef5fd26a149,Q15451942,Ludwig Schneller,1879-02-17,1936-10-15,006669,1015302769,m
 ef6284ad7d8,Q55680330,Adolph Asper,1860-11-07,1921-05-14,,102471960X,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 ef638b8d546,Q94908364,Edgar Schlatter,1857-12-04,1932-02-08,034937,1060771896,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ef65ecd66ad,Q1643108,Paul Essek,1875-06-26,1948-01-07,,134848861,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
-ef6600570d1,Q124365674,Eduard Vischer,1843-09-29,1929-03-11,,1089907133,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ef664a55474,Q55842627,Adrian von Arx,1847-11-15,1919-09-20,003052,126137595,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 ef6aab906b7,Q1448317,Franz Moser-Schär,1872-05-18,1935-05-12,004190,141060379,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
 ef6adeaaad3,Q124106,Marc Ruchet,1853-09-14,1912-07-13,004361,129954241,möglich,telefonbuch,vorname:gleich+sterbeort+wirkungsort,,
@@ -1841,6 +1832,7 @@ ef8c5fd7d03,Q1413780,Rudolf Staehelin,1875-08-28,1943-03-26,014649,117652261,mö
 ef955e324ab,Q1597105,Heinrich Eduard Gruner,1873-02-08,1947-11-28,031375,124297935,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ef9822107e0,Q18511563,Otto Rietmann,1856-07-06,1942-10-19,,1014600073,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+wirkungsort+beruf,,
 ef9f91fa308,Q118516583,Josef Müller,1872-02-02,1947-08-10,,1028870027,möglich,telefonbuch,vorname:abkürzung+wirkungsort,,
+efa66bd45bb,Q57338574,Johann Jakob Burckhardt,1809-08-15,1888-04-12,007162,137562268,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 efafe3cbd9e,Q94920687,Theodor Wartmann,1861-02-11,1939-05-28,014686,1064720382,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 efb3cd86f62,Q131136971,Gottlieb Custer,1839-01-01,1917-01-01,,,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 efb997c1075,Q1449814,Franz Zelger,1864-06-16,1944-01-07,,129726141,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,

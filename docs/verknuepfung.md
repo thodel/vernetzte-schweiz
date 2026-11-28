@@ -127,8 +127,12 @@ Strasse. Allgemeine Firmenwörter als Leitname («Schweizerische», «Café», �
 10/10, `möglich` 7/10. Vor der Regel zur Hausnummer an anderer Strasse waren 3 von 14
 `sicher` falsch, alle mit Beleg `zusatz`; danach 14/16.
 
-Basel hat bisher nur den Band 1862, die Telefonbücher beginnen 1881. Basel hat deshalb
-keine Stufe `sicher`.
+Basel hatte bis 27.11.2026 nur den Band 1862, die Telefonbücher beginnen 1881; die Stufe `sicher` kam
+dort nicht vor (sie verlangt höchstens 15 Jahre Abstand). Seit 28.11.2026 sind die Fraktur-Bände 1865, 1868,
+1870 und 1874 dabei (Gemini, Stichproben am Seitenbild 81/100 voll korrekt). Verknüpfte Basler
+Telefonbuch-Einträge 4 198 → 19 111, Paare 10 597 → 67 215, davon `sicher` 8 679 (1874 7 038, 1870 1 253,
+1868 388). Kurzprüfung von 15 zufälligen `sicher`-Paaren (Seed 1874): 11 klar richtig, 4 unklar (Firma oder
+Witwe ohne Namen im Telefonbuch), keines klar falsch; keine förmliche Stichprobe.
 
 ## Messung
 

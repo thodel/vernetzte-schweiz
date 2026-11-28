@@ -54,7 +54,7 @@ Adressseite.
 - Der Kartenpunkt ist der Mittelpunkt der Gemeinde (aus M1), nicht die Adresse. Die
   Karte lädt Leaflet von cdnjs und Kacheln von OpenStreetMap.
 - Fundstellen nennen Band und Seite. Seitenbilder: Telefonbücher bis 1910 (IIIF des
-  PTT-Archivs, M8), Adressbuch Basel 1862 (Digitaler Lesesaal des Staatsarchivs); für
+  PTT-Archivs, M8), Adressbücher Basel 1862–1874 (Digitaler Lesesaal des Staatsarchivs, Band-Link); für
   Aarau und die Telefonbücher 1911–1914 noch nicht.
 
 ## Berufe übersetzt
