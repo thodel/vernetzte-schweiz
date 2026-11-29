@@ -169,8 +169,29 @@ Inhaber). Die Stichprobe oben ist vor diesen Regeln gezogen und bleibt so gezäh
 | Basel | sicher¹ | 20 | 17 | 3 | 0 | 85 % |
 | Basel | wahrscheinlich | 20 | 17 | 1 | 2 | 85–95 % |
 | Basel | möglich | 20 | 16 | 1 | 3 | 80–95 % |
+| Zürich | sicher² | 20 | 20 | 0 | 0 | 100 % |
+| Zürich | wahrscheinlich² | 20 | 15 | 0 | 5 | 75–100 % |
+| Zürich | möglich² | 20 | 5 | 4 | 11 | 25–80 % |
 
 ¹ Gezogen am 29.11.2026, nach der Übernahme der Bände 1865–1874; vorher gab es in Basel keine Stufe `sicher`.
+² Gezogen am 29.11.2026 nach dem Stand 71dd1a1 (Nr. 321–380), je Stufe mit eigenem Seed
+(`20261129-zuerich-<Stufe>`); vorher war Zürich nicht gemessen.
+
+**Zürich.** `sicher` und `wahrscheinlich` tragen: kein falsches Paar unter 40. Die fünf
+unklaren Paare in `wahrscheinlich` sind häufige Namen an einer anderen Adresse
+(«Kaufmann, Jakob», «Frey, Robert») oder ein Vorname, der nur als Initiale passt. Die Stufe
+`möglich` erreicht die Schwelle von 80 % nicht, auch nicht im günstigsten Fall. Die vier
+Fehler:
+- «Filiale Manegg» ↔ «Filiale der Gasfabrik» (Nr. 369): als Firma verknüpft nur über
+  das Wort «Filiale»;
+- «Meyer & Germann» ↔ «Meier, Luise, Buchhalterin» (Nr. 370) und «Meyer-Hürlimann, Dr. med.»
+  ↔ «Meier, Karl, Abfuhrarbeiter» (Nr. 373): beide nur als Zusatz (`zusatz`) zu einem
+  anderen Treffer derselben Person hinzugekommen;
+- «Pestalozzi-Schulthess, H., Dr. jur.» 1914 ↔ «Pestalozzi, Herm., Med. Dr.» 1867
+  (Nr. 371): gleiches Haus, 47 Jahre und ein anderer Beruf.
+Die elf unklaren Paare liegen meist 20–30 Jahre auseinander (Bände 1867–1885 gegen
+Telefonbücher 1909–1914). Zürcher `möglich`-Paare (22 554 Entscheide, 7 % der Zürcher
+Entscheide) sind deshalb nur als Hinweis zu lesen.
 
 Nach der Ziehung kam eine Regel hinzu: Über 30 Jahre ist eine Verknüpfung höchstens
 `möglich`. Damit fiel ein Teil der Basler Paare der Stufe `wahrscheinlich` nach `möglich`

@@ -64,6 +64,42 @@
     "high": 0.85
    }
   ],
+  "2 (Zürich, gezogen 29.11.2026 nach 71dd1a1, Seed 20261129-zuerich-möglich)": [
+   {
+    "city": "zuerich",
+    "tier": "möglich",
+    "n": 20,
+    "richtig": 5,
+    "falsch": 4,
+    "unklar": 11,
+    "low": 0.25,
+    "high": 0.8
+   }
+  ],
+  "2 (Zürich, gezogen 29.11.2026 nach 71dd1a1, Seed 20261129-zuerich-sicher)": [
+   {
+    "city": "zuerich",
+    "tier": "sicher",
+    "n": 20,
+    "richtig": 20,
+    "falsch": 0,
+    "unklar": 0,
+    "low": 1.0,
+    "high": 1.0
+   }
+  ],
+  "2 (Zürich, gezogen 29.11.2026 nach 71dd1a1, Seed 20261129-zuerich-wahrscheinlich)": [
+   {
+    "city": "zuerich",
+    "tier": "wahrscheinlich",
+    "n": 20,
+    "richtig": 15,
+    "falsch": 0,
+    "unklar": 5,
+    "low": 0.75,
+    "high": 1.0
+   }
+  ],
   "2 (nach den Regeln gezogen; danach nur Nr. 273 und 295 behoben)": [
    {
     "city": "aarau",

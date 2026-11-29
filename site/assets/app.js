@@ -149,7 +149,7 @@
         el("tbody", {}, ...tiers.map(x => el("tr", {},
           el("td", {}, el("span", { class: `sw tier-${x.tier}` }), t["tier_" + x.tier]),
           el("td", {}, n(x.decisions)),
-          el("td", {}, x.precision ? `${Math.round(x.precision.low * 100)}–${pct(x.precision.high)}` : "–"))))),
+          el("td", {}, x.precision ? (Math.round(x.precision.low * 100) === Math.round(x.precision.high * 100) ? pct(x.precision.low) : `${Math.round(x.precision.low * 100)}–${pct(x.precision.high)}`) : "–"))))),
       c.id === "basel" ? el("p", { class: "sub note" }, t.links_gap) : "",
     ));
   }
