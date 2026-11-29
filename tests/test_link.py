@@ -113,8 +113,8 @@ class BigCityTest(unittest.TestCase):
 
 
 
-class BaselSicherTest(unittest.TestCase):
-    """Basel 1874, Stichprobe 29.11.2026 (data/review/m2_stichprobe.csv Nr. 302, 311, 319)."""
+class LinkCase:
+    """Kleine Adressbuch- und Telefonbuch-Datensätze für link_city."""
 
     AB_COLS = ("id", "city", "volume", "kind", "page", "entry_type", "surname", "alliance_name", "maiden_name",
                "forename", "title", "civil_status", "occupation", "origin", "street", "building_no",
@@ -140,6 +140,11 @@ class BaselSicherTest(unittest.TestCase):
         p = prepare_ptt(ptt)
         out, _ = link_city({"id": "basel"}, [p], ab_index(ab), {"Basel": ["1874"]})
         return {r["ab_id"] for r in out}
+
+
+
+class BaselSicherTest(LinkCase, unittest.TestCase):
+    """Basel 1874, Stichprobe 29.11.2026 (data/review/m2_stichprobe.csv Nr. 302, 311, 319)."""
 
     def test_firm_words(self):
         from link_ptt_ab import firm_key, firm_words
@@ -173,3 +178,37 @@ class BaselSicherTest(unittest.TestCase):
         ab = [self.ab("pers", "Siebenmann", street="Oberthor", no="226"),
               self.ab("firm", "Siebenmann Gebr.", street="Oberthor", no="226", entry_type="firma")]
         self.assertEqual(self.link(self.ptt("Siebenmann Gebr.", "Oberthor", "226"), ab), {"pers", "firm"})
+
+
+class ZuerichMoeglichTest(LinkCase, unittest.TestCase):
+    """Zürich, Stichprobe 29.11.2026 (data/review/m2_stichprobe.csv Nr. 369, 370, 373)."""
+
+    def test_same_forename_at_another_street_is_no_further_entry(self):
+        carl = self.ab("carl", "Meyer", "Dr. Carl", street="Hottingerstrasse", no="20")
+        carl["alliance_name"] = "Hürlimann"
+        karl = self.ab("karl", "Meier", "Karl", street="Schienengasse", no="20",
+                       text="— Karl, Abfuhrarbeiter, III Schienengasse 20.")
+        karl["occupation"] = "Abfuhrarbeiter"
+        ab = [carl, karl]
+        # Meier ist häufig: weitere Personen dieses Namens im Band
+        ab += [self.ab(f"m{i}", "Meier", fn, street="Langstrasse", no=str(i))
+               for i, fn in enumerate(("Anna", "Emil", "Fritz", "Hans", "Otto", "Paul"))]
+        p = self.ptt("Meyer-Hürlimann", "Hottingerstr.", "20", name2="Dr. med.", entity_type="person")
+        p["surname"], p["alliance_name"] = "Meyer", "Hürlimann"
+        self.assertEqual(self.link(p, ab), {"carl"})
+
+    def test_same_forename_at_another_street_only_for_rare_names(self):
+        from link_ptt_ab import forename_tokens, same_house_or_name, skey
+        from link_ptt_ab import stems
+        def rec(st, occ=""):
+            return {"_fn": forename_tokens("Karl"), "_st": skey(st), "_no": "20", "_occ": stems(occ)}
+        arzt = rec("Hottingerstrasse", "Arzt")
+        self.assertTrue(same_house_or_name(rec("Schienengasse", "Abfuhrarbeiter"), arzt))
+        self.assertFalse(same_house_or_name(rec("Schienengasse", "Abfuhrarbeiter"), arzt, common=True))
+        # gleicher Beruf oder keiner: dieselbe Person an zweiter Adresse («Wölfer, Louis, Sattler»)
+        self.assertTrue(same_house_or_name(rec("Strehlgasse", "Sattler"), rec("Schipfe", "Sattlermeister"), common=True))
+        self.assertTrue(same_house_or_name(rec("Schienengasse"), arzt, common=True))
+
+    def test_filiale_is_a_generic_firm_word(self):
+        ab = [self.ab("gas", "Filiale der Gasfabrik", street="Bahnhofstr.", no="92", entry_type="firma")]
+        self.assertEqual(self.link(self.ptt("Filiale Manegg", "Wollishofen", ""), ab), set())

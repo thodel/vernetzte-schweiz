@@ -85,7 +85,6 @@ e218044bd12,Q55133094,Eduard Dössekel,1810,1890,011757,101249950,wahrscheinlich
 e21bb503f32,Q15455167,Emil Adolf Hoffmann,1879,1963,,134892380,möglich,stadt,Aarau-Bezug (Namensvetter im Band),,aarau:1913-einwohner-173-L025
 e2240327033,Q18577955,Johann Jakob Müller,1812,1872,003668,1051654513,möglich,stadt,Basler Amt,ungeprüft,basel:C00799-1862
 e22a878ba7e,Q133371230,,1841,1912,,133710270,wahrscheinlich,stadt,Aarau-Bezug+Heimatort,,aarau:1879-gebaeude-007-E005
-e23040be915,Q133371230,,1841,1912,,133710270,wahrscheinlich,stadt,Aarau-Bezug+Heimatort,,aarau:1899-gebaeude-040-L032
 e233df638f4,Q27662066,Friedrich Siebenmann,1852,1928,014642,117339180,möglich,stadt,Aarau-Bezug,ungeprüft,aarau:1884-einwohner-048-L035
 e234f330979,Q19214099,Johann Jakob Bäbler,1836,1900,042720,116031255,wahrscheinlich,stadt,HLS-Artikel bestätigt+HLS nennt Aarau+HLS-Heimatort+Heimatort,"bestätigt: 1876–1900 Lehrer für Deutsch und Geschichte an der Kantonsschule Aarau, von Matt.",aarau:1884-einwohner-016-L049
 e2389d5a9a9,Q42182771,Hermann Hunziker,1840,1910,,1089402252,möglich,stadt,Aarau-Bezug (Namensvetter im Band),,aarau:1888-einwohner-113-L048
@@ -335,6 +334,7 @@ e7427ae0873,Q1079607,Christian Friedrich Göttisheim,1837,1896,004508,1016252978
 e74d00f9e3b,Q98399981,Johann Ludwig Meyer,1858,1935,,1181732182,möglich,stadt,Geburtsort weicht ab+Aarau-Bezug,,aarau:1896-gebaeude-087-L036
 e75087349ff,Q1337730,Johann Jakob Frey,1813,1865,022299,119498731,möglich,stadt,Basel-Bezug,ungeprüft,basel:1862-gebaeude-256-L023
 e753002ecb9,Q30005282,Carl Ferdinand Zimmermann,1816,1889,,1113614269,wahrscheinlich,stadt,Basel-Bezug+Basler Amt+Beruf,,basel:C01274-1862
+e75c585b62a,Q133371230,,1841,1912,,133710270,wahrscheinlich,stadt,Aarau-Bezug+Heimatort,,aarau:1899-gebaeude-040-L032
 e7602bdefc4,Q62098691,Johann Jakob Schneider,1822,1889,,1015350887,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-404-L071
 e76da3b293f,Q133456399,Anna Blattner,1866,1935,,,möglich,stadt,Aarau-Bezug (Namensvetter im Band),,aarau:1901-einwohner-099-L037
 e76e4e11c90,Q123861,Johann Jakob Bachofen,1815,1887,011480,118505645,möglich,stadt,Basel-Bezug (Namensvetter im Band),"bestätigt: Dr. iur. 1837, Prof. 1841 = «J. U. Dr» 1841. Tuchscherer, Traiteur und Bachofen-Brenner sind andere Personen (∞ erst 1865 Burckhardt)",basel:1862-einwohner-320-L050
@@ -1228,7 +1228,6 @@ e73384f84b6,Q124899321,Arnold Blaser,1852-08-09,1935-03-26,,,wahrscheinlich,tele
 e73e9e5dd82,Q131417866,Albert Franzoni,1857-12-25,1931-12-04,,,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e740dd89101,Q5745987,Johann Jakob Früh,1852-06-22,1938-04-08,031353,116840692,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e74935ff6e5,Q96322008,Albert Hofmann,1874-04-22,1948-11-03,045085,1080613307,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
-e74984723fb,Q21544101,Johannes Frei,1821-11-17,1900-01-01,,116749601,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e74c61ab1f4,Q141984383,Adolf Kiefer,1873-01-01,1932-01-01,,,möglich,telefonbuch,vorname:initiale+wirkungsort+beruf,,
 e74ecde8c55,Q78063442,Robert Guex,1881-04-20,1948-01-08,016250,1059898802,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e750385cf84,Q99305412,Jean de Muralt,1862-09-01,1935-01-11,043494,1053885741,möglich,telefonbuch,vorname:initiale+wohnort+beruf,,

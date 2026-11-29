@@ -189,6 +189,27 @@ Fehler:
   anderen Treffer derselben Person hinzugekommen;
 - «Pestalozzi-Schulthess, H., Dr. jur.» 1914 ↔ «Pestalozzi, Herm., Med. Dr.» 1867
   (Nr. 371): gleiches Haus, 47 Jahre und ein anderer Beruf.
+Die drei Fehler aus `zusatz` und «Filiale» sind seit 29.11.2026 (nach der Ziehung) behoben:
+- **Filiale.** «Filiale» und «Succursale» zählen zu den allgemeinen Firmen-Leitwörtern
+  (`GENERIC_FIRM`) und tragen nur noch mit gleicher Strasse.
+- **Zusatz an anderer Strasse.** Bei einem häufigen Namen (mehr als 5 Personen im Band) kommt ein
+  weiterer Eintrag mit gleichem Vornamen an einer anderen Strasse nur noch hinzu, wenn der Beruf
+  übereinstimmt oder der weitere Eintrag keinen Beruf nennt. Vorher reichte der gleiche
+  ausgeschriebene Vorname («Karl» = «Carl»). Bei seltenen Namen bleibt es dabei («Theophil»).
+- **Nicht übernommen:** «über 30 Jahre keine Initiale» (für den Pestalozzi-Fehler). Die Regel
+  hätte in den beurteilten Stichproben 13 richtige Basler Paare entfernt und nur 2 falsche
+  (Familienfirmen wie «Meyer, R. Fr., Fuhrhalterei» oder «Lüscher, C. & Co.» bleiben über
+  30 Jahre am selben Haus). Der Fehler Nr. 371 bleibt bekannt.
+
+Wirkung: 4 128 Paare weniger (4 102 Zusatzeinträge, 26 «Filialen»), keine neuen. Verknüpfte
+Telefonbuch-Einträge unverändert ausser Zürich (47 818 → 47 792, die Filialen). Eine
+Durchsicht von 30 zufällig gezogenen weggefallenen Zusatzpaaren (Seed
+`20261129-zusatz-weg-3`): 22 zu Recht entfernt, 5 zu Unrecht, 3 unklar. Die fünf sind
+dieselbe Person mit einer anders geschriebenen zweiten Adresse («Lgg., Mittelstr. 10» ↔
+«Mittelstrasse 10», «Krankenasyl Forchstr. 85» ↔ «Forchstrasse 85»). Eine erste Fassung ohne
+die Berufsbedingung hätte von 30 Paaren 10 zu Unrecht entfernt. Die Zürcher Stichprobe ist
+vor diesen Regeln gezogen und bleibt so gezählt.
+
 Die elf unklaren Paare liegen meist 20–30 Jahre auseinander (Bände 1867–1885 gegen
 Telefonbücher 1909–1914). Zürcher `möglich`-Paare (22 554 Entscheide, 7 % der Zürcher
 Entscheide) sind deshalb nur als Hinweis zu lesen.

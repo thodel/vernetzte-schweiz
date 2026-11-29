@@ -2,7 +2,7 @@
  "aarau": {
   "ptt_entries": 4681,
   "ptt_linked": 3893,
-  "pairs": 35766,
+  "pairs": 35564,
   "decisions": {
    "möglich": 3793,
    "sicher": 7185,
@@ -13,9 +13,9 @@
    "zu-schwach": 8274
   },
   "by_tier": {
-   "möglich": 6701,
-   "sicher": 16704,
-   "wahrscheinlich": 12361
+   "möglich": 6666,
+   "sicher": 16589,
+   "wahrscheinlich": 12309
   }
  },
  "basel": {
@@ -40,7 +40,7 @@
  "baden": {
   "ptt_entries": 3853,
   "ptt_linked": 2025,
-  "pairs": 5243,
+  "pairs": 5083,
   "decisions": {
    "kein-name": 2112,
    "sicher": 898,
@@ -51,15 +51,15 @@
    "mehrdeutig": 645
   },
   "by_tier": {
-   "sicher": 1702,
-   "möglich": 1031,
-   "wahrscheinlich": 2510
+   "sicher": 1670,
+   "möglich": 1026,
+   "wahrscheinlich": 2387
   }
  },
  "bern": {
   "ptt_entries": 54818,
   "ptt_linked": 27052,
-  "pairs": 101826,
+  "pairs": 101713,
   "decisions": {
    "kein-name": 387157,
    "wahrscheinlich": 16475,
@@ -70,15 +70,15 @@
    "sicher": 12347
   },
   "by_tier": {
-   "wahrscheinlich": 31194,
-   "möglich": 41770,
-   "sicher": 28862
+   "wahrscheinlich": 31155,
+   "möglich": 41752,
+   "sicher": 28806
   }
  },
  "lausanne": {
   "ptt_entries": 36529,
   "ptt_linked": 12595,
-  "pairs": 28137,
+  "pairs": 27487,
   "decisions": {
    "wahrscheinlich": 8468,
    "möglich": 4225,
@@ -89,28 +89,28 @@
    "sicher": 2323
   },
   "by_tier": {
-   "wahrscheinlich": 16447,
-   "möglich": 6954,
-   "sicher": 4736
+   "wahrscheinlich": 16018,
+   "möglich": 6831,
+   "sicher": 4638
   }
  },
  "zuerich": {
   "ptt_entries": 64459,
-  "ptt_linked": 47818,
-  "pairs": 585261,
+  "ptt_linked": 47792,
+  "pairs": 582258,
   "decisions": {
    "kein-name": 227976,
-   "möglich": 22554,
+   "möglich": 22528,
    "zu-schwach": 110688,
    "mehrdeutig": 120154,
    "wahrscheinlich": 131451,
-   "widerspruch": 90434,
+   "widerspruch": 90460,
    "sicher": 172973
   },
   "by_tier": {
-   "möglich": 33754,
-   "wahrscheinlich": 211258,
-   "sicher": 340249
+   "möglich": 33451,
+   "wahrscheinlich": 209733,
+   "sicher": 339074
   }
  }
 }

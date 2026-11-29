@@ -311,7 +311,8 @@ GENERIC_FIRM = {nkey(w) for w in (
     "gasthof", "gasthaus", "pension", "bank", "banque", "société", "compagnie", "caisse", "union",
     "internationale", "neue", "erste", "grand", "grande", "la", "le", "les", "zum", "zur", "aux", "au",
     "bureau", "büreau", "gesellschaft", "verein", "comptoir", "direktion", "verwaltung", "agentur",
-    "magasin", "maison", "atelier", "fabrik", "fabrique", "depot", "dépôt", "konsum", "volks")}
+    "magasin", "maison", "atelier", "fabrik", "fabrique", "depot", "dépôt", "konsum", "volks",
+    "filiale", "succursale")}
 
 
 # Wörter, die in Firmennamen nichts unterscheiden (Basel 1874: vier «Basler …-Versicherungs-Gesellschaften»
@@ -535,8 +536,8 @@ def same_numbers(a: dict, b: dict) -> bool:
     return bool(na & nb)
 
 
-def same_house_or_name(a: dict, b: dict) -> bool:
-    """Weiterer Eintrag derselben Person im Band nur bei gleicher Strasse oder Hausnummer oder
+def same_house_or_name(a: dict, b: dict, common: bool = False) -> bool:
+    """Weiterer Eintrag a derselben Person b im Band nur bei gleicher Strasse oder Hausnummer oder
     gleichem ausgeschriebenem Vornamen: in Bern teilen viele «J. Gerber» Initiale und Namen."""
     if a["_st"] and a["_st"] == b["_st"]:
         return True
@@ -547,6 +548,13 @@ def same_house_or_name(a: dict, b: dict) -> bool:
     other_street = sa and sb and sa[:3] != sb[:3] and sa not in sb and sb not in sa
     if a["_no"] and b["_no"] and num(a["_no"]) == num(b["_no"]) and not other_street:
         return True
+    if other_street and common:
+        # bei häufigen Namen trägt der gleiche Vorname an einer anderen Strasse nur mit gleichem Beruf
+        # oder ohne Berufsangabe in a («Meyer-Hürlimann, Dr. Carl, Hottingerstrasse 20» ≠ «Meier, Karl,
+        # Abfuhrarbeiter, Schienengasse 20»; «Wölfer, Louis, Sattler, Strehlgasse» = «Sattlermeister, Schipfe»)
+        oa, ob = a.get("_occ", set()), b.get("_occ", set())
+        if oa and not oa & ob:
+            return False
     full = lambda r: [k for k, initial in r["_fn"] if not initial]
     return bool(full(a)) and full(a) == full(b)
 
@@ -613,7 +621,8 @@ def link_city(city: dict, ptt: list[dict], idx: dict, volumes: dict[str, list[st
             # beiden Seiten («Püschel, A., Zuckerwarenfabrik» = «Püschel, A.») oder auf keiner
             # («Siebenmann, Gebr.») bleiben sie beisammen
             best += [(sc, ev + ["zusatz"], c) for sc, ev, c in scored
-                     if c["id"] not in ids and same_person(c, top_c) and same_house_or_name(c, top_c)
+                     if c["id"] not in ids and same_person(c, top_c)
+                     and same_house_or_name(c, top_c, n_surname > COMMON_SURNAME)
                      and (c["_firm"] == top_c["_firm"] or bool(c["_group"][2]) == bool(top_c["_group"][2]))]
             for s, ev, c in best:
                 out.append({
