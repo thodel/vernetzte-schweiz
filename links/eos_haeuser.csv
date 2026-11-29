@@ -6655,9 +6655,9 @@ ee59b5e3737,HGB_1_058_059,möglich,Freie Strasse 61,1423–1688,117,adresse,,,ab
 ef98475bb2c,HGB_1_058_059,wahrscheinlich,Freie Strasse 61,1423–1688,117,adresse,,,ptt,1887–1911,Freiestr. 61 | Freiestrasse 61
 efdae152154,HGB_1_058_059,möglich,Freie Strasse 61,1423–1688,117,adresse,,,ab,1868–1868,Freiestraße 61
 efec602d313,HGB_1_058_059,möglich,Freie Strasse 61,1423–1688,117,adresse,,,ab,1874–1874,Freiestr. 61
-e04a0014a4b,HGB_1_058_060,wahrscheinlich,Freie Strasse 63,1403–1682,66,adresse,,,ptt,1887–1888,Freiestrasse 63
 e12f288a6ba,HGB_1_058_060,wahrscheinlich,Freie Strasse 63,1403–1682,66,adresse,,,ptt,1892–1914,Freiestrasse 63
 e460027a7c1,HGB_1_058_060,möglich,Freie Strasse 63,1403–1682,66,adresse,,,ab,1868–1868,Freiestraße 63
+e595ba287d2,HGB_1_058_060,wahrscheinlich,Freie Strasse 63,1403–1682,66,adresse,,,ptt,1887–1888,Freiestrasse 63
 e83b0a69fba,HGB_1_058_060,wahrscheinlich,Freie Strasse 63,1403–1682,66,adresse,,,ptt,1911–1911,Freiestrasse 63
 ed92ff463ef,HGB_1_058_060,möglich,Freie Strasse 63,1403–1682,66,adresse,,,ab,1862–1874,Freie Straße 63 | Freiestr. 63 | Freiestraße 63
 e03ba5e5668,HGB_1_058_061,möglich,Freie Strasse 65,1420–1693,119,adresse,,,ab,1865–1868,Freiestr. 65 | Freiestraße 65
@@ -7356,6 +7356,7 @@ ecc61dbcd9a,HGB_1_058_143,möglich,Freie Strasse 26,1406–1695,31,adresse,,,ab,
 e0ae41ca9b1,HGB_1_058_146,wahrscheinlich,Freie Strasse 28,1437–1696,73,adresse,,,ptt,1903–1903,Freiestrasse 28
 e0c1f027a91,HGB_1_058_146,möglich,Freie Strasse 28,1437–1696,73,adresse,,,ab,1870–1870,Freiestraße 28
 e0f2cb5036c,HGB_1_058_146,wahrscheinlich,Freie Strasse 28,1437–1696,73,adresse,,,ptt,1901–1909,Freiestrasse 28
+e10d3cbc412,HGB_1_058_146,wahrscheinlich,Freie Strasse 28,1437–1696,73,adresse,,,ptt,1888–1888,Freiestrasse 28
 e2680b86a5f,HGB_1_058_146,möglich,Freie Strasse 28,1437–1696,73,adresse,,,ab,1870–1870,Freiestraße 28
 e28e62b4f5f,HGB_1_058_146,möglich,Freie Strasse 28,1437–1696,73,adresse,,,ab,1874–1874,Freiestr. 28
 e487d914d4c,HGB_1_058_146,möglich,Freie Strasse 28,1437–1696,73,adresse,,,ab,1874–1874,Freiestr. 28
@@ -7363,7 +7364,6 @@ e4b1010a1dd,HGB_1_058_146,wahrscheinlich,Freie Strasse 28,1437–1696,73,adresse
 e576d34cc35,HGB_1_058_146,wahrscheinlich,Freie Strasse 28,1437–1696,73,adresse,,,ptt,1913–1914,Freiestr. 28
 e5985101d02,HGB_1_058_146,möglich,Freie Strasse 28,1437–1696,73,adresse,,,ab,1874–1874,Freiestr. 28
 e623ca8240a,HGB_1_058_146,möglich,Freie Strasse 28,1437–1696,73,adresse,,,ab,1874–1874,Freiestr. 28
-e695133afce,HGB_1_058_146,wahrscheinlich,Freie Strasse 28,1437–1696,73,adresse,,,ptt,1888–1888,Freiestrasse 28
 e6b37aa525a,HGB_1_058_146,wahrscheinlich,Freie Strasse 28,1437–1696,73,adresse,,,ptt,1893–1914,Freiestr. 28 | Freiestrasse 28
 e70d32ee34b,HGB_1_058_146,möglich,Freie Strasse 28,1437–1696,73,adresse,,,ab,1874–1874,Freiestr. 28
 e74cb61d3b2,HGB_1_058_146,möglich,Freie Strasse 28,1437–1696,73,adresse,,,ab,1865–1868,Freiestraße 28
@@ -7392,6 +7392,7 @@ eeb6452fede,HGB_1_058_146,möglich,Freie Strasse 28,1437–1696,73,adresse,,,ab,
 e0ae41ca9b1,HGB_1_058_147,wahrscheinlich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ptt,1903–1903,Freiestrasse 28
 e0c1f027a91,HGB_1_058_147,möglich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ab,1870–1870,Freiestraße 28
 e0f2cb5036c,HGB_1_058_147,wahrscheinlich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ptt,1901–1909,Freiestrasse 28
+e10d3cbc412,HGB_1_058_147,wahrscheinlich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ptt,1888–1888,Freiestrasse 28
 e2680b86a5f,HGB_1_058_147,möglich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ab,1870–1870,Freiestraße 28
 e28e62b4f5f,HGB_1_058_147,möglich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ab,1874–1874,Freiestr. 28
 e487d914d4c,HGB_1_058_147,möglich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ab,1874–1874,Freiestr. 28
@@ -7400,7 +7401,6 @@ e576d34cc35,HGB_1_058_147,wahrscheinlich,"Freie Strasse 28, 30",1581–1603,15,a
 e5985101d02,HGB_1_058_147,möglich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ab,1874–1874,Freiestr. 28
 e5fb0e73d72,HGB_1_058_147,wahrscheinlich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ptt,1897–1897,Freiestrasse 30
 e623ca8240a,HGB_1_058_147,möglich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ab,1874–1874,Freiestr. 28
-e695133afce,HGB_1_058_147,wahrscheinlich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ptt,1888–1888,Freiestrasse 28
 e6b37aa525a,HGB_1_058_147,wahrscheinlich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ptt,1893–1914,Freiestr. 28 | Freiestrasse 28
 e70d32ee34b,HGB_1_058_147,möglich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ab,1874–1874,Freiestr. 28
 e74cb61d3b2,HGB_1_058_147,möglich,"Freie Strasse 28, 30",1581–1603,15,adresse,,,ab,1865–1868,Freiestraße 28
@@ -9218,6 +9218,7 @@ ec2783c697c,HGB_1_063_078,möglich,Gerbergasse 8,1405–1692,69,adresse,,,ab,187
 ee4bdc8a18d,HGB_1_063_078,möglich,Gerbergasse 8,1405–1692,69,adresse,,,ab,1865–1865,Gerbergasse 8
 ee74106ad3a,HGB_1_063_078,möglich,Gerbergasse 8,1405–1692,69,adresse,,,ab,1868–1870,Gerbergasse 8
 eefa1bd5b5a,HGB_1_063_078,möglich,Gerbergasse 8,1405–1692,69,adresse,,,ab,1862–1870,Gerbergasse 8
+e1cf95dd174,HGB_1_063_079,wahrscheinlich,Gerbergasse 10,1423–1697,50,adresse,,,ptt,1887–1887,Gerbergasse 10
 e29cf09473a,HGB_1_063_079,möglich,Gerbergasse 10,1423–1697,50,adresse,,,ab,1865–1865,Gerbergasse 10
 e44eec8109d,HGB_1_063_079,möglich,Gerbergasse 10,1423–1697,50,adresse,,,ab,1868–1870,Gerbergasse 10
 e5a93a6dffc,HGB_1_063_079,wahrscheinlich,Gerbergasse 10,1423–1697,50,adresse,,,ptt,1894–1895,Gerbergasse 10
@@ -9227,7 +9228,6 @@ e6b95aa7810,HGB_1_063_079,möglich,Gerbergasse 10,1423–1697,50,adresse,,,ab,18
 e71b679d629,HGB_1_063_079,möglich,Gerbergasse 10,1423–1697,50,adresse,,,ab,1862–1862,Gerbergasse 10
 e753e74a2a4,HGB_1_063_079,möglich,Gerbergasse 10,1423–1697,50,adresse,,,ab,1868–1870,Gerbergasse 10
 e9156336afb,HGB_1_063_079,möglich,Gerbergasse 10,1423–1697,50,adresse,,,ab,1862–1862,Gerbergasse 10
-ea125b8a87c,HGB_1_063_079,wahrscheinlich,Gerbergasse 10,1423–1697,50,adresse,,,ptt,1887–1887,Gerbergasse 10
 ec17048180a,HGB_1_063_079,wahrscheinlich,Gerbergasse 10,1423–1697,50,adresse,,,ptt,1887–1893,Gerbergasse 10
 ec1a9eed40b,HGB_1_063_079,möglich,Gerbergasse 10,1423–1697,50,adresse,,,ab,1862–1862,Gerbergasse 10
 ede8eb4d9bb,HGB_1_063_079,möglich,Gerbergasse 10,1423–1697,50,adresse,,,ab,1870–1870,Gerbergasse 10
@@ -23582,9 +23582,10 @@ e4085cfa7c7,HGB_1_159_137,möglich,Rheingasse 80,1610–1614,6,adresse,,,ab,1868
 e47a3b0ba7a,HGB_1_159_137,möglich,Rheingasse 80,1610–1614,6,adresse,,,ab,1865–1868,Rheingasse 80
 e4910578d44,HGB_1_159_137,möglich,Rheingasse 80,1610–1614,6,adresse,,,ab,1862–1862,Rheingasse 80
 e56faa9ef73,HGB_1_159_137,wahrscheinlich,Rheingasse 80,1610–1614,6,adresse,,,ptt,1912–1912,Rheingasse 80
+e76ac1a30d4,HGB_1_159_137,möglich,Rheingasse 80,1610–1614,6,adresse,,,ab,1874–1874,Rheingasse 80 u. 82
 e78a5c10b97,HGB_1_159_137,möglich,Rheingasse 80,1610–1614,6,adresse,,,ab,1870–1870,Rheingasse 80
 e95a50664f1,HGB_1_159_137,möglich,Rheingasse 80,1610–1614,6,adresse,,,ab,1865–1868,Rheingasse 80
-ea9165cb89e,HGB_1_159_137,wahrscheinlich,Rheingasse 80,1610–1614,6,adresse,,,ab+ptt,1870–1884,Rheingasse 80 | Rheingasse 80 u. 82
+ea9165cb89e,HGB_1_159_137,wahrscheinlich,Rheingasse 80,1610–1614,6,adresse,,,ab+ptt,1870–1884,Rheingasse 80
 ebf364b81ca,HGB_1_159_137,möglich,Rheingasse 80,1610–1614,6,adresse,,,ab,1862–1870,Rheingasse 80
 ec17bd7329c,HGB_1_159_137,möglich,Rheingasse 80,1610–1614,6,adresse,,,ab,1870–1870,Rheingasse 80
 ee39386abbe,HGB_1_159_137,möglich,Rheingasse 80,1610–1614,6,adresse,,,ab,1865–1865,Rheingasse 80
@@ -31072,8 +31073,8 @@ e63af913b3c,HGB_1_214_012,möglich,Steinentorstrasse 1,1543–1610,10,adresse,,,
 e63d172c946,HGB_1_214_012,möglich,Steinentorstrasse 1,1543–1610,10,adresse,,,ab,1865–1870,Steinenthorstraße 1
 e6be59d7a33,HGB_1_214_012,möglich,Steinentorstrasse 1,1543–1610,10,adresse,,,ab,1865–1874,Steinenthorstr. 1 | Steinenthorstraße 1
 ea8feef9aba,HGB_1_214_012,möglich,Steinentorstrasse 1,1543–1610,10,adresse,,,ab,1862–1862,Steinenthorstraße 1
+eca470ca7ec,HGB_1_214_012,wahrscheinlich,Steinentorstrasse 1,1543–1610,10,adresse,,,ptt,1882–1911,Steinenthorstr. 1 | Steinenthorstrasse 1
 eccbf9ce596,HGB_1_214_012,möglich,Steinentorstrasse 1,1543–1610,10,adresse,,,ab,1868–1868,Steinenthorstraße 1
-ee808beeadc,HGB_1_214_012,wahrscheinlich,Steinentorstrasse 1,1543–1610,10,adresse,,,ptt,1882–1911,Steinenthorstr. 1 | Steinenthorstrasse 1
 efe469528e0,HGB_1_214_012,möglich,Steinentorstrasse 1,1543–1610,10,adresse,,,ab,1862–1862,Steinenthorstraße 1
 e02b2068888,HGB_1_214_013,möglich,Steinentorstrasse 1 und Klosterberg 4,1438–1531,30,adresse,,,ab,1865–1865,Klosterberg 4
 e060b3afb90,HGB_1_214_013,möglich,Steinentorstrasse 1 und Klosterberg 4,1438–1531,30,adresse,,,ab,1874–1874,Klosterberg 4
@@ -31107,10 +31108,10 @@ ea78797683a,HGB_1_214_013,möglich,Steinentorstrasse 1 und Klosterberg 4,1438–
 ea8feef9aba,HGB_1_214_013,möglich,Steinentorstrasse 1 und Klosterberg 4,1438–1531,30,adresse,,,ab,1862–1862,Steinenthorstraße 1
 eae446e693e,HGB_1_214_013,möglich,Steinentorstrasse 1 und Klosterberg 4,1438–1531,30,adresse,,,ab,1870–1870,Steinenthorstraße 4
 eb927e3e23c,HGB_1_214_013,möglich,Steinentorstrasse 1 und Klosterberg 4,1438–1531,30,adresse,,,ab,1862–1862,Steinenthorstraße 4
+eca470ca7ec,HGB_1_214_013,wahrscheinlich,Steinentorstrasse 1 und Klosterberg 4,1438–1531,30,adresse,,,ptt,1882–1911,Steinenthorstr. 1 | Steinenthorstrasse 1
 eccbf9ce596,HGB_1_214_013,möglich,Steinentorstrasse 1 und Klosterberg 4,1438–1531,30,adresse,,,ab,1868–1868,Steinenthorstraße 1
 ed8eb079245,HGB_1_214_013,möglich,Steinentorstrasse 1 und Klosterberg 4,1438–1531,30,adresse,,,ab,1862–1862,Klosterberg 4
 edd181df743,HGB_1_214_013,möglich,Steinentorstrasse 1 und Klosterberg 4,1438–1531,30,adresse,,,ab,1874–1874,Steinenthorstr. 4
-ee808beeadc,HGB_1_214_013,wahrscheinlich,Steinentorstrasse 1 und Klosterberg 4,1438–1531,30,adresse,,,ptt,1882–1911,Steinenthorstr. 1 | Steinenthorstrasse 1
 eea4ef19111,HGB_1_214_013,möglich,Steinentorstrasse 1 und Klosterberg 4,1438–1531,30,adresse,,,ab,1862–1862,Steinenthorstraße 4
 eece0911246,HGB_1_214_013,möglich,Steinentorstrasse 1 und Klosterberg 4,1438–1531,30,adresse,,,ab,1870–1870,Klosterberg 4
 eedb421d863,HGB_1_214_013,möglich,Steinentorstrasse 1 und Klosterberg 4,1438–1531,30,adresse,,,ab,1868–1868,Steinenthorstraße 4

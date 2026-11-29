@@ -130,12 +130,24 @@ Strasse. Allgemeine Firmenwörter als Leitname («Schweizerische», «Café», �
 Basel hatte bis 27.11.2026 nur den Band 1862, die Telefonbücher beginnen 1881; die Stufe `sicher` kam
 dort nicht vor (sie verlangt höchstens 15 Jahre Abstand). Seit 28.11.2026 sind die Fraktur-Bände 1865, 1868,
 1870 und 1874 dabei (Gemini, Stichproben am Seitenbild 81/100 voll korrekt). Verknüpfte Basler
-Telefonbuch-Einträge 4 198 → 19 111, Paare 10 597 → 67 215, davon `sicher` 8 679 (1874 7 038, 1870 1 253,
+Telefonbuch-Einträge 4 198 → 19 111, Paare 10 597 → 67 215 (Stand 28.11.), davon `sicher` 8 679 (1874 7 038, 1870 1 253,
 1868 388). Stichprobe 29.11.2026 (20 zufällige `sicher`-Paare, Seed 20261129, Nr. 301–320 unten): 17 richtig,
 3 falsch. Zwei Fehler (Nr. 302, 319) sind dieselbe Lücke: «Basler Feuerversicherungsgesellsch.» wird mit der
 Lebensversicherungs-Gesellschaft am selben Haus verknüpft, weil alle vier Basler Gesellschaften an der
 Elisabethenstrasse 46 mit «Basler» beginnen. Der dritte (Nr. 311) verbindet die Firma Iselin & Cie. mit der
 Rentière Carolina Iselin am selben Haus, obwohl die Firma im Band selbst steht.
+
+Beide Lücken sind seit 29.11.2026 geschlossen. (1) Hat eine Firma ein allgemeines Leitwort
+(`GENERIC_FIRM`, z. B. «Basler», «Bank», «Café»), muss am selben Haus ein weiteres Namenswort passen
+(`firm_words`: «Feuer…» gegen «… gegen Feuerschaden»). (2) Zusatzeinträge derselben Person verbinden eine
+Firma ohne Vornamen nicht mehr mit einer Person mit Vornamen nur über die gleiche Hausnummer; mit Vornamen auf
+beiden Seiten («Püschel, A., Zuckerwarenfabrik») oder auf keiner («Siebenmann, Gebr.») bleiben sie beisammen.
+Wirkung über alle Städte: 20 544 Paare weniger (fast alle Zusatzeinträge), 17 neu; verknüpfte
+Telefonbuch-Einträge 0,1–0,5 % weniger (Basel 19 111 → 19 011, Zürich 47 906 → 47 818). Durchsicht von 30
+zufälligen weggefallenen Paaren: 14 zu Recht entfernt (z. B. «Meili, Julius» ≠ «Meili & Briner», «Bank für
+elektrische Unternehmungen» ≠ «Bank in Zürich»), 5 zu Unrecht (dieselbe Firma, einmal als Person gelesen:
+«Weiss, Gebr.», «Reichert, Gebrüder», «Engelhardt, Louis» / «Engelhardt & Cie.»), 11 unklar (Firma oder
+Inhaber). Die Stichprobe oben ist vor diesen Regeln gezogen und bleibt so gezählt.
 
 ## Messung
 

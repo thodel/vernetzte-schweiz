@@ -111,3 +111,65 @@ class BigCityTest(unittest.TestCase):
         self.assertTrue(same_house_or_name(rec("", "Längg., Gesellschaftsstrasse", "18a"),
                                            rec("", "Gesellschaftsstrasse", "18a")))
 
+
+
+class BaselSicherTest(unittest.TestCase):
+    """Basel 1874, Stichprobe 29.11.2026 (data/review/m2_stichprobe.csv Nr. 302, 311, 319)."""
+
+    AB_COLS = ("id", "city", "volume", "kind", "page", "entry_type", "surname", "alliance_name", "maiden_name",
+               "forename", "title", "civil_status", "occupation", "origin", "street", "building_no",
+               "building_no_system", "phone_flag", "parse_confidence", "text", "municipality", "district")
+    PTT_COLS = ("id", "year", "name1", "name2", "supplement", "street", "entity_type", "surname", "alliance_name",
+                "forename", "initials", "title", "occupation", "street_name", "house_no", "municipality_1914")
+
+    def ab(self, i, surname, forename="", street="", no="", entry_type="person", text=""):
+        r = dict.fromkeys(self.AB_COLS, "")
+        r.update(id=i, city="basel", volume="1874", surname=surname, forename=forename, street=street,
+                 building_no=no, entry_type=entry_type, municipality="Basel", phone_flag="0",
+                 text=text or f"{surname} {forename}")
+        return r
+
+    def ptt(self, name1, street, no, name2="", entity_type="firma"):
+        r = dict.fromkeys(self.PTT_COLS, "")
+        r.update(id="ptt:x", year="1883", name1=name1, name2=name2, entity_type=entity_type,
+                 street=f"{street} {no}", street_name=street, house_no=no, municipality_1914="Basel")
+        return r
+
+    def link(self, ptt, ab):
+        from link_ptt_ab import ab_index, link_city, prepare_ptt
+        p = prepare_ptt(ptt)
+        out, _ = link_city({"id": "basel"}, [p], ab_index(ab), {"Basel": ["1874"]})
+        return {r["ab_id"] for r in out}
+
+    def test_firm_words(self):
+        from link_ptt_ab import firm_key, firm_words
+        f = lambda n: firm_words(n, firm_key(n))  # noqa: E731
+        self.assertEqual(f("Basler Feuerversicherungsgesellsch."),
+                         f("Basler Versicherungs-Gesellschaft gegen Feuerschaden"))
+        self.assertFalse(f("Basler Feuerversicherungsgesellsch.") & f("Basler Lebensversicherungs-Gesellschaft"))
+
+    def test_generic_firm_needs_a_further_word(self):
+        ab = [self.ab(f"a{i}", n, street="Elisabethenstr.", no="46", entry_type="firma")
+              for i, n in enumerate(("Basler Lebensversicherungs-Gesellschaft",
+                                     "Basler Versicherungs-Gesellschaft gegen Feuerschaden",
+                                     "Basler Rückversicherungs-Gesellschaft",
+                                     "Basler Transportversicherungs-Gesellschaft"))]
+        self.assertEqual(self.link(self.ptt("Basler Feuerversicherungsgesellsch.", "Elisabethenstr.", "46"), ab),
+                         {"a1"})
+
+    def test_firm_does_not_pull_in_a_person_at_the_same_house(self):
+        ab = [self.ab("firm", "Iselin u. Comp.", street="Rittergasse", no="22", entry_type="firma"),
+              self.ab("caro", "Iselin", "Carolina", street="Ritterg.", no="22", text="— Carolina, Rent., 22 Ritterg.")]
+        self.assertEqual(self.link(self.ptt("Iselin & Cie.", "Rittergasse", "22"), ab), {"firm"})
+
+    def test_firm_and_person_with_forenames_stay_together(self):
+        ab = [self.ab("pers", "Püschel", "A.", street="Centralstr.", no="117"),
+              self.ab("firm", "Püschel", "A.", street="Centralstr.", no="117", entry_type="firma")]
+        p = self.ptt("Püschel", "Centralstr.", "117", name2="A.", entity_type="person")
+        p["surname"], p["forename"] = "Püschel", "A."
+        self.assertEqual(self.link(p, ab), {"pers", "firm"})
+
+    def test_firm_and_person_without_forenames_stay_together(self):
+        ab = [self.ab("pers", "Siebenmann", street="Oberthor", no="226"),
+              self.ab("firm", "Siebenmann Gebr.", street="Oberthor", no="226", entry_type="firma")]
+        self.assertEqual(self.link(self.ptt("Siebenmann Gebr.", "Oberthor", "226"), ab), {"pers", "firm"})

@@ -314,11 +314,30 @@ GENERIC_FIRM = {nkey(w) for w in (
     "magasin", "maison", "atelier", "fabrik", "fabrique", "depot", "dépôt", "konsum", "volks")}
 
 
+# Wörter, die in Firmennamen nichts unterscheiden (Basel 1874: vier «Basler …-Versicherungs-Gesellschaften»
+# an der Elisabethenstrasse 46)
+FIRM_STOP = {nkey(w)[:4] for w in (
+    "gegen", "und", "für", "fuer", "der", "die", "das", "des", "den", "dem", "von", "vom", "auf", "pour", "sur",
+    "versicherung", "versicherungs", "assurance", "assurances", "actien", "aktien", "comp", "söhne", "gebrüder",
+    "nachfolger")} | {g[:4] for g in GENERIC_FIRM}
+
+
+def firm_words(name: str, key: str) -> set[str]:
+    """Unterscheidende Namenswörter einer Firma ohne ihren Leitnamen («Basler Feuerversicherungsgesellsch.» → feuer)."""
+    return {nkey(w)[:4] for w in re.findall(r"[A-Za-zÀ-ÿ]{4,}", name or "")} - FIRM_STOP - {key[:4], ""}
+
+
 def score(p: dict, c: dict, city: str) -> tuple[int, list[str]] | None:
     """Punkte und Belege eines Kandidaten, None bei Widerspruch."""
     ev, s = [], 0
     if p["_firm"] and p["_sk"] in GENERIC_FIRM and not (p["_st"] and p["_st"] == c["_st"]):
         return None
+    if p["_firm"] and c["_firm"] and p["_sk"] in GENERIC_FIRM:
+        # gleicher allgemeiner Leitname am selben Haus: ein weiteres Namenswort muss passen
+        # («Basler Feuerversicherung» ≠ «Basler Lebensversicherungs-Gesellschaft»)
+        wp, wc = firm_words(p["name1"], p["_sk"]), firm_words(f"{c['surname']} {c['forename']}", p["_sk"])
+        if wp and wc and not wp & wc:
+            return None
     if not p["_firm"] and c["_firm"] and p.get("_firmlike"):
         # «Oehler | A. & Co.»: als Person gelesen, aber eine Firma; die Firma des Adressbuchs vor ihrem Inhaber
         s += 1
@@ -589,8 +608,13 @@ def link_city(city: dict, ptt: list[dict], idx: dict, volumes: dict[str, list[st
             # Gebäudeverzeichnis), nicht nur der mit den meisten Punkten
             ids = {c["id"] for _, _, c in best}
             top_c = best[0][2]
+            # eine Firma ohne Vornamen und eine Person mit Vornamen am selben Haus sind nicht derselbe Eintrag
+            # (Basel 1874: «Iselin u. Comp., 22 Rittergasse» ≠ «Iselin, Carolina, Rent.»); mit Vornamen auf
+            # beiden Seiten («Püschel, A., Zuckerwarenfabrik» = «Püschel, A.») oder auf keiner
+            # («Siebenmann, Gebr.») bleiben sie beisammen
             best += [(sc, ev + ["zusatz"], c) for sc, ev, c in scored
-                     if c["id"] not in ids and same_person(c, top_c) and same_house_or_name(c, top_c)]
+                     if c["id"] not in ids and same_person(c, top_c) and same_house_or_name(c, top_c)
+                     and (c["_firm"] == top_c["_firm"] or bool(c["_group"][2]) == bool(top_c["_group"][2]))]
             for s, ev, c in best:
                 out.append({
                     "ptt_id": p["id"], "ab_id": c["id"], "city": city["id"], "ptt_year": p["year"],
