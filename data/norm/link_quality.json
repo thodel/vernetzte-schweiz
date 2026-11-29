@@ -52,6 +52,18 @@
     "high": 0.675
    }
   ],
+  "2 (Basel sicher, gezogen 29.11.2026 nach der Übernahme 1865–1874, Seed 20261129)": [
+   {
+    "city": "basel",
+    "tier": "sicher",
+    "n": 20,
+    "richtig": 17,
+    "falsch": 3,
+    "unklar": 0,
+    "low": 0.85,
+    "high": 0.85
+   }
+  ],
   "2 (nach den Regeln gezogen; danach nur Nr. 273 und 295 behoben)": [
    {
     "city": "aarau",

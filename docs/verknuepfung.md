@@ -131,8 +131,11 @@ Basel hatte bis 27.11.2026 nur den Band 1862, die Telefonbücher beginnen 1881; 
 dort nicht vor (sie verlangt höchstens 15 Jahre Abstand). Seit 28.11.2026 sind die Fraktur-Bände 1865, 1868,
 1870 und 1874 dabei (Gemini, Stichproben am Seitenbild 81/100 voll korrekt). Verknüpfte Basler
 Telefonbuch-Einträge 4 198 → 19 111, Paare 10 597 → 67 215, davon `sicher` 8 679 (1874 7 038, 1870 1 253,
-1868 388). Kurzprüfung von 15 zufälligen `sicher`-Paaren (Seed 1874): 11 klar richtig, 4 unklar (Firma oder
-Witwe ohne Namen im Telefonbuch), keines klar falsch; keine förmliche Stichprobe.
+1868 388). Stichprobe 29.11.2026 (20 zufällige `sicher`-Paare, Seed 20261129, Nr. 301–320 unten): 17 richtig,
+3 falsch. Zwei Fehler (Nr. 302, 319) sind dieselbe Lücke: «Basler Feuerversicherungsgesellsch.» wird mit der
+Lebensversicherungs-Gesellschaft am selben Haus verknüpft, weil alle vier Basler Gesellschaften an der
+Elisabethenstrasse 46 mit «Basler» beginnen. Der dritte (Nr. 311) verbindet die Firma Iselin & Cie. mit der
+Rentière Carolina Iselin am selben Haus, obwohl die Firma im Band selbst steht.
 
 ## Messung
 
@@ -151,8 +154,11 @@ Witwe ohne Namen im Telefonbuch), keines klar falsch; keine förmliche Stichprob
 | Aarau | sicher | 20 | 19 | 0 | 1 | 95–100 % |
 | Aarau | wahrscheinlich | 20 | 18 | 0 | 2 | 90–100 % |
 | Aarau | möglich | 20 | 18 | 0 | 2 | 90–100 % |
+| Basel | sicher¹ | 20 | 17 | 3 | 0 | 85 % |
 | Basel | wahrscheinlich | 20 | 17 | 1 | 2 | 85–95 % |
 | Basel | möglich | 20 | 16 | 1 | 3 | 80–95 % |
+
+¹ Gezogen am 29.11.2026, nach der Übernahme der Bände 1865–1874; vorher gab es in Basel keine Stufe `sicher`.
 
 Nach der Ziehung kam eine Regel hinzu: Über 30 Jahre ist eine Verknüpfung höchstens
 `möglich`. Damit fiel ein Teil der Basler Paare der Stufe `wahrscheinlich` nach `möglich`

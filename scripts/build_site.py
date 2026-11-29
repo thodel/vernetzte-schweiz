@@ -57,7 +57,8 @@ def main() -> None:
     # Verknüpfung Telefonbuch ↔ Adressbuch (M2)
     link_stats = json.loads((NORM / "link_stats.json").read_text(encoding="utf-8"))
     quality = json.loads((NORM / "link_quality.json").read_text(encoding="utf-8"))
-    held_out = next(v for k, v in quality["precision"].items() if k.startswith("2"))
+    # alle nach den Regeln gezogenen Stichproben («2 …»), z. B. Basel «sicher» erst nach der Übernahme 1865–1874
+    held_out = [q for k, v in quality["precision"].items() if k.startswith("2") for q in v]
     links = []
     for c in cfg["city"]:
         ls = link_stats.get(c["id"], {})
