@@ -52,6 +52,18 @@
     "high": 0.675
    }
   ],
+  "1 (Zürich möglich, gezogen 29.11.2026 nach 71dd1a1, Seed 20261129-zuerich-möglich; danach Regeln angepasst)": [
+   {
+    "city": "zuerich",
+    "tier": "möglich",
+    "n": 20,
+    "richtig": 5,
+    "falsch": 4,
+    "unklar": 11,
+    "low": 0.25,
+    "high": 0.8
+   }
+  ],
   "2 (Basel sicher, gezogen 29.11.2026 nach der Übernahme 1865–1874, Seed 20261129)": [
    {
     "city": "basel",
@@ -64,16 +76,52 @@
     "high": 0.85
    }
   ],
-  "2 (Zürich, gezogen 29.11.2026 nach 71dd1a1, Seed 20261129-zuerich-möglich)": [
+  "2 (Bern, gezogen 30.11.2026 nach ce6c383, Seed 20261129-bern-möglich)": [
+   {
+    "city": "bern",
+    "tier": "möglich",
+    "n": 20,
+    "richtig": 11,
+    "falsch": 1,
+    "unklar": 8,
+    "low": 0.55,
+    "high": 0.95
+   }
+  ],
+  "2 (Bern, gezogen 30.11.2026 nach ce6c383, Seed 20261129-bern-sicher)": [
+   {
+    "city": "bern",
+    "tier": "sicher",
+    "n": 20,
+    "richtig": 20,
+    "falsch": 0,
+    "unklar": 0,
+    "low": 1.0,
+    "high": 1.0
+   }
+  ],
+  "2 (Bern, gezogen 30.11.2026 nach ce6c383, Seed 20261129-bern-wahrscheinlich)": [
+   {
+    "city": "bern",
+    "tier": "wahrscheinlich",
+    "n": 20,
+    "richtig": 15,
+    "falsch": 1,
+    "unklar": 4,
+    "low": 0.75,
+    "high": 0.95
+   }
+  ],
+  "2 (Zürich möglich, neu gezogen 30.11.2026 nach ce6c383, Seed 20261130-zuerich-möglich)": [
    {
     "city": "zuerich",
     "tier": "möglich",
     "n": 20,
-    "richtig": 5,
-    "falsch": 4,
-    "unklar": 11,
-    "low": 0.25,
-    "high": 0.8
+    "richtig": 13,
+    "falsch": 1,
+    "unklar": 6,
+    "low": 0.65,
+    "high": 0.95
    }
   ],
   "2 (Zürich, gezogen 29.11.2026 nach 71dd1a1, Seed 20261129-zuerich-sicher)": [

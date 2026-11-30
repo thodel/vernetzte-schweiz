@@ -171,11 +171,20 @@ Inhaber). Die Stichprobe oben ist vor diesen Regeln gezogen und bleibt so gezäh
 | Basel | möglich | 20 | 16 | 1 | 3 | 80–95 % |
 | Zürich | sicher² | 20 | 20 | 0 | 0 | 100 % |
 | Zürich | wahrscheinlich² | 20 | 15 | 0 | 5 | 75–100 % |
-| Zürich | möglich² | 20 | 5 | 4 | 11 | 25–80 % |
+| Zürich | möglich³ | 20 | 13 | 1 | 6 | 65–95 % |
+| Bern | sicher⁴ | 20 | 20 | 0 | 0 | 100 % |
+| Bern | wahrscheinlich⁴ | 20 | 15 | 1 | 4 | 75–95 % |
+| Bern | möglich⁴ | 20 | 11 | 1 | 8 | 55–95 % |
 
 ¹ Gezogen am 29.11.2026, nach der Übernahme der Bände 1865–1874; vorher gab es in Basel keine Stufe `sicher`.
 ² Gezogen am 29.11.2026 nach dem Stand 71dd1a1 (Nr. 321–380), je Stufe mit eigenem Seed
 (`20261129-zuerich-<Stufe>`); vorher war Zürich nicht gemessen.
+³ Neu gezogen am 30.11.2026 nach dem Stand ce6c383 (Nr. 441–460, Seed `20261130-zuerich-möglich`),
+nur aus Telefonbuch-Einträgen, die in keiner früheren Stichprobe vorkamen. Die erste Zürcher
+`möglich`-Stichprobe (Nr. 361–380: 5 richtig, 4 falsch, 11 unklar, 25–80 %) hat danach Regeln
+geändert und zählt deshalb als Stichprobe 1.
+⁴ Gezogen am 30.11.2026 nach dem Stand ce6c383 (Nr. 381–440), je Stufe mit eigenem Seed
+(`20261129-bern-<Stufe>`); vorher war Bern nicht gemessen.
 
 **Zürich.** `sicher` und `wahrscheinlich` tragen: kein falsches Paar unter 40. Die fünf
 unklaren Paare in `wahrscheinlich` sind häufige Namen an einer anderen Adresse
@@ -211,8 +220,23 @@ die Berufsbedingung hätte von 30 Paaren 10 zu Unrecht entfernt. Die Zürcher St
 vor diesen Regeln gezogen und bleibt so gezählt.
 
 Die elf unklaren Paare liegen meist 20–30 Jahre auseinander (Bände 1867–1885 gegen
-Telefonbücher 1909–1914). Zürcher `möglich`-Paare (22 554 Entscheide, 7 % der Zürcher
-Entscheide) sind deshalb nur als Hinweis zu lesen.
+Telefonbücher 1909–1914).
+
+Die neue Zürcher `möglich`-Stichprobe nach diesen Regeln (³) liegt bei 65–95 %: ein Fehler
+(«Kleiber, Frau H.» ↔ «Kleiber, Dr., Chemiker», Nr. 453, Ehefrau und Mann) und sechs unklare Paare,
+meist derselbe Name und Vorname über 20–30 Jahre ohne gleiche Adresse. Ob die Stufe die
+Schwelle von 80 % erreicht, hängt an diesen unklaren Paaren; sie ist weiter nur als Hinweis
+zu lesen.
+
+**Bern.** `sicher` ist fehlerfrei, auch über die Umnummerierung der Hausnummern
+(«Wyss, K. J., Gurtengasse 232» 1875 = «Gurtengasse 28» 1884). Die beiden Fehler:
+- «Demme, Gebrüder, Liqueurfabrik» ↔ «Demme, Frau Prof.» am selben Haus (Nr. 417): als Zusatz
+  dazugekommen, eine Firma und eine Witwe;
+- «Giroud, E., Wirt» 1893 ↔ «Giroud-Meyer, Musiklehrer» 1864 (Nr. 428).
+Die unklaren Paare in `möglich` sind wie in Zürich meist Vater oder Sohn («Studer, Bernh.,
+Lieutenant» 1905 ↔ «Studer-Steinhäuslin, Bernh., Sohn, Apotheker» 1875) oder derselbe Name
+über 20 und mehr Jahre ohne gleiche Adresse. Wie in Zürich erreicht `möglich` die 80 % nur
+im günstigen Fall.
 
 Nach der Ziehung kam eine Regel hinzu: Über 30 Jahre ist eine Verknüpfung höchstens
 `möglich`. Damit fiel ein Teil der Basler Paare der Stufe `wahrscheinlich` nach `möglich`
