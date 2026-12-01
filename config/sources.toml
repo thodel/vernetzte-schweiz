@@ -16,7 +16,7 @@ year_to = 1914
 id = "aarau"
 label = "Aarau"
 repo = "thodel/adressbuecher-aarau"
-commit = "89383e64b411f11acd0aeb300317ca236ee4bb6c"
+commit = "236d006b04706ecf5d704a0c781d14c310a9346f"
 site = "https://thodel.github.io/adressbuecher-aarau/"
 authority = "data/csv/10_authority_links.csv"
 # Verzeichnis der neuen Hausnumerierung 1900 (neue Nr. → alte Nr.): Telefonbücher ab 1900 nummerieren neu,

@@ -55,7 +55,6 @@ e145daba7c8,Q1529558,Max Wolfinger,1837,1913,,1089646674,wahrscheinlich,stadt,Aa
 e1464bd4ea0,Q78074454,Heinrich Wäffler,1843,1917,049180,1050008898,wahrscheinlich,stadt,HLS-Artikel bestätigt+HLS nennt Aarau+HLS-Heimatort+Heimatort,"bestätigt: 1877–1908 Turnlehrer am Töchterinstitut Aarau, von Basel.",aarau:1888-einwohner-136-L043
 e14779e34ab,Q15805984,Dietrich Holzach,1836,1905,,,möglich,stadt,Aarau-Bezug (Namensvetter im Band),,aarau:1888-einwohner-113-L009
 e14c42a7ec5,Q1622649,Wilhelm Vischer-Bilfinger,1808,1874,032175,118768670,möglich,stadt,Basel-Bezug+Basler Amt,"bestätigt: Prof. griech. Philologie ab 1836, Mitgründer Antiquar. Gesellschaft = Präsident Ges. f. vaterländ. Alterthümer 1862; ∞ 1832 Bilfinger",basel:C01195-1862
-e14e96961b1,Q96281560,Anton Camenzind,1825,1888,005227,1053322666,möglich,stadt,Heimatort,ungeprüft,aarau:1877-gebaeude-053-E015
 e155988a485,Q15805984,Dietrich Holzach,1836,1905,,,wahrscheinlich,stadt,Aarau-Bezug,,aarau:1899-gebaeude-028-L016
 e15dfd80930,Q66310896,Rudolf Löw,1832,1898,,1084238144,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,,basel:C00678-1862
 e164603b05a,Q65997485,Julius Frey,1855,1925,042084,1017289751,wahrscheinlich,stadt,HLS-Artikel bestätigt+HLS nennt Aarau,"bestätigt: 1881–1889 Vizedirektor der Aargauischen Bank, von Möhlin.",aarau:1877-gebaeude-027-E043
@@ -71,7 +70,9 @@ e1ad55bc30a,Q19125783,Albert Schumann,1835,1897,,131881906,wahrscheinlich,stadt,
 e1af3482257,Q695664,Arnold Künzli,1832,1908,003776,138320128,möglich,stadt,Heimatort,ungeprüft,aarau:1869-gebaeude-040-E042
 e1b038e96e6,Q1529558,Max Wolfinger,1837,1913,,1089646674,wahrscheinlich,stadt,Aarau-Bezug+Heimatort,,aarau:1896-gebaeude-100-L050
 e1c3190ea36,Q1696019,Johann Rudolf Geigy-Merian,1830,1917,004500,116495898,möglich,stadt,Basel-Bezug (Namensvetter im Band),"bestätigt: Zivilrichter 1857-64 = Civilgericht 1862, Kaufmann; ∞ Merian. Achtung: Einträge J. J./Joh. Ludw./Joh. Merian ohne Geigy sind andere Personen",basel:1862-einwohner-380-L110
+e1c9931b177,Q1580218,Gottlieb Käppeli,1840,1909,005503,1050187105,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug+Heimatort,"bestätigt: 1875–1905 Aargauer Regierungsrat, von Merenschwand.",aarau:1879-gebaeude-027-E032
 e1cde42299b,Q44181524,Eugen Escher,1831,1900,003627,116569158,wahrscheinlich,stadt,Basler Amt,"plausibel: Jurist, Stadtschreiber ZH 1857-68; Gerichtsschreiber Bundesgericht im Artikel nicht erwähnt, aber nicht widersprochen",basel:C00314-1862
+e1d9150e41a,Q1474158,Johann Rudolf Müller,1824,1894,042094,118872850,möglich,stadt,HLS nennt Aarau,ungeprüft,aarau:1879-gebaeude-038-E038
 e1e0384381f,Q61466027,Johann Bucher,1816,1873,,1386794279,wahrscheinlich,stadt,Basel-Bezug+Beruf,,basel:1862-einwohner-330-L084
 e1e3779e268,Q55194535,Johann Georg Müller,1800,1875,,137826141,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-386-L053
 e1e918dbcd6,Q121991,Carl Gustav Bernoulli,1834,1878,,119547635,möglich,stadt,Basel-Bezug (Namensvetter im Band),,basel:1862-gebaeude-169-L029
@@ -81,6 +82,7 @@ e20e2bd4df3,Q998080,Olivier Zschokke,1826,1898,003808,138527431,möglich,stadt,H
 e20e35af108,Q55194535,Johann Georg Müller,1800,1875,,137826141,möglich,stadt,Basel-Bezug,,basel:1862-gebaeude-119-L014
 e21146c3884,Q19214099,Johann Jakob Bäbler,1836,1900,042720,116031255,wahrscheinlich,stadt,HLS-Artikel bestätigt+HLS nennt Aarau+HLS-Heimatort+Heimatort,"bestätigt: 1876–1900 Lehrer für Deutsch und Geschichte an der Kantonsschule Aarau, von Matt.",aarau:1879-gebaeude-046-E038
 e218044bd12,Q55133094,Eduard Dössekel,1810,1890,011757,101249950,wahrscheinlich,stadt,HLS-Artikel bestätigt+HLS nennt Aarau+HLS-Heimatort+Heimatort,"bestätigt: 45 Jahre aargauischer Oberrichter, von Seon, gestorben in Aarau.",aarau:1888-einwohner-099-L037
+e21aae2eedc,Q1474158,Johann Rudolf Müller,1824,1894,042094,118872850,möglich,stadt,HLS nennt Aarau+HLS-Heimatort,ungeprüft,aarau:1881-gebaeude-041-E011
 e21bb503f32,Q15455167,Emil Adolf Hoffmann,1879,1963,,134892380,möglich,stadt,Aarau-Bezug (Namensvetter im Band),,aarau:1913-einwohner-173-L025
 e2240327033,Q18577955,Johann Jakob Müller,1812,1872,003668,1051654513,möglich,stadt,Basler Amt,ungeprüft,basel:C00799-1862
 e22a878ba7e,Q133371230,,1841,1912,,133710270,wahrscheinlich,stadt,Aarau-Bezug+Heimatort,,aarau:1879-gebaeude-007-E005
@@ -115,6 +117,7 @@ e2c20790127,Q1649156,Josef Burgmeier,1844,1905,,,wahrscheinlich,stadt,Aarau-Bezu
 e2c96abd4f5,Q451953,Amadeus Merian,1808,1889,019900,118783343,wahrscheinlich,stadt,Basel-Bezug+Basler Amt+Beruf,"bestätigt: Architekt, Bauinspektor Basel 1835-59 = Bauinspektor 1850, Architekt 1862",basel:C00737-1862
 e2ccf7051eb,Q27662066,Friedrich Siebenmann,1852,1928,014642,117339180,möglich,stadt,Aarau-Bezug,ungeprüft,aarau:1877-gebaeude-045-E027
 e2ce8ea478b,Q112183300,Karl Blattner,1862,1947,,1055272682,wahrscheinlich,stadt,Aarau-Bezug,,aarau:1892-einwohner-101-L014
+e2d558564c5,Q27862845,Emma Coradi-Stahl,1846,1912,009286,108932703X,wahrscheinlich,stadt,HLS-Artikel bestätigt+Allianzname+HLS nennt Aarau+HLS-Heimatort+Heimatort,"bestätigt: Eröffnete 1874 ein Broderiegeschäft in Aarau, von Oberneunforn.",aarau:1884-einwohner-021-L008
 e2da694bc3b,Q55905248,Immanuel Stockmeyer,1814,1894,010863,100592988,wahrscheinlich,stadt,Basel-Bezug,"bestätigt: Pfarrer St. Martin 1846-71, Präs. Knabengemeindeschule 1852-70 = 1862; ∞ Burckhardt = Stockmeyer-Burckhardt",basel:1862-einwohner-412-L057
 e2dbf58a2d3,Q62108,Gustav Heinrich Wiedemann,1826,1899,043533,117353590,wahrscheinlich,stadt,Basler Amt,"bestätigt: 1854-63 o. Prof. (Physik) Univ. Basel = Ph. D., Professor der Physik 1862",basel:C01243-1862
 e2e21797c42,Q98399981,Johann Ludwig Meyer,1858,1935,,1181732182,möglich,stadt,Geburtsort weicht ab+Aarau-Bezug,,aarau:1913-einwohner-191-L004
@@ -177,6 +180,7 @@ e41453c48b5,Q124151,Adolf Frey,1855,1920,011796,116782544,möglich,stadt,HLS-Art
 e4185ed86a3,Q135258530,Gottlieb Koller,1823,1900,026188,123970016,wahrscheinlich,stadt,Basler Amt+Beruf,"bestätigt: Ingenieur, 1853-62 Bauleiter Schweiz. Centralbahn (Sitz Basel) = Ingenieur, Bureau der Betriebs-Verwaltung 1862",basel:C00615-1862
 e41ed5d53ff,Q2077023,Peter Merian,1795,1883,007175,116892048,wahrscheinlich,stadt,Basel-Bezug+Basler Amt+Beruf,bestätigt: Kl. Rat 1836-66 = Rathsherr 1841; Prof. Univ. Basel; ∞ Thurneysen = Merian-Thurneisen 1850. Merian-Legrand (Kaufmann) andere Person,basel:C00749-1862
 e420c0e4efe,Q2419072,Theophil Passavant,1785,1864,010780,1048345092,wahrscheinlich,stadt,Basel-Bezug,bestätigt: Pfarrer St. Jakob 1830-41 = Pfarrer zu St. Jakob 1841; 1862 V.D.M. (im Ruhestand),basel:1862-gebaeude-182-L049
+e4254b95294,Q1372488,Eugen Fahrländer,1844,1917,023669,1051067766,möglich,stadt,Aarau-Bezug+Beruf,"zweifelhaft: Dipl. Ingenieur, von Aarau, geboren und gestorben in Aarau, militärische Kommandos nur im Nebenamt; Wohnsitz und Tätigkeit in Aarau 1888–1899 nennt der Artikel aber nicht (nur Topograph. Bureau in Bern).",aarau:1888-einwohner-101-L041
 e42b5270ff6,Q55887140,Andreas Sulger,1809,1881,,1011749874,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,,basel:C01140-1862
 e42c8af6ac1,Q19758104,Rudolf Schmidt,1832,1898,,140703179,möglich,stadt,Basel-Bezug (Namensvetter im Band),,basel:1862-einwohner-403-L024
 e431b55d92f,Q2739430,Karl Gustav Jung,1794,1864,014424,130921572,wahrscheinlich,stadt,Basel-Bezug,"bestätigt: ab 1822 o. Prof. Medizin Basel = Med. Dr. und Professor 1841, M. et Ch. Dr. 1862",basel:1862-einwohner-366-L012
@@ -363,7 +367,9 @@ e7ef91b238c,Q1336337,Emil Keller,1878,1965,003772,1017268746,möglich,stadt,Aara
 e7f081e0af1,Q123861,Johann Jakob Bachofen,1815,1887,011480,118505645,möglich,stadt,Basel-Bezug (Namensvetter im Band),"bestätigt: Dr. iur. 1837, Prof. 1841 = «J. U. Dr» 1841. Tuchscherer, Traiteur und Bachofen-Brenner sind andere Personen (∞ erst 1865 Burckhardt)",basel:1862-einwohner-320-L052
 e7f719443e5,Q125230,Andreas Heusler,1834,1921,014802,118704389,möglich,stadt,Basel-Bezug,ungeprüft,basel:1862-gebaeude-152-L010
 e7f81e930ac,Q78065838,Traugott Markwalder,1854,1915,024018,1078433690,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug,"bestätigt: 1879–1896 Instruktionsoffizier der Kavallerie, 1895 Oberst, von Aarau – deckt sich mit Stabsmajor/Oberstlt./Oberst, Kavallerie-Instruktor.",aarau:1913-einwohner-188-L006
+e7fbf115882,Q96281560,Anton Camenzind,1825,1888,005227,1053322666,möglich,stadt,Heimatort,ungeprüft,aarau:1877-gebaeude-053-E015
 e7fc34ba24f,Q696013,Arnold Ringier,1845,1923,005513,139239375,möglich,stadt,Heimatort+Beruf (HLS-Artikel noch nicht geprüft),ungeprüft,aarau:1913-einwohner-199-L027
+e7fca44b682,Q99305361,Fridolin Schneider,1823,1899,032681,1051006066,wahrscheinlich,stadt,HLS-Artikel bestätigt+HLS-Heimatort+Aarau-Bezug+Heimatort,"bestätigt: 1864–1899 Oberrichter (1887–1891 Präsident), von Herznach, gestorben in Aarau.",aarau:1869-gebaeude-040-E001
 e7fd925e7b0,Q94762762,Heinrich Bircher,1850,1923,014294,118663321,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug,"bestätigt: Praxis in Aarau ab 1872, 1887–1917 chirurgischer Chefarzt und Direktor der kantonalen Krankenanstalt.",aarau:1913-einwohner-144-L014
 e8045997300,Q133314962,,1819,1867,,1081666188,möglich,stadt,Basel-Bezug (Namensvetter im Band),,basel:1862-gebaeude-081-L042
 e80bdfe09cd,Q27662066,Friedrich Siebenmann,1852,1928,014642,117339180,möglich,stadt,Aarau-Bezug,ungeprüft,aarau:1879-gebaeude-026-E034
@@ -394,7 +400,6 @@ e8bab12ded8,Q87392801,Franz Fröhlich,1849,1912,,1055138862,wahrscheinlich,stadt
 e8baf299154,Q1303505,Johann Konrad Kern,1808,1888,004072,118561529,möglich,stadt,Basler Amt,ungeprüft,basel:C00585-1862
 e8bb6fd88a9,Q23061637,Balthasar Reber,1805,1875,029450,10081896X,möglich,stadt,Basel-Bezug+Basler Amt (Namensvetter im Band),"bestätigt: ordinierter Theologe, Lehrer, ab 1855 ao. Prof. Schweizer Geschichte; ∞ 1832 Sulger = Reber-Sulger 1841/50",basel:C00880-1862
 e8bc6f7f080,Q124909,Jacob Achilles Mähly,1828,1902,028239,116656816,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,"bestätigt: Dr. phil., ab 1859 Lehrer am Pädagogium = Hauptlehrer, Ph. D 1862; ∞ 1855 Schermar = Mähly-Schermar. Küfer-Einträge = Vater",basel:C00696-1862
-e8c1cca59c5,Q1610866,Hermann Custer,1823,1893,031556,1071076434,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug,"bestätigt: Promovierter Chemiker, übernahm 1857 eine Seidenbandfabrik in Aarau, von Rheineck.",aarau:1879-gebaeude-036-E017
 e8cfa615d5a,Q4505562,Jakob Melchior Ziegler,1801,1883,013541,121584097,möglich,stadt,Basel-Bezug,ungeprüft,basel:1862-einwohner-428-L018
 e8d2a9e99b5,Q55843140,Benedict La Roche,1802,1876,029910,136311024,wahrscheinlich,stadt,Basel-Bezug,"bestätigt: Bank- und Speditionsunternehmen = Banquier, Commiss. u. Speditionshdlg 1850; ∞ 1824 Stehelin = La Roche-Stähelin",basel:1862-einwohner-373-L060
 e8d5573a940,Q1730953,Karl Ferdinand Schimpf,1806,1868,003788,115529292,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,bestätigt: 1859-68 Direktor eidg. Zollkreis I in Basel = Zolldirector/Director I. Zollgebiet Basel 1862; Dr.,basel:C00989-1862
@@ -425,7 +430,6 @@ e961e03571e,Q108812200,Johann Gottlieb Linder,1842,1912,,1017710554,möglich,sta
 e963e1fd4e9,Q96404073,Rudolf Starke,1835,1865,014816,,möglich,stadt,Basel-Bezug,"zweifelhaft: Fergger passt zu «Ferger u. Cigarrenhändler» 1862, aber ∞ 1865 Jenni ≠ Starke-Weissenburger (evtl. frühere Ehe)",basel:1862-einwohner-411-L030
 e968c36a108,Q98399981,Johann Ludwig Meyer,1858,1935,,1181732182,möglich,stadt,Geburtsort weicht ab+Aarau-Bezug,,aarau:1884-einwohner-039-L018
 e96a1e0c953,Q133314962,,1819,1867,,1081666188,möglich,stadt,Basel-Bezug+Basler Amt (Namensvetter im Band),,basel:C00162-1862
-e96c3853a17,Q1580218,Gottlieb Käppeli,1840,1909,005503,1050187105,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug+Heimatort,"bestätigt: 1875–1905 Aargauer Regierungsrat, von Merenschwand.",aarau:1879-gebaeude-027-E032
 e973afd2659,Q2173557,Rudolf Paravicini,1815,1888,014808,1048360598,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,bestätigt: ∞ Vischer 1840 = Paravicini-Vischer 1841; Kl. Rat 1856-61. Paravicini-Preiswerk (Rentier) eher Vater (Mutter geb. Preiswerk),basel:C00839-1862
 e979c37c4a0,Q78070738,Johann Jakob Schäublin,1822,1901,046156,123237890,wahrscheinlich,stadt,Basel-Bezug+Beruf,"bestätigt: ab 1846 Lehrer an der Realschule Basel = J. J. Schäublin, Lehrer 1850. Einträge 1841 (Lehenmann, Schuster, Schäublin-Meyer) andere Personen",basel:1862-gebaeude-226-L033
 e984a8c8f73,Q107000468,Johann Jakob Burckhardt,1836,1890,005947,1048084728,möglich,stadt,Basel-Bezug,ungeprüft,basel:1862-einwohner-332-L026
@@ -445,15 +449,16 @@ e99ac75284f,Q117023185,Heinrich Herzog,1822,1898,011944,139357130,wahrscheinlich
 e9a19e12d53,Q98399981,Johann Ludwig Meyer,1858,1935,,1181732182,möglich,stadt,Aarau-Bezug+Beruf,,aarau:1896-einwohner-149-L043
 e9a38a3e861,Q113585915,Walther Zschokke,1870,1951,,1047832356,wahrscheinlich,stadt,Aarau-Bezug,,aarau:1913-gebaeude-037-L011
 e9a53b6a168,Q23063291,Hans Hässig,1860,1936,020349,1050161874,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug,"bestätigt: 1889–1907 Aarauer Stadtrat, vorher Studium abgebrochen (passt zu «Privat» 1888).",aarau:1888-einwohner-109-L047
+e9aa45e4083,Q1610769,Hermann Brunnhofer,1841,1916,042906,116811897,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug+Beruf,bestätigt: 1873–1888 aargauischer Kantonsbibliothekar in Aarau – passt zum Eintrag 1884.,aarau:1884-einwohner-020-L007
 e9aae561854,Q55194535,Johann Georg Müller,1800,1875,,137826141,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-386-L078
 e9aae808c23,Q683955,Carl Franz Bally,1821,1899,003056,122650077,möglich,stadt,HLS nennt Aarau+HLS-Heimatort+Heimatort,"zweifelhaft: Der Eintrag ist die Firma «C. F. Bally, Schuhfabrik»; die Person lebte und wirkte laut Artikel in Schönenwerd, nicht in Aarau.",aarau:1888-einwohner-093-L010
 e9b9b5ad80c,Q2173493,Rudolf Müller,1802,1885,,124154301,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-384-L121
 e9bc4324b1a,Q15805984,Dietrich Holzach,1836,1905,,,wahrscheinlich,stadt,Aarau-Bezug,,aarau:1888-gebaeude-049-L042
 e9c8dd7b31b,Q61993419,Johann Jakob Im Hof,1815,1900,,1016654308,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-360-L054
+e9caf6e1da7,Q2597747,Xaver Fischer,1837,1921,027544,1069188956,wahrscheinlich,stadt,HLS-Artikel bestätigt+HLS-Heimatort+Aarau-Bezug+Heimatort+Beruf,"bestätigt: Ab 1877 erster christkatholischer Pfarrer in Aarau, von Triengen.",aarau:1881-gebaeude-019-E009
 e9d3dae22ba,Q96364087,Heinrich Fehlmann,1880,1952,029591,1080528431,möglich,stadt,Aarau-Bezug (HLS-Artikel noch nicht geprüft),ungeprüft,aarau:1913-einwohner-155-L032
 e9d6a3c14ea,Q96321880,Philipp Hindermann,1796,1884,011952,1044309989,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,"bestätigt: Lehrer Schule St. Theodor 1831-64 = Unterlehrer/Lehrer, St. Theodorgemeinde; ∞ Landerer = Hindermann-Landerer",basel:C00492-1862
 e9db814f3ef,Q15454451,Karl Steffensen,1816,1888,,117227099,wahrscheinlich,stadt,Basel-Bezug+Basler Amt+Beruf,,basel:C01103-1862
-e9dceb7d336,Q361553,Adolf Fischer,1807,1893,003758,105011292X,möglich,stadt,HLS-Artikel bestätigt+Aarau-Bezug (Namensvetter im Band),"bestätigt: 1867–1887 Regierungsrat und Oberst, von Reinach, gestorben in Aarau 1893.",aarau:1879-gebaeude-014-E042
 e9e192b07b3,Q62098691,Johann Jakob Schneider,1822,1889,,1015350887,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-404-L100
 e9e221682c9,Q133456399,Anna Blattner,1866,1935,,,wahrscheinlich,stadt,Aarau-Bezug,,aarau:1913-einwohner-144-L041
 e9e247f0fcb,Q91158,Karl August Auberlen,1824,1864,010509,116376422,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,"bestätigt: ao. theol. Professur Basel, Dr. theol. 1860 = ao. Prof. Theol. 1862; ∞ Menzel = Auberlen-Menzel",basel:C00011-1862
@@ -501,7 +506,6 @@ eaa07a282e7,Q1731502,Karl Heinrich Remigius Sauerländer,1848,1919,,1073474615,w
 eaa0945347f,Q123437,Johann Jakob Bernoulli,1831,1919,,120208016,möglich,stadt,Basel-Bezug (Namensvetter im Band),,basel:1862-gebaeude-074-L006
 eaaa8f08c3c,Q91158,Karl August Auberlen,1824,1864,010509,116376422,wahrscheinlich,stadt,Basel-Bezug,"bestätigt: ao. theol. Professur Basel, Dr. theol. 1860 = ao. Prof. Theol. 1862; ∞ Menzel = Auberlen-Menzel",basel:1862-einwohner-319-L120
 eaab3a2173a,Q27662066,Friedrich Siebenmann,1852,1928,014642,117339180,möglich,stadt,Aarau-Bezug,ungeprüft,aarau:1879-gebaeude-015-E021
-eaad9695141,Q27862845,Emma Coradi-Stahl,1846,1912,009286,108932703X,wahrscheinlich,stadt,HLS-Artikel bestätigt+Allianzname+HLS nennt Aarau+HLS-Heimatort+Heimatort,"bestätigt: Eröffnete 1874 ein Broderiegeschäft in Aarau, von Oberneunforn.",aarau:1884-einwohner-021-L008
 eaae899990c,Q139013475,,1828,1900,,1089911521,möglich,stadt,Basel-Bezug+Basler Amt (Namensvetter im Band),,basel:C00030-1862
 eab135d9ca5,Q110208897,Fritz Schmuziger,1879,1950,041176,1051006058,möglich,stadt,Aarau-Bezug,ungeprüft,aarau:1913-einwohner-207-L012
 eab73f37361,Q124681,Heinrich Suter,1848,1922,028960,11738237X,möglich,stadt,HLS nennt Aarau+HLS-Heimatort+Heimatort,ungeprüft,aarau:1877-gebaeude-013-E011
@@ -573,11 +577,9 @@ ebe3363043b,Q55194535,Johann Georg Müller,1800,1875,,137826141,möglich,stadt,B
 ebf22f973dc,Q139009803,,1817,1895,,1021164313,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-331-L122
 ebf295081cf,Q133314962,,1819,1867,,1081666188,möglich,stadt,Basel-Bezug (Namensvetter im Band),,basel:1862-einwohner-332-L020
 ebfe89e9885,Q78065718,Rudolf Heinrich Mantel,1853,1924,042915,1070608629,möglich,stadt,Heimatort,ungeprüft,aarau:1913-einwohner-187-L026
-ebff60458ea,Q2597747,Xaver Fischer,1837,1921,027544,1069188956,wahrscheinlich,stadt,HLS-Artikel bestätigt+HLS-Heimatort+Aarau-Bezug+Heimatort+Beruf,"bestätigt: Ab 1877 erster christkatholischer Pfarrer in Aarau, von Triengen.",aarau:1881-gebaeude-019-E009
 ec041c6dc0b,Q1159892,Daniel Albert Fechter,1805,1876,045903,100575846,wahrscheinlich,stadt,Basel-Bezug+Basler Amt+Beruf,"bestätigt: Gymnasiallehrer, Dr. h.c. 1839, Konrektor 1857-76 = Doktor 1841, Conrector 1862; ∞ Hanhart = Fechter-Hanhart",basel:C00326-1862
 ec080c3a708,Q117588,Alfred Vogt,1879,1943,014684,118768980,möglich,stadt,Beruf,ungeprüft,aarau:1913-einwohner-219-L014
 ec09c8c1e08,Q1611890,Hermann Kummler,1863,1949,029586,120873958,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug,bestätigt: Nach Rückkehr 1891 an einem Aarauer Elektrizitätswerk beteiligt und 1894 Gründer von Kummler & Cie. – passt zu Elektrotechniker/Kaufmann.,aarau:1892-einwohner-124-L031
-ec0b573a5f4,Q99305361,Fridolin Schneider,1823,1899,032681,1051006066,wahrscheinlich,stadt,HLS-Artikel bestätigt+HLS-Heimatort+Aarau-Bezug+Heimatort,"bestätigt: 1864–1899 Oberrichter (1887–1891 Präsident), von Herznach, gestorben in Aarau.",aarau:1869-gebaeude-040-E001
 ec0d6606d38,Q42182771,Hermann Hunziker,1840,1910,,1089402252,wahrscheinlich,stadt,Aarau-Bezug,,aarau:1896-einwohner-144-L024
 ec0fad30b25,Q27662066,Friedrich Siebenmann,1852,1928,014642,117339180,möglich,stadt,Aarau-Bezug,ungeprüft,aarau:1879-gebaeude-044-E035
 ec12c0b7ae7,Q1529558,Max Wolfinger,1837,1913,,1089646674,wahrscheinlich,stadt,Aarau-Bezug+Heimatort,,aarau:1913-einwohner-227-L011
@@ -610,7 +612,6 @@ ecc4e532232,Q123861,Johann Jakob Bachofen,1815,1887,011480,118505645,möglich,st
 ecc6ae03552,Q42182771,Hermann Hunziker,1840,1910,,1089402252,wahrscheinlich,stadt,Aarau-Bezug,,aarau:1867-gebaeude-026-E018
 eccdbe0be54,Q78075155,Max Widmann,1867,1946,012397,117339628,wahrscheinlich,stadt,HLS-Artikel bestätigt+HLS nennt Aarau+HLS-Heimatort+Heimatort,bestätigt: Redaktor bei den «Aargauer Nachrichten» und Mitgründer der Literarischen Gesellschaft Aarau – genau der Beruf im Eintrag 1896.,aarau:1901-gebaeude-062-L032
 eccddccb13a,Q55679834,Emanuel Leonhard Paravicini,1839,1896,,1019314028,wahrscheinlich,stadt,Basel-Bezug+Beruf,,basel:1862-einwohner-389-L078
-ecd61730e21,Q1474158,Johann Rudolf Müller,1824,1894,042094,118872850,möglich,stadt,HLS nennt Aarau+HLS-Heimatort,ungeprüft,aarau:1881-gebaeude-041-E011
 ece11e6f076,Q15805984,Dietrich Holzach,1836,1905,,,möglich,stadt,Aarau-Bezug (Namensvetter im Band),,aarau:1892-einwohner-119-L018
 ece437ebd76,Q1696019,Johann Rudolf Geigy-Merian,1830,1917,004500,116495898,möglich,stadt,Basel-Bezug,"bestätigt: Zivilrichter 1857-64 = Civilgericht 1862, Kaufmann; ∞ Merian. Achtung: Einträge J. J./Joh. Ludw./Joh. Merian ohne Geigy sind andere Personen",basel:1862-einwohner-380-L100
 eceecc32854,Q55677910,Carl Detloff,1817,1890,,139402098,möglich,stadt,Basel-Bezug+Basler Amt (Namensvetter im Band),,basel:C00268-1862
@@ -693,13 +694,12 @@ ee78c54036e,Q63120216,Martin Burckhardt,1817,1902,,120888395X,möglich,stadt,Bas
 ee7eaf75fa4,Q115601,Wilhelm His,1831,1904,014410,118705253,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,"bestätigt: o. Prof. Anatomie u. Physiologie Basel ab 1857 = Dr. und Prof., M. et Ch. D 1862; ∞ Vischer 1858 = His-Vischer",basel:C00497-1862
 ee801792dba,Q55675631,Eduard Preiswerk,1829,1895,029905,118741802,wahrscheinlich,stadt,Basel-Bezug,"bestätigt: Kaufmann, Zivilgericht 1858-76 = Kaufmann, Civilgericht 1862; ∞ 1852 Burckhardt = Preiswerk-Burckhardt",basel:1862-einwohner-391-L072
 ee83f4c21a1,Q121991,Carl Gustav Bernoulli,1834,1878,,119547635,möglich,stadt,Basel-Bezug+Basler Amt (Namensvetter im Band),,basel:C00060-1862
-ee879786e64,Q1474158,Johann Rudolf Müller,1824,1894,042094,118872850,möglich,stadt,HLS nennt Aarau,ungeprüft,aarau:1879-gebaeude-038-E038
 ee96d2b3f85,Q124151,Adolf Frey,1855,1920,011796,116782544,möglich,stadt,HLS-Artikel bestätigt+HLS nennt Aarau+Heimatort,zweifelhaft: Ab 1898 Ordinarius in Zürich; der berufslose Eintrag 1899 kann ein Nachläufer oder ein Namensvetter sein.,aarau:1888-gebaeude-028-L031
-ee977f4c3e2,Q1610769,Hermann Brunnhofer,1841,1916,042906,116811897,wahrscheinlich,stadt,HLS-Artikel bestätigt+Aarau-Bezug+Beruf,bestätigt: 1873–1888 aargauischer Kantonsbibliothekar in Aarau – passt zum Eintrag 1884.,aarau:1884-einwohner-020-L007
 eeac2e215a6,Q1474158,Johann Rudolf Müller,1824,1894,042094,118872850,möglich,stadt,HLS nennt Aarau+HLS-Heimatort,ungeprüft,aarau:1877-gebaeude-036-E044
 eeba4f2348e,Q55905248,Immanuel Stockmeyer,1814,1894,010863,100592988,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,"bestätigt: Pfarrer St. Martin 1846-71, Präs. Knabengemeindeschule 1852-70 = 1862; ∞ Burckhardt = Stockmeyer-Burckhardt",basel:C01120-1862
 eec29dfa9d7,Q98399981,Johann Ludwig Meyer,1858,1935,,1181732182,möglich,stadt,Aarau-Bezug+Beruf,,aarau:1899-einwohner-132-L035
 eed01561c49,Q49283626,Adolf Follenweider,1823,1895,,140453520,wahrscheinlich,stadt,Basel-Bezug+Beruf,,basel:1862-einwohner-343-L054
+eed40186003,Q361553,Adolf Fischer,1807,1893,003758,105011292X,möglich,stadt,HLS-Artikel bestätigt+Aarau-Bezug (Namensvetter im Band),"bestätigt: 1867–1887 Regierungsrat und Oberst, von Reinach, gestorben in Aarau 1893.",aarau:1879-gebaeude-014-E042
 eed6c5842b2,Q139013475,,1828,1900,,1089911521,möglich,stadt,Basel-Bezug+Basler Amt (Namensvetter im Band),,basel:C00028-1862
 eee422b0261,Q120757,Samuel Preiswerk,1799,1871,010790,116282150,wahrscheinlich,stadt,Basel-Bezug+Basler Amt+Beruf,"bestätigt: 1839 Gemeiner Helfer, 1840 Pfarrer St. Leonhard = Gemeinhelfer/Diakon 1841; Antistes 1859 = Pfarrer und Antistes",basel:C00865-1862
 eee74d3377b,Q113148178,Jean Jenny,1832,1886,017946,1053776667,möglich,stadt,Basler Amt,ungeprüft,basel:C00555-1862
@@ -720,7 +720,6 @@ ef220fc3d5c,Q16832496,Johann Jakob Trog,1807,1867,003086,1049470532,möglich,sta
 ef2a4cf1e5c,Q55844470,Christian Krüsi,1827,1886,019331,136551912,wahrscheinlich,stadt,Basel-Bezug,bestätigt: ab 1850er Buchdrucker und Verleger in Basel = Buchdrucker 1862; ∞ 1) Zahler = Krüsi-Zahler,basel:1862-einwohner-371-L061
 ef2add55052,Q55131148,Johann Jacob Bischoff,1841,1892,014298,135549035,möglich,stadt,Basel-Bezug,ungeprüft,basel:1862-einwohner-325-L104
 ef2dc476257,Q110589044,Josef Wagner,1820,1886,018283,1053629168,möglich,stadt,Basler Amt,ungeprüft,basel:C01216-1862
-ef2eceef0de,Q1731009,Karl Franz Sebastian Fahrländer,1836,1907,003756,1051067812,wahrscheinlich,stadt,HLS-Artikel bestätigt+HLS-Heimatort+Aarau-Bezug,"bestätigt: Dr. iur., 1885–1907 Regierungsrat, ab 1860 von Laufenburg – passt zu «Dr. Jur. Regierungsrath von Laufenburg».",aarau:1888-einwohner-101-L039
 ef486048351,Q1509268,Heinrich Wieland,1822,1894,024426,139105697,wahrscheinlich,stadt,Basel-Bezug,"bestätigt: 1861 Oberstleutnant, ab 1861 eidg. Generalstab und Oberinstruktor Basel = eidgen. Oberstlieut. 1862; ledig",basel:1862-einwohner-425-L005
 ef492e58051,Q58331292,Eduard His,1792,1871,045960,138716218,möglich,stadt,Basel-Bezug+Basler Amt,ungeprüft,basel:C00494-1862
 ef4c3e4415c,Q1127106,Conradin Zschokke,1842,1918,019957,119048280,möglich,stadt,Aarau-Bezug+Beruf,"zweifelhaft: Ingenieur passt und er war ab 1892 Aargauer Grossrat, doch der Artikel verortet ihn in Frankreich und Zürich und nennt die definitive Rückkehr nach Aarau erst 1909.",aarau:1899-einwohner-153-L007
