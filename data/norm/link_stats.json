@@ -1,21 +1,21 @@
 {
  "aarau": {
   "ptt_entries": 4681,
-  "ptt_linked": 3893,
-  "pairs": 35564,
+  "ptt_linked": 3902,
+  "pairs": 36041,
   "decisions": {
-   "möglich": 3793,
-   "sicher": 7185,
-   "kein-name": 17624,
-   "widerspruch": 5868,
-   "mehrdeutig": 7736,
-   "wahrscheinlich": 5692,
-   "zu-schwach": 8274
+   "möglich": 3824,
+   "sicher": 7298,
+   "kein-name": 17438,
+   "widerspruch": 5880,
+   "mehrdeutig": 7708,
+   "wahrscheinlich": 5768,
+   "zu-schwach": 8256
   },
   "by_tier": {
-   "möglich": 6666,
-   "sicher": 16589,
-   "wahrscheinlich": 12309
+   "möglich": 6705,
+   "sicher": 16903,
+   "wahrscheinlich": 12433
   }
  },
  "basel": {
