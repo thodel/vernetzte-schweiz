@@ -112,6 +112,42 @@
     "high": 0.95
    }
   ],
+  "2 (Lausanne, gezogen 01.12.2026 nach ca7642a, Seed 20261201-lausanne-möglich)": [
+   {
+    "city": "lausanne",
+    "tier": "möglich",
+    "n": 20,
+    "richtig": 14,
+    "falsch": 2,
+    "unklar": 4,
+    "low": 0.7,
+    "high": 0.9
+   }
+  ],
+  "2 (Lausanne, gezogen 01.12.2026 nach ca7642a, Seed 20261201-lausanne-sicher)": [
+   {
+    "city": "lausanne",
+    "tier": "sicher",
+    "n": 20,
+    "richtig": 17,
+    "falsch": 1,
+    "unklar": 2,
+    "low": 0.85,
+    "high": 0.95
+   }
+  ],
+  "2 (Lausanne, gezogen 01.12.2026 nach ca7642a, Seed 20261201-lausanne-wahrscheinlich)": [
+   {
+    "city": "lausanne",
+    "tier": "wahrscheinlich",
+    "n": 20,
+    "richtig": 15,
+    "falsch": 3,
+    "unklar": 2,
+    "low": 0.75,
+    "high": 0.85
+   }
+  ],
   "2 (Zürich möglich, neu gezogen 30.11.2026 nach ce6c383, Seed 20261130-zuerich-möglich)": [
    {
     "city": "zuerich",

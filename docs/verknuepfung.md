@@ -175,6 +175,9 @@ Inhaber). Die Stichprobe oben ist vor diesen Regeln gezogen und bleibt so gezäh
 | Bern | sicher⁴ | 20 | 20 | 0 | 0 | 100 % |
 | Bern | wahrscheinlich⁴ | 20 | 15 | 1 | 4 | 75–95 % |
 | Bern | möglich⁴ | 20 | 11 | 1 | 8 | 55–95 % |
+| Lausanne | sicher⁵ | 20 | 17 | 1 | 2 | 85–95 % |
+| Lausanne | wahrscheinlich⁵ | 20 | 15 | 3 | 2 | 75–85 % |
+| Lausanne | möglich⁵ | 20 | 14 | 2 | 4 | 70–90 % |
 
 ¹ Gezogen am 29.11.2026, nach der Übernahme der Bände 1865–1874; vorher gab es in Basel keine Stufe `sicher`.
 ² Gezogen am 29.11.2026 nach dem Stand 71dd1a1 (Nr. 321–380), je Stufe mit eigenem Seed
@@ -185,6 +188,9 @@ nur aus Telefonbuch-Einträgen, die in keiner früheren Stichprobe vorkamen. Die
 geändert und zählt deshalb als Stichprobe 1.
 ⁴ Gezogen am 30.11.2026 nach dem Stand ce6c383 (Nr. 381–440), je Stufe mit eigenem Seed
 (`20261129-bern-<Stufe>`); vorher war Bern nicht gemessen.
+⁵ Gezogen am 01.12.2026 nach dem Stand ca7642a (Nr. 461–520), je Stufe mit eigenem Seed
+(`20261201-lausanne-<Stufe>`), nur aus Telefonbuch-Einträgen, die in keiner früheren Stichprobe
+vorkamen; Lausanne mit den Waadtländer Gemeinden von 1907. Vorher war Lausanne nicht gemessen.
 
 **Zürich.** `sicher` und `wahrscheinlich` tragen: kein falsches Paar unter 40. Die fünf
 unklaren Paare in `wahrscheinlich` sind häufige Namen an einer anderen Adresse
@@ -237,6 +243,23 @@ Die unklaren Paare in `möglich` sind wie in Zürich meist Vater oder Sohn («St
 Lieutenant» 1905 ↔ «Studer-Steinhäuslin, Bernh., Sohn, Apotheker» 1875) oder derselbe Name
 über 20 und mehr Jahre ohne gleiche Adresse. Wie in Zürich erreicht `möglich` die 80 % nur
 im günstigen Fall.
+
+**Lausanne.** Keine Stufe ist fehlerfrei. Die sechs Fehler:
+- dreimal die Ehefrau statt des Mannes (Nr. 470, 483, 515): zweimal die Folgezeile
+  «— — dame, blanchisseuse, m. a.» unter dem Mann (Familienname und Adresse, kein Vorname),
+  einmal «Monachon-Vaney, dame»; als Zusatz (`zusatz`) oder über den Alliance-Namen dazugekommen;
+- zweimal ein häufiger Name mit gleichem Vornamen, aber anderem Beruf und anderer Adresse
+  («Pache, Louis, chaudronnier» ↔ «Pache-Tauss Louis, menuis.», Nr. 489; «Rochat, Jules, gérant
+  d'immeubles» 1914 ↔ «Rochat-Brun, Jules, cafetier» 1896, Nr. 519);
+- «Pharmacie de Chailly» ↔ «Pharmacie Populaire» (Nr. 494): als Firma verknüpft nur über das
+  Leitwort «Pharmacie».
+Die unklaren Paare sind wie in Bern und Zürich meist Vater oder Sohn («Monti, Aug., fils» ↔
+«Monti A.»), eine Firma mit neuem Teilhaber («Perrin et Beuret» ↔ «Perrin & Cie») oder ein
+häufiger Name ohne Beruf an anderer Adresse. In `sicher` und `wahrscheinlich` tragen gleiche
+Telefonnummern (Telefonbuch «20.48» = Adressbuch «T 2048») und gleiche Häuser; die Fehler
+liegen dort, wo nur Name und Vorname übereinstimmen. Fehlerquellen, an den Regeln nicht
+geändert: Folgezeilen «— — dame» ohne Vornamen sollten nicht an einen Mann mit Vornamen
+gehen; «Pharmacie» gehört zu den allgemeinen Firmen-Leitwörtern (`GENERIC_FIRM`).
 
 Nach der Ziehung kam eine Regel hinzu: Über 30 Jahre ist eine Verknüpfung höchstens
 `möglich`. Damit fiel ein Teil der Basler Paare der Stufe `wahrscheinlich` nach `möglich`
