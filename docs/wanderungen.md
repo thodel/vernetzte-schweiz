@@ -403,7 +403,7 @@ Zivilstand (ledig → verheiratet → Witwe, Ehemann → Witwe) prüft ein eigen
   Rufnummer und Adresse helfen hier nicht, weil sie sich beim Umzug ändern. Allianzname,
   Geburtsjahr oder Heimatort (Adressbücher) könnten helfen.
 - **Firmen und Institutionen**, die den Sitz verlegen, sind nicht gesucht.
-- **Adressbücher allein** (Basel 1862–1874, Zürich 1859–1914, Bern, Lausanne) zählen mit, wo sie
+- **Adressbücher allein** (Basel 1862–1907, Zürich 1859–1914, Bern, Lausanne) zählen mit, wo sie
   vorliegen. Die meisten Orte stehen aber nur im Telefonbuch.
 
 ## Zuzüge mit Heimatort
@@ -414,7 +414,7 @@ Heimatort nennen und mehrere Bände vorliegen, im Zeitfenster nur in **Aarau 186
 (Gebäude- und Einwohnerlisten, bis 1899 rund 60 % der Personen mit Heimatort, 1901 24 %, 1913 35 %). **Zürich 1867–1914** hat
 mehrere Bände, aber keinen Heimatort: dort nur die Zuzüge selbst, ebenso in **Bern 1861–1900** (15 Bände) sowie
 **Baden und Lausanne** (je zwei Bände, 10 und 11 Jahre auseinander). **Basel 1862** kommt fertig gerechnet aus dem
-Basler Repo, mit dem Vorband 1850 vor dem Zeitfenster (unten); für die Fraktur-Bände 1865–1874 rechnet es noch keine Zuzüge. Die Seite zeigt alle sechs unter `#/wanderungen?v=zuzug`
+Basler Repo, mit dem Vorband 1850 vor dem Zeitfenster (unten); für die Bände 1865–1907 rechnet es noch keine Zuzüge. Die Seite zeigt alle sechs unter `#/wanderungen?v=zuzug`
 (Auswahl «Stadt»).
 
 ```bash

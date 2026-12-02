@@ -166,9 +166,9 @@ Inhaber). Die Stichprobe oben ist vor diesen Regeln gezogen und bleibt so gezäh
 | Aarau | sicher | 20 | 19 | 0 | 1 | 95–100 % |
 | Aarau | wahrscheinlich | 20 | 18 | 0 | 2 | 90–100 % |
 | Aarau | möglich | 20 | 18 | 0 | 2 | 90–100 % |
-| Basel | sicher¹ | 20 | 17 | 3 | 0 | 85 % |
-| Basel | wahrscheinlich | 20 | 17 | 1 | 2 | 85–95 % |
-| Basel | möglich | 20 | 16 | 1 | 3 | 80–95 % |
+| Basel | sicher¹ | 20 | 20 | 0 | 0 | 100 % |
+| Basel | wahrscheinlich¹ | 20 | 18 | 2 | 0 | 90 % |
+| Basel | möglich¹ | 20 | 18 | 2 | 0 | 90 % |
 | Zürich | sicher² | 20 | 20 | 0 | 0 | 100 % |
 | Zürich | wahrscheinlich² | 20 | 15 | 0 | 5 | 75–100 % |
 | Zürich | möglich³ | 20 | 13 | 1 | 6 | 65–95 % |
@@ -179,7 +179,9 @@ Inhaber). Die Stichprobe oben ist vor diesen Regeln gezogen und bleibt so gezäh
 | Lausanne | wahrscheinlich⁵ | 20 | 15 | 3 | 2 | 75–85 % |
 | Lausanne | möglich⁵ | 20 | 14 | 2 | 4 | 70–90 % |
 
-¹ Gezogen am 29.11.2026, nach der Übernahme der Bände 1865–1874; vorher gab es in Basel keine Stufe `sicher`.
+¹ Neu gezogen am 02.12.2026 nach der Übernahme der Bände 1877–1907 (Nr. 521–580, Seed `20261202-basel-<Stufe>`),
+nur aus Telefonbuch-Einträgen, die in keiner früheren Stichprobe vorkamen. Frühere Ziehungen, als Basel nur bis 1874
+reichte: `sicher` 17 von 20 (29.11.2026), `wahrscheinlich` 85–95 %, `möglich` 80–95 %.
 ² Gezogen am 29.11.2026 nach dem Stand 71dd1a1 (Nr. 321–380), je Stufe mit eigenem Seed
 (`20261129-zuerich-<Stufe>`); vorher war Zürich nicht gemessen.
 ³ Neu gezogen am 30.11.2026 nach dem Stand ce6c383 (Nr. 441–460, Seed `20261130-zuerich-möglich`),
@@ -191,6 +193,17 @@ geändert und zählt deshalb als Stichprobe 1.
 ⁵ Gezogen am 01.12.2026 nach dem Stand ca7642a (Nr. 461–520), je Stufe mit eigenem Seed
 (`20261201-lausanne-<Stufe>`), nur aus Telefonbuch-Einträgen, die in keiner früheren Stichprobe
 vorkamen; Lausanne mit den Waadtländer Gemeinden von 1907. Vorher war Lausanne nicht gemessen.
+
+**Basel.** Mit einem Band fast für jedes Jahr sind 82 400 der 98 294 Telefonbuch-Einträge verknüpft (84 %, vorher
+19 011 oder 19 %), die Paare stiegen von 63 278 auf 2 418 611. Strittige Paare (17 von 60) sind anhand der Bände
+dazwischen entschieden: Robert Grimm steht 1899 an der Heumattstrasse 9, 1903 an der Tellstrasse 23. Darum gibt es hier
+keine unklaren Paare, anders als in Bern oder Zürich, wo so nicht nachgesehen wurde; die Spannen sind nur bedingt
+vergleichbar. Die vier Fehler:
+- Karl Eglinsdörfer, Hafner, ↔ der Maschinenhändler Carl Eglinsdörfer von 1885 (Nr. 546): gleicher Vorname, seltener Name;
+- Louise Burckhardt 1908 ↔ die Witwe Elisabeth Luise Burckhardt 1890 am gleichen Haus (Nr. 558);
+- Jean Seiberth, Tuchhandlung, ↔ der Kommis Johann Seibert 1887 (Nr. 574);
+- Jacques Maier & Cie. ↔ der Knüpfermeister Jacob Maier-Lüdin 1877 (Nr. 575).
+Alle vier liegen 14–26 Jahre auseinander.
 
 **Zürich.** `sicher` und `wahrscheinlich` tragen: kein falsches Paar unter 40. Die fünf
 unklaren Paare in `wahrscheinlich` sind häufige Namen an einer anderen Adresse

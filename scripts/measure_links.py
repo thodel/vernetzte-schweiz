@@ -30,6 +30,11 @@ def precision() -> dict:
     rows = list(csv.DictReader(open(REVIEW, encoding="utf-8")))
     for sample in sorted({r["stichprobe"] for r in rows}):
         c = Counter((r["city"], r["tier_bei_ziehung"], r["urteil"]) for r in rows if r["stichprobe"] == sample)
+        last = {}  # höchste Nr. je Schicht: die Seite zeigt die jüngste Stichprobe einer Stufe
+        for r in rows:
+            if r["stichprobe"] == sample:
+                k = (r["city"], r["tier_bei_ziehung"])
+                last[k] = max(last.get(k, 0), int(r["nr"]))
         strata = []
         for city in sorted({k[0] for k in c}):
             for tier in TIERS:
@@ -37,7 +42,8 @@ def precision() -> dict:
                 n = ok + bad + unk
                 if n:
                     strata.append({"city": city, "tier": tier, "n": n, "richtig": ok, "falsch": bad,
-                                   "unklar": unk, "low": round(ok / n, 3), "high": round((ok + unk) / n, 3)})
+                                   "unklar": unk, "low": round(ok / n, 3), "high": round((ok + unk) / n, 3),
+                                   "bis_nr": last[(city, tier)]})
         out[sample] = strata
     return out
 

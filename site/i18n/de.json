@@ -118,7 +118,7 @@
   "links_tier": "Stufe",
   "links_decisions": "Eintrag × Band",
   "links_precision": "richtig, Stichprobe je {n}",
-  "links_gap": "Basel hat die Bände 1862–1874, 7 bis 52 Jahre vor den Telefonbüchern: Bei grossem Abstand trägt der Name allein fast nie, und die Stufe «sicher» gibt es nur bei höchstens 15 Jahren Abstand (Basel 1868–1874).",
+  "links_gap": "Basel hat 1862–1874 fünf Bände, dann 1877, 1880 und 1883–1907 jeden Band ausser 1900. Der Band 1900 ist noch nicht genau genug gelesen, 1908–1914 sind noch nicht übernommen.",
   "links_recall": "Vollständigkeit, gemessen in Aarau an den Einträgen, die im Adressbuch das Telefonzeichen tragen und deren Familienname im Telefonbuch der Jahre ± 2 vorkommt:",
   "links_data": "Datensatz:",
   "links_method": "Regeln und Stufen",
@@ -269,10 +269,10 @@
   "mp_tab_names": "Namen",
   "mp_telefon_p": "Jede Person und jede Firma zählt einmal, im ersten Jahr, in dem sie im Telefonbuch steht. Der Regler wählt ein Jahr oder einen Bereich (beide Griffe ziehen); ein Klick auf einen Balken wählt ein Jahr. Filter nach Art, Berufsklasse und Kanton.",
   "mp_telefon_note": "Vorsicht beim Lesen: Das erste Jahr ist die erste vorliegende Ausgabe, nicht das Jahr des Anschlusses. Bis 1910 liegen nur einzelne Ausgaben vor (Charge A), 1911–1914 jährlich die ganze Schweiz (Charge B). Der Sprung 1911 kommt daher und nicht aus einem Boom. Die Zahl der Gemeinden mit Einträgen im gewählten Bereich steht unter der Karte. Diese Karte zählt nur das Telefonbuch.",
-  "mp_berufe_p": "Wo standen welche Berufe? «Anzahl» zeigt die Personen und Firmen der Klasse als Heatmap, «Anteil» den Anteil an allen Einheiten der Gemeinde (nur Gemeinden mit mindestens 20), damit Zürich und Basel nicht jede Karte füllen. Gezählt wird, wer im gewählten Bereich in der gewählten Quelle steht; die Adressbücher decken nur Aarau (1867–1913) und Basel (1862–1874).",
+  "mp_berufe_p": "Wo standen welche Berufe? «Anzahl» zeigt die Personen und Firmen der Klasse als Heatmap, «Anteil» den Anteil an allen Einheiten der Gemeinde (nur Gemeinden mit mindestens 20), damit Zürich und Basel nicht jede Karte füllen. Gezählt wird, wer im gewählten Bereich in der gewählten Quelle steht; die Adressbücher decken nur Aarau, Baden, Basel, Bern, Lausanne und Zürich.",
   "mp_berufe_note": "Berufsklassen aus Schlüsselwörtern (Medizin, Gastgewerbe, Uhren …). Gemessen an 60 zufälligen Einheiten sind 88–92 % richtig klassiert; aber rund 40 % der Einheiten haben keine Klasse, bei einem Teil davon steht ein Beruf, den die Schlüsselwörter nicht kennen. Für einen bestimmten Beruf: die Suche nach Berufen.",
   "mp_namen_p": "Klick auf eine Gemeinde zeigt die fünf häufigsten Familiennamen im gewählten Bereich und in der gewählten Quelle. Ein Name im Suchfeld zeigt, wo Personen dieses Namens im Bereich stehen, und den Schwerpunkt je Jahr (rote Linie, Punkte im Bereich grösser).",
-  "mp_namen_note": "Der Schwerpunkt wandert auch, weil Ausgaben fehlen oder hinzukommen: 1911 kommt die ganze Schweiz dazu. Eine Person zählt für jedes Jahr zwischen ihrem ersten und letzten Eintrag, auch wenn eine Ausgabe dazwischen fehlt. Gleicher Name heisst nicht gleiche Familie. Adressbücher gibt es nur für Aarau und Basel.",
+  "mp_namen_note": "Der Schwerpunkt wandert auch, weil Ausgaben fehlen oder hinzukommen: 1911 kommt die ganze Schweiz dazu. Eine Person zählt für jedes Jahr zwischen ihrem ersten und letzten Eintrag, auch wenn eine Ausgabe dazwischen fehlt. Gleicher Name heisst nicht gleiche Familie. Adressbücher gibt es nur für Aarau, Baden, Basel, Bern, Lausanne und Zürich.",
   "mp_year": "Jahr",
   "mp_mode": "Zählen",
   "mp_mode_new": "neu in diesem Jahr",
@@ -779,5 +779,5 @@
   "eos_how_hausname": "Hausname an derselben Strasse",
   "eos_how_adresse": "gleiche Adresse",
   "eos_family": "gleicher Name im Haus",
-  "eos_note": "Dasselbe Haus, nicht dieselbe Person: Das Grundbuch reicht von etwa 1400 bis 1700. Verbunden über die heutige Adresse und den Hausnamen; in den Telefonbüchern entsprechen die Nummern zu 73 % genau, zu 89 % bis auf zwei der heutigen Nummerierung, im Adressbuch 1862 ist das nicht geprüft."
+  "eos_note": "Dasselbe Haus, nicht dieselbe Person: Das Grundbuch reicht von etwa 1400 bis 1700. Verbunden über die heutige Adresse und den Hausnamen; in den Telefonbüchern entsprechen die Nummern zu 75 % genau, zu 89 % bis auf zwei der heutigen Nummerierung, in den Basler Adressbüchern 1880–1907 zu 91 % genau; für 1862–1877 gibt es zu wenige Fälle."
 }

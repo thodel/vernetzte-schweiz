@@ -13,6 +13,15 @@ from collections import Counter, defaultdict
 from common import NORM, ROOT, open_csv
 
 
+def latest_precision(strata: list[dict], city: str, tier: str) -> dict | None:
+    """Die jüngste Stichprobe (höchste Nr.) einer Stadt und Stufe; ältere sind vor neuen Bänden gezogen."""
+    own = [q for q in strata if q["city"] == city and q["tier"] == tier]
+    if not own:
+        return None
+    q = max(own, key=lambda q: q["bis_nr"])
+    return {"low": q["low"], "high": q["high"], "n": q["n"]}
+
+
 def main() -> None:
     with open(ROOT / "config" / "sources.toml", "rb") as f:
         cfg = tomllib.load(f)
@@ -68,8 +77,7 @@ def main() -> None:
             "ptt_entries": ls.get("ptt_entries", 0), "ptt_linked": ls.get("ptt_linked", 0),
             "pairs": ls.get("pairs", 0),
             "tiers": [{"tier": t, "decisions": ls.get("decisions", {}).get(t, 0),
-                       "precision": next(({"low": q["low"], "high": q["high"], "n": q["n"]}
-                                          for q in held_out if q["city"] == c["id"] and q["tier"] == t), None)}
+                       "precision": latest_precision(held_out, c["id"], t)}
                       for t in ("sicher", "wahrscheinlich", "möglich")],
         })
 

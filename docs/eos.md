@@ -22,8 +22,8 @@ als Abzug in `data/ref/eos/`.
   - Dazu kommen die Hausnamen in ihren alten Schreibungen («Hus zem roten Juden», «Hus zer
     Megt»).
 - **Vernetzte Schweiz:** alle Einträge in Basel mit Strasse:
-  - das Adressbuch 1862: 15 478 Einträge;
-  - die Telefonbücher 1880–1914: 95 851 Einträge.
+  - die Adressbücher 1862–1907: 962 864 Einträge;
+  - die Telefonbücher 1880–1914: 95 850 Einträge.
 
   Neuere Strassen (Austrasse, Güterstrasse) liegen ausserhalb des Grundbuchs.
 
@@ -54,29 +54,35 @@ Strasse, wird verglichen, unter welcher Nummer er dort steht.
 | Telefonbücher 1880–1889 | 23 | 6 | 1 | 30 |
 | Telefonbücher 1890–1899 | 49 | 6 | 0 | 55 |
 | Telefonbücher 1900–1909 | 24 | 11 | 13 | 48 |
-| Telefonbücher 1910–1914 | 12 | 0 | 2 | 14 |
-| **Telefonbücher zusammen** | **108 (73 %)** | **23** | **16** | **147** |
-| Adressbuch 1862 | 2 | 0 | 2 | 4 |
+| Telefonbücher 1910–1914 | 21 | 0 | 3 | 24 |
+| **Telefonbücher zusammen** | **117 (75 %)** | **23** | **17** | **157** |
+| Adressbücher 1862–1868 | 8 | 0 | 6 | 14 |
+| Adressbücher 1870–1877 | 3 | 0 | 2 | 5 |
+| Adressbücher 1880–1889 | 25 | 0 | 0 | 25 |
+| Adressbücher 1890–1899 | 90 | 1 | 10 | 101 |
+| Adressbücher 1901–1907 | 88 | 5 | 4 | 97 |
+| **Adressbücher 1880–1907** | **203 (91 %)** | **6** | **14** | **223** |
 
 **Lesart:**
-- Die Telefonbücher nummerieren wie heute: 73 % gleich, 89 % bis auf zwei Nummern.
+- Die Telefonbücher nummerieren wie heute: 75 % gleich, 89 % bis auf zwei Nummern.
 - Abweichungen um eine oder zwei Nummern kommen von Häusern, die heute anders aufgeteilt sind
   («Theil von 35 neben 33»).
 - Was weiter weg liegt, sind meist zwei Häuser gleichen Namens an einer Strasse («zum Greifen»
   an der Greifengasse 17 und 35).
-- Für das Adressbuch 1862 reichen vier Fälle nicht. Basel hat die Häuser 1862 nach Strassen
-  nummeriert; ob diese Nummern den heutigen entsprechen, ist hier nicht geprüft.
+- Auch die Adressbücher 1880–1907 nummerieren wie heute: 91 % gleich. Dasselbe Haus zählt dabei in
+  jedem Band neu, die Fälle sind also nicht unabhängig.
+- Für die Bände 1862–1877 reichen 19 Fälle nicht; ob ihre Nummern den heutigen entsprechen, ist offen.
 
-## Stufen und Ergebnis (20.11.2026)
+## Stufen und Ergebnis (02.12.2026)
 
 | Stufe | Bedeutung | Paare Einheit–Haus |
 |---|---|---|
-| `sicher` | Adresse und Hausname stimmen überein | 29 |
-| `wahrscheinlich` | Hausname an derselben Strasse, oder Adresse aus einem Telefonbuch | 6 356 |
-| `möglich` | nur Adresse, nur aus dem Adressbuch 1862 | 9 594 |
+| `sicher` | Adresse und Hausname stimmen überein | 115 |
+| `wahrscheinlich` | Hausname an derselben Strasse, oder Adresse aus einem Telefonbuch | 6 437 |
+| `möglich` | nur Adresse, nur aus einem Adressbuch | 68 827 |
 
-- **Umfang:** zusammen 15 979 Paare, 10 186 Einheiten, 2 580 Häuser.
-- **Gleicher Name im Haus:** 84 Einheiten tragen einen Familiennamen, der im Grundbuch im selben
+- **Umfang:** zusammen 75 379 Paare, 45 097 Einheiten, 2 629 Häuser.
+- **Gleicher Name im Haus:** 376 Einheiten tragen einen Familiennamen, der im Grundbuch im selben
   Haus vorkommt.
 
 ## Auf der Seite

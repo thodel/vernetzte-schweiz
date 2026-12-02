@@ -9,7 +9,8 @@
     "falsch": 1,
     "unklar": 2,
     "low": 0.925,
-    "high": 0.975
+    "high": 0.975,
+    "bis_nr": 40
    },
    {
     "city": "aarau",
@@ -19,7 +20,8 @@
     "falsch": 0,
     "unklar": 1,
     "low": 0.975,
-    "high": 1.0
+    "high": 1.0,
+    "bis_nr": 80
    },
    {
     "city": "aarau",
@@ -29,7 +31,8 @@
     "falsch": 7,
     "unklar": 5,
     "low": 0.7,
-    "high": 0.825
+    "high": 0.825,
+    "bis_nr": 120
    },
    {
     "city": "basel",
@@ -39,7 +42,8 @@
     "falsch": 1,
     "unklar": 7,
     "low": 0.8,
-    "high": 0.975
+    "high": 0.975,
+    "bis_nr": 160
    },
    {
     "city": "basel",
@@ -49,7 +53,8 @@
     "falsch": 13,
     "unklar": 6,
     "low": 0.525,
-    "high": 0.675
+    "high": 0.675,
+    "bis_nr": 200
    }
   ],
   "1 (Zürich möglich, gezogen 29.11.2026 nach 71dd1a1, Seed 20261129-zuerich-möglich; danach Regeln angepasst)": [
@@ -61,7 +66,8 @@
     "falsch": 4,
     "unklar": 11,
     "low": 0.25,
-    "high": 0.8
+    "high": 0.8,
+    "bis_nr": 380
    }
   ],
   "2 (Basel sicher, gezogen 29.11.2026 nach der Übernahme 1865–1874, Seed 20261129)": [
@@ -73,7 +79,47 @@
     "falsch": 3,
     "unklar": 0,
     "low": 0.85,
-    "high": 0.85
+    "high": 0.85,
+    "bis_nr": 320
+   }
+  ],
+  "2 (Basel, neu gezogen 02.12.2026 nach der Übernahme 1877–1907, Seed 20261202-basel-möglich)": [
+   {
+    "city": "basel",
+    "tier": "möglich",
+    "n": 20,
+    "richtig": 18,
+    "falsch": 2,
+    "unklar": 0,
+    "low": 0.9,
+    "high": 0.9,
+    "bis_nr": 580
+   }
+  ],
+  "2 (Basel, neu gezogen 02.12.2026 nach der Übernahme 1877–1907, Seed 20261202-basel-sicher)": [
+   {
+    "city": "basel",
+    "tier": "sicher",
+    "n": 20,
+    "richtig": 20,
+    "falsch": 0,
+    "unklar": 0,
+    "low": 1.0,
+    "high": 1.0,
+    "bis_nr": 540
+   }
+  ],
+  "2 (Basel, neu gezogen 02.12.2026 nach der Übernahme 1877–1907, Seed 20261202-basel-wahrscheinlich)": [
+   {
+    "city": "basel",
+    "tier": "wahrscheinlich",
+    "n": 20,
+    "richtig": 18,
+    "falsch": 2,
+    "unklar": 0,
+    "low": 0.9,
+    "high": 0.9,
+    "bis_nr": 560
    }
   ],
   "2 (Bern, gezogen 30.11.2026 nach ce6c383, Seed 20261129-bern-möglich)": [
@@ -85,7 +131,8 @@
     "falsch": 1,
     "unklar": 8,
     "low": 0.55,
-    "high": 0.95
+    "high": 0.95,
+    "bis_nr": 440
    }
   ],
   "2 (Bern, gezogen 30.11.2026 nach ce6c383, Seed 20261129-bern-sicher)": [
@@ -97,7 +144,8 @@
     "falsch": 0,
     "unklar": 0,
     "low": 1.0,
-    "high": 1.0
+    "high": 1.0,
+    "bis_nr": 400
    }
   ],
   "2 (Bern, gezogen 30.11.2026 nach ce6c383, Seed 20261129-bern-wahrscheinlich)": [
@@ -109,7 +157,8 @@
     "falsch": 1,
     "unklar": 4,
     "low": 0.75,
-    "high": 0.95
+    "high": 0.95,
+    "bis_nr": 420
    }
   ],
   "2 (Lausanne, gezogen 01.12.2026 nach ca7642a, Seed 20261201-lausanne-möglich)": [
@@ -121,7 +170,8 @@
     "falsch": 2,
     "unklar": 4,
     "low": 0.7,
-    "high": 0.9
+    "high": 0.9,
+    "bis_nr": 520
    }
   ],
   "2 (Lausanne, gezogen 01.12.2026 nach ca7642a, Seed 20261201-lausanne-sicher)": [
@@ -133,7 +183,8 @@
     "falsch": 1,
     "unklar": 2,
     "low": 0.85,
-    "high": 0.95
+    "high": 0.95,
+    "bis_nr": 480
    }
   ],
   "2 (Lausanne, gezogen 01.12.2026 nach ca7642a, Seed 20261201-lausanne-wahrscheinlich)": [
@@ -145,7 +196,8 @@
     "falsch": 3,
     "unklar": 2,
     "low": 0.75,
-    "high": 0.85
+    "high": 0.85,
+    "bis_nr": 500
    }
   ],
   "2 (Zürich möglich, neu gezogen 30.11.2026 nach ce6c383, Seed 20261130-zuerich-möglich)": [
@@ -157,7 +209,8 @@
     "falsch": 1,
     "unklar": 6,
     "low": 0.65,
-    "high": 0.95
+    "high": 0.95,
+    "bis_nr": 460
    }
   ],
   "2 (Zürich, gezogen 29.11.2026 nach 71dd1a1, Seed 20261129-zuerich-sicher)": [
@@ -169,7 +222,8 @@
     "falsch": 0,
     "unklar": 0,
     "low": 1.0,
-    "high": 1.0
+    "high": 1.0,
+    "bis_nr": 340
    }
   ],
   "2 (Zürich, gezogen 29.11.2026 nach 71dd1a1, Seed 20261129-zuerich-wahrscheinlich)": [
@@ -181,7 +235,8 @@
     "falsch": 0,
     "unklar": 5,
     "low": 0.75,
-    "high": 1.0
+    "high": 1.0,
+    "bis_nr": 360
    }
   ],
   "2 (nach den Regeln gezogen; danach nur Nr. 273 und 295 behoben)": [
@@ -193,7 +248,8 @@
     "falsch": 0,
     "unklar": 1,
     "low": 0.95,
-    "high": 1.0
+    "high": 1.0,
+    "bis_nr": 220
    },
    {
     "city": "aarau",
@@ -203,7 +259,8 @@
     "falsch": 0,
     "unklar": 2,
     "low": 0.9,
-    "high": 1.0
+    "high": 1.0,
+    "bis_nr": 240
    },
    {
     "city": "aarau",
@@ -213,7 +270,8 @@
     "falsch": 0,
     "unklar": 2,
     "low": 0.9,
-    "high": 1.0
+    "high": 1.0,
+    "bis_nr": 260
    },
    {
     "city": "basel",
@@ -223,7 +281,8 @@
     "falsch": 1,
     "unklar": 2,
     "low": 0.85,
-    "high": 0.95
+    "high": 0.95,
+    "bis_nr": 280
    },
    {
     "city": "basel",
@@ -233,7 +292,8 @@
     "falsch": 1,
     "unklar": 3,
     "low": 0.8,
-    "high": 0.95
+    "high": 0.95,
+    "bis_nr": 300
    }
   ]
  },
