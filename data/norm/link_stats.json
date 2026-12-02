@@ -20,21 +20,21 @@
  },
  "basel": {
   "ptt_entries": 98294,
-  "ptt_linked": 82400,
-  "pairs": 2418611,
+  "ptt_linked": 82495,
+  "pairs": 2531410,
   "decisions": {
-   "zu-schwach": 406392,
-   "möglich": 208668,
-   "mehrdeutig": 367865,
-   "wahrscheinlich": 448997,
-   "kein-name": 560414,
-   "widerspruch": 449120,
-   "sicher": 605658
+   "zu-schwach": 415618,
+   "möglich": 211698,
+   "mehrdeutig": 378189,
+   "wahrscheinlich": 468655,
+   "kein-name": 572314,
+   "widerspruch": 457284,
+   "sicher": 641650
   },
   "by_tier": {
-   "möglich": 334895,
-   "wahrscheinlich": 820186,
-   "sicher": 1263530
+   "möglich": 339812,
+   "wahrscheinlich": 854838,
+   "sicher": 1336760
   }
  },
  "baden": {

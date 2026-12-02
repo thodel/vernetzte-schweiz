@@ -118,7 +118,7 @@
   "links_tier": "Niveau",
   "links_decisions": "Entrée × volume",
   "links_precision": "correct, échantillon de {n}",
-  "links_gap": "Bâle compte cinq volumes de 1862 à 1874, puis 1877, 1880 et, de 1883 à 1907, tous les volumes sauf 1900. La lecture du volume 1900 n'est pas encore assez précise; 1908–1914 ne sont pas encore repris.",
+  "links_gap": "Bâle compte cinq volumes de 1862 à 1874, puis 1877, 1880 et, de 1883 à 1907, tous les volumes. Dans l'échantillon du volume 1900, plus d'une entrée sur cinq n'était pas lue de façon entièrement correcte (9 sur 40). 1908–1914 ne sont pas encore repris.",
   "links_recall": "Exhaustivité, mesurée à Aarau sur les entrées qui portent le signe du téléphone dans l'annuaire d'adresses et dont le nom de famille figure dans l'annuaire téléphonique des années ± 2:",
   "links_data": "Jeu de données:",
   "links_method": "Règles et niveaux",

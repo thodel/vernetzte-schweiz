@@ -118,7 +118,7 @@
   "links_tier": "Tier",
   "links_decisions": "Entry × volume",
   "links_precision": "correct, sample of {n} each",
-  "links_gap": "Basel has five volumes from 1862 to 1874, then 1877, 1880 and every volume from 1883 to 1907 except 1900. The 1900 volume has not yet been read accurately enough; 1908–1914 have not been added yet.",
+  "links_gap": "Basel has five volumes from 1862 to 1874, then 1877, 1880 and every volume from 1883 to 1907. In the sample from the 1900 volume, more than one entry in five was not read fully correctly (9 of 40). 1908–1914 have not been added yet.",
   "links_recall": "Recall, measured in Aarau on the entries that carry the telephone mark in the address book and whose surname occurs in the telephone directory within ± 2 years:",
   "links_data": "Dataset:",
   "links_method": "Rules and tiers",

@@ -22,7 +22,7 @@ als Abzug in `data/ref/eos/`.
   - Dazu kommen die Hausnamen in ihren alten Schreibungen («Hus zem roten Juden», «Hus zer
     Megt»).
 - **Vernetzte Schweiz:** alle Einträge in Basel mit Strasse:
-  - die Adressbücher 1862–1907: 962 864 Einträge;
+  - die Adressbücher 1862–1907: 1 005 690 Einträge;
   - die Telefonbücher 1880–1914: 95 850 Einträge.
 
   Neuere Strassen (Austrasse, Güterstrasse) liegen ausserhalb des Grundbuchs.
@@ -60,8 +60,8 @@ Strasse, wird verglichen, unter welcher Nummer er dort steht.
 | Adressbücher 1870–1877 | 3 | 0 | 2 | 5 |
 | Adressbücher 1880–1889 | 25 | 0 | 0 | 25 |
 | Adressbücher 1890–1899 | 90 | 1 | 10 | 101 |
-| Adressbücher 1901–1907 | 88 | 5 | 4 | 97 |
-| **Adressbücher 1880–1907** | **203 (91 %)** | **6** | **14** | **223** |
+| Adressbücher 1900–1907 | 100 | 6 | 5 | 111 |
+| **Adressbücher 1880–1907** | **215 (91 %)** | **7** | **15** | **237** |
 
 **Lesart:**
 - Die Telefonbücher nummerieren wie heute: 75 % gleich, 89 % bis auf zwei Nummern.
@@ -77,12 +77,12 @@ Strasse, wird verglichen, unter welcher Nummer er dort steht.
 
 | Stufe | Bedeutung | Paare Einheit–Haus |
 |---|---|---|
-| `sicher` | Adresse und Hausname stimmen überein | 115 |
-| `wahrscheinlich` | Hausname an derselben Strasse, oder Adresse aus einem Telefonbuch | 6 437 |
-| `möglich` | nur Adresse, nur aus einem Adressbuch | 68 827 |
+| `sicher` | Adresse und Hausname stimmen überein | 117 |
+| `wahrscheinlich` | Hausname an derselben Strasse, oder Adresse aus einem Telefonbuch | 6 438 |
+| `möglich` | nur Adresse, nur aus einem Adressbuch | 69 429 |
 
-- **Umfang:** zusammen 75 379 Paare, 45 097 Einheiten, 2 629 Häuser.
-- **Gleicher Name im Haus:** 376 Einheiten tragen einen Familiennamen, der im Grundbuch im selben
+- **Umfang:** zusammen 75 984 Paare, 45 447 Einheiten, 2 629 Häuser.
+- **Gleicher Name im Haus:** 379 Einheiten tragen einen Familiennamen, der im Grundbuch im selben
   Haus vorkommt.
 
 ## Auf der Seite

@@ -13,7 +13,7 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md) · Datenvertrag:
 ## Quellen
 
 - Adressbücher Aarau 1867–1913 (frühe Häuserverzeichnisse 1867–1881 und 1913 mit Gemini gelesen, 1901/1913 aus der DNB) — [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau)
-- Adressbücher Basel 1862–1907: 1862, 1865, 1868, 1870, 1874, 1877, 1880, 1883–1899, 1901–1907 (1865–1874 Fraktur, mit Gemini gelesen; ab 1877 Antiqua, mit qwen3.8) — [adressbuecher-basel](https://github.com/thodel/adressbuecher-basel)
+- Adressbücher Basel 1862–1907: 1862, 1865, 1868, 1870, 1874, 1877, 1880, 1883–1907 (1865–1874 Fraktur, mit Gemini gelesen; ab 1877 Antiqua, mit qwen3.8; 1900 mit 78 % voll korrekten Einträgen unter der Schwelle von 80 %, auf Entscheid übernommen) — [adressbuecher-basel](https://github.com/thodel/adressbuecher-basel)
 - Telefonbücher 1880–1914 — PTT-Archiv P-260, aufbereitet von DH Bern und localsearch
   ([DHBern/PTT_phonebook_data_tsv](https://github.com/DHBern/PTT_phonebook_data_tsv),
   [historic.localsearch.ch](https://historic.localsearch.ch))

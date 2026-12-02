@@ -42,7 +42,7 @@ files = [
 id = "basel"
 label = "Basel"
 repo = "thodel/adressbuecher-basel"
-commit = "1b3796e2b32ba95efee0a3cb34cde08dd73f7ce6"
+commit = "e90b5b9f5700c30e7b50fec961f6b7d267c845bc"
 site = "https://thodel.github.io/adressbuecher-basel/"
 authority = "data/csv/10_authority_links.csv"
 volumes = "data/csv/00_volumes.csv"
@@ -53,7 +53,7 @@ officeholders = "data/csv/30_authority_candidates.csv"
 zuzuege = "data/csv/60_zuzuege.csv"
 zuzuege_stats = "data/csv/60_zuzuege_stats.csv"
 # Digitalisate der Bände (Staatsarchiv Basel-Stadt, Digitaler Lesesaal)
-volume_urls = { "1862" = "https://dls.staatsarchiv.bs.ch/records/1225927", "1865" = "https://dls.staatsarchiv.bs.ch/records/1225928", "1868" = "https://dls.staatsarchiv.bs.ch/records/1225929", "1870" = "https://dls.staatsarchiv.bs.ch/records/1225930", "1874" = "https://dls.staatsarchiv.bs.ch/records/1225931", "1877" = "https://dls.staatsarchiv.bs.ch/records/1231743", "1880" = "https://dls.staatsarchiv.bs.ch/records/1231744", "1883" = "https://dls.staatsarchiv.bs.ch/records/1231745", "1884" = "https://dls.staatsarchiv.bs.ch/records/1231746", "1885" = "https://dls.staatsarchiv.bs.ch/records/1231747", "1886" = "https://dls.staatsarchiv.bs.ch/records/1231748", "1887" = "https://dls.staatsarchiv.bs.ch/records/1231749", "1888" = "https://dls.staatsarchiv.bs.ch/records/1231750", "1889" = "https://dls.staatsarchiv.bs.ch/records/1231751", "1890" = "https://dls.staatsarchiv.bs.ch/records/1231752", "1891" = "https://dls.staatsarchiv.bs.ch/records/1231753", "1892" = "https://dls.staatsarchiv.bs.ch/records/1231754", "1893" = "https://dls.staatsarchiv.bs.ch/records/1231755", "1894" = "https://dls.staatsarchiv.bs.ch/records/1231756", "1895" = "https://dls.staatsarchiv.bs.ch/records/1231757", "1896" = "https://dls.staatsarchiv.bs.ch/records/1231758", "1897" = "https://dls.staatsarchiv.bs.ch/records/1231759", "1898" = "https://dls.staatsarchiv.bs.ch/records/1231760", "1899" = "https://dls.staatsarchiv.bs.ch/records/1231761", "1901" = "https://dls.staatsarchiv.bs.ch/records/1231769", "1902" = "https://dls.staatsarchiv.bs.ch/records/1231770", "1903" = "https://dls.staatsarchiv.bs.ch/records/1231771", "1904" = "https://dls.staatsarchiv.bs.ch/records/1231772", "1905" = "https://dls.staatsarchiv.bs.ch/records/1231773", "1906" = "https://dls.staatsarchiv.bs.ch/records/1231774", "1907" = "https://dls.staatsarchiv.bs.ch/records/1231775" }
+volume_urls = { "1862" = "https://dls.staatsarchiv.bs.ch/records/1225927", "1865" = "https://dls.staatsarchiv.bs.ch/records/1225928", "1868" = "https://dls.staatsarchiv.bs.ch/records/1225929", "1870" = "https://dls.staatsarchiv.bs.ch/records/1225930", "1874" = "https://dls.staatsarchiv.bs.ch/records/1225931", "1877" = "https://dls.staatsarchiv.bs.ch/records/1231743", "1880" = "https://dls.staatsarchiv.bs.ch/records/1231744", "1883" = "https://dls.staatsarchiv.bs.ch/records/1231745", "1884" = "https://dls.staatsarchiv.bs.ch/records/1231746", "1885" = "https://dls.staatsarchiv.bs.ch/records/1231747", "1886" = "https://dls.staatsarchiv.bs.ch/records/1231748", "1887" = "https://dls.staatsarchiv.bs.ch/records/1231749", "1888" = "https://dls.staatsarchiv.bs.ch/records/1231750", "1889" = "https://dls.staatsarchiv.bs.ch/records/1231751", "1890" = "https://dls.staatsarchiv.bs.ch/records/1231752", "1891" = "https://dls.staatsarchiv.bs.ch/records/1231753", "1892" = "https://dls.staatsarchiv.bs.ch/records/1231754", "1893" = "https://dls.staatsarchiv.bs.ch/records/1231755", "1894" = "https://dls.staatsarchiv.bs.ch/records/1231756", "1895" = "https://dls.staatsarchiv.bs.ch/records/1231757", "1896" = "https://dls.staatsarchiv.bs.ch/records/1231758", "1897" = "https://dls.staatsarchiv.bs.ch/records/1231759", "1898" = "https://dls.staatsarchiv.bs.ch/records/1231760", "1899" = "https://dls.staatsarchiv.bs.ch/records/1231761", "1900" = "https://dls.staatsarchiv.bs.ch/records/1231762", "1901" = "https://dls.staatsarchiv.bs.ch/records/1231769", "1902" = "https://dls.staatsarchiv.bs.ch/records/1231770", "1903" = "https://dls.staatsarchiv.bs.ch/records/1231771", "1904" = "https://dls.staatsarchiv.bs.ch/records/1231772", "1905" = "https://dls.staatsarchiv.bs.ch/records/1231773", "1906" = "https://dls.staatsarchiv.bs.ch/records/1231774", "1907" = "https://dls.staatsarchiv.bs.ch/records/1231775" }
 files = [
   { path = "data/csv/04_entries.csv",   kind = "einwohner" },
   { path = "data/csv/04_berufe.csv",    kind = "berufe" },
@@ -65,7 +65,7 @@ files = [
   { path = "data/csv/04_entries_fraktur.csv", kind = "einwohner" },
   { path = "data/csv/04_berufe_fraktur.csv",  kind = "berufe" },
   # Antiqua-Bände 1877–1907 mit qwen3.8-27b gelesen, Felder aus der gelesenen Zeile berichtigt (scripts/04_antiqua.py dort),
-  # Stichproben am Seitenbild je Band mindestens 80 % voll korrekt (README dort). 1900 fehlt: 31 von 40.
+  # Stichproben am Seitenbild je Band mindestens 80 % voll korrekt (README dort), ausser 1900 (31 von 40; auf Entscheid übernommen 02.12.2026).
   { path = "data/csv/04_entries_1877.csv", kind = "einwohner" },
   { path = "data/csv/04_berufe_1877.csv",  kind = "berufe" },
   { path = "data/csv/04_entries_1880.csv", kind = "einwohner" },
@@ -104,6 +104,8 @@ files = [
   { path = "data/csv/04_berufe_1898.csv",  kind = "berufe" },
   { path = "data/csv/04_entries_1899.csv", kind = "einwohner" },
   { path = "data/csv/04_berufe_1899.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1900.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1900.csv",  kind = "berufe" },
   { path = "data/csv/04_entries_1901.csv", kind = "einwohner" },
   { path = "data/csv/04_berufe_1901.csv",  kind = "berufe" },
   { path = "data/csv/04_entries_1902.csv", kind = "einwohner" },
