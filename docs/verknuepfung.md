@@ -194,8 +194,8 @@ geändert und zählt deshalb als Stichprobe 1.
 (`20261201-lausanne-<Stufe>`), nur aus Telefonbuch-Einträgen, die in keiner früheren Stichprobe
 vorkamen; Lausanne mit den Waadtländer Gemeinden von 1907. Vorher war Lausanne nicht gemessen.
 
-**Basel.** Mit einem Band fast für jedes Jahr sind 82 495 der 98 294 Telefonbuch-Einträge verknüpft (84 %, vorher
-19 011 oder 19 %), die Paare stiegen von 63 278 auf 2 531 410 (Stand mit Band 1900; die Stichprobe ist davor gezogen, mit 82 400 Einträgen und 2 418 611 Paaren). Strittige Paare (17 von 60) sind anhand der Bände
+**Basel.** Mit einem Band fast für jedes Jahr sind 84 760 der 98 294 Telefonbuch-Einträge verknüpft (86 %, vor der Übernahme der Bände ab 1877
+19 011 oder 19 %), die Paare stiegen von 63 278 auf 2 851 384 (Stand 03.12.2026 mit den Bänden 1908–1910; die Stichprobe ist davor gezogen, mit den Bänden bis 1907 ohne 1900, 82 400 Einträgen und 2 418 611 Paaren). Strittige Paare (17 von 60) sind anhand der Bände
 dazwischen entschieden: Robert Grimm steht 1899 an der Heumattstrasse 9, 1903 an der Tellstrasse 23. Darum gibt es hier
 keine unklaren Paare, anders als in Bern oder Zürich, wo so nicht nachgesehen wurde; die Spannen sind nur bedingt
 vergleichbar. Die vier Fehler:

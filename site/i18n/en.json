@@ -118,7 +118,7 @@
   "links_tier": "Tier",
   "links_decisions": "Entry × volume",
   "links_precision": "correct, sample of {n} each",
-  "links_gap": "Basel has five volumes from 1862 to 1874, then 1877, 1880 and every volume from 1883 to 1907. In the sample from the 1900 volume, more than one entry in five was not read fully correctly (9 of 40). 1908–1914 have not been added yet.",
+  "links_gap": "Basel has five volumes from 1862 to 1874, then 1877, 1880 and every volume from 1883 to 1910. In the sample from the 1900 volume, more than one entry in five was not read fully correctly (9 of 40). 1911–1914 have not been added yet.",
   "links_recall": "Recall, measured in Aarau on the entries that carry the telephone mark in the address book and whose surname occurs in the telephone directory within ± 2 years:",
   "links_data": "Dataset:",
   "links_method": "Rules and tiers",
@@ -779,5 +779,5 @@
   "eos_how_hausname": "house name in the same street",
   "eos_how_adresse": "same address",
   "eos_family": "same name in the house",
-  "eos_note": "The same house, not the same person: the register covers about 1400 to 1700. Linked through today's address and the house name; in the phone books the numbers match today's numbering in 75 % exactly and in 89 % within two; in the Basel address books of 1880–1907 in 91 % exactly; for 1862–1877 there are too few cases."
+  "eos_note": "The same house, not the same person: the register covers about 1400 to 1700. Linked through today's address and the house name; in the phone books the numbers match today's numbering in 75 % exactly and in 89 % within two; in the Basel address books of 1880–1910 in 89 % exactly; for 1862–1877 there are too few cases."
 }
