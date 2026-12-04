@@ -222,6 +222,11 @@ Verknüpfung und Bau laufen durch.
   7 088 Einträge (Einwohner 4 233, Berufsregister 2 855). Bern jetzt 151 739 Einträge. Einträge 1 718 154 → 1 725 242,
   Einheiten 602 576 → 603 724; Telefonbuch Bern verknüpft 27 126 → 27 128; Wanderungen unverändert (589).
   Damit sind alle Fraktur-Bände 1861–1879 von Strom B übernommen.
+- ✔ 04.12.2026 **Zürich 1905, 1906, 1908 und 1912** (adressbuecher-zuerich 7dc6cb3; mit Gemini gelesen, Stichproben am Seitenbild
+  26/26, 22/25, 26/27 und 28/30): 279 572 Einträge, dazu 16 262 aus Lückenseiten und berichtigten Regeln der übrigen Bände.
+  Einträge 2 876 554 → 3 172 388, Einheiten 881 615 → 904 583; Zürich mit Telefonbuch verknüpft 47 794 → 48 833;
+  Wanderungen 1 274 → 1 349 (stark 204, mittel 861, schwach 284). Die Adressbuch-Einträge liegen neu je
+  Stadt in `data/norm/ab_entries/<Stadt>.csv.gz`: gepackt waren es 91 MB, GitHub nimmt höchstens 100 MB je Datei.
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).
 
 **M6 — Visualisierungen.** ✔ 10.11.2026: Karten «Wer bekam wann ein Telefon», «Berufe», «Namen» (`#/karten`), Berufssuche mit Karte und Quellenfilter in der Suche; [Aufbau und Messung](docs/karten.md). Umgesetzt sind die ersten drei Punkte; die weiteren Ideen bleiben offen. Nachgetragen: Regler für Jahre (ein Jahr oder Bereich) statt Zeiträumen, Quelle Telefon-/Adressbuch in «Berufe» und «Namen». Grundlage sind die Einheiten aus M3 (eine Person oder Firma

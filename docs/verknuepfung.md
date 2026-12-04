@@ -125,7 +125,9 @@ Strasse. Allgemeine Firmenwörter als Leitname («Schweizerische», «Café», �
 
 **Zürich (M5).** `data/review/m5_zuerich.csv`, Band 1914: `sicher` 10/10, `wahrscheinlich`
 10/10, `möglich` 7/10. Vor der Regel zur Hausnummer an anderer Strasse waren 3 von 14
-`sicher` falsch, alle mit Beleg `zusatz`; danach 14/16.
+`sicher` falsch, alle mit Beleg `zusatz`; danach 14/16. Seit 04.12.2026 liegt jeder Jahrgang 1900–1914 vor
+(neu 1905, 1906, 1908 und 1912, mit Gemini gelesen): 48 833 der 64 459 Telefonbuch-Einträge sind verknüpft (76 %, vorher
+47 794), die Paare stiegen von 582 388 auf 848 204. Die Stichproben unten sind davor gezogen.
 
 Basel hatte bis 27.11.2026 nur den Band 1862, die Telefonbücher beginnen 1881; die Stufe `sicher` kam
 dort nicht vor (sie verlangt höchstens 15 Jahre Abstand). Seit 28.11.2026 sind die Fraktur-Bände 1865, 1868,

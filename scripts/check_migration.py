@@ -41,7 +41,7 @@ STAMP = NORM / "migration_inputs.json"
 SCRIPTS = ROOT / "scripts"
 # alles, was migration.py find() liest: Daten und die Regeln aus den importierten Skripten
 INPUTS = [
-    NORM / "entities.csv.gz", NORM / "ptt_entries.csv.gz", NORM / "ab_entries.csv.gz", NORM / "hls_candidates.csv.gz",
+    NORM / "entities.csv.gz", NORM / "ptt_entries.csv.gz", NORM / "ab_entries", NORM / "hls_candidates.csv.gz",
     LINKS / "entities.csv.gz", LINKS / "authority.csv",
     SCRIPTS / "migration.py", SCRIPTS / "link_ptt_ab.py", SCRIPTS / "parse_ptt.py",
     SCRIPTS / "occupations.py", SCRIPTS / "occupations_fine.py", SCRIPTS / "common.py",
@@ -52,9 +52,10 @@ def digest(path: Path) -> str:
     if not path.exists():
         return ""
     h = hashlib.sha256()
-    with (gzip.open if path.suffix == ".gz" else open)(path, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 20), b""):
-            h.update(chunk)
+    for part in sorted(path.glob("*.csv.gz")) if path.is_dir() else [path]:
+        with (gzip.open if part.suffix == ".gz" else open)(part, "rb") as f:
+            for chunk in iter(lambda: f.read(1 << 20), b""):
+                h.update(chunk)
     return h.hexdigest()[:16]
 
 

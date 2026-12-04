@@ -96,21 +96,21 @@
  },
  "zuerich": {
   "ptt_entries": 64459,
-  "ptt_linked": 47794,
-  "pairs": 582388,
+  "ptt_linked": 48833,
+  "pairs": 848204,
   "decisions": {
-   "kein-name": 227976,
-   "möglich": 22529,
-   "zu-schwach": 110591,
-   "mehrdeutig": 120119,
-   "wahrscheinlich": 131418,
-   "widerspruch": 90559,
-   "sicher": 173038
+   "kein-name": 263201,
+   "möglich": 27615,
+   "zu-schwach": 133722,
+   "mehrdeutig": 159907,
+   "wahrscheinlich": 179347,
+   "widerspruch": 109288,
+   "sicher": 249334
   },
   "by_tier": {
-   "möglich": 33450,
-   "wahrscheinlich": 209348,
-   "sicher": 339590
+   "möglich": 41285,
+   "wahrscheinlich": 304750,
+   "sicher": 502169
   }
  }
 }

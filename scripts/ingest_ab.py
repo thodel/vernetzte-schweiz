@@ -1,4 +1,4 @@
-"""Adressbuch-Einträge und Normdaten der Städte → data/norm/ab_entries.csv.gz, ab_authority.csv.
+"""Adressbuch-Einträge und Normdaten der Städte → data/norm/ab_entries/<Stadt>.csv.gz, ab_authority.csv.
 
 Liest jede Stadt aus `config/sources.toml` am gepinnten Commit (siehe docs/datenvertrag.md).
 """
@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from collections import Counter
 
-from common import NORM, config, fetch, in_window, read_csv, write_csv
+from common import NORM, config, fetch, in_window, read_csv, write_csv, write_parts
 
 ENTRY_FIELDS = [
     "id", "city", "volume", "kind", "page", "entry_type",
@@ -125,7 +125,7 @@ def main() -> None:
             authority.append({**r, "id": f"{cid}:{r['entry_id']}", "city": cid})
             stats[(cid, "normdaten sichtbar")] += 1
     missing = [a["id"] for a in authority if a["id"] not in entries]
-    write_csv(NORM / "ab_entries.csv.gz", ENTRY_FIELDS, sorted(entries.values(), key=lambda e: e["id"]))
+    write_parts(NORM / "ab_entries", ENTRY_FIELDS, sorted(entries.values(), key=lambda e: e["id"]), "city")
     write_csv(NORM / "ab_authority.csv", AUTH_FIELDS, sorted(authority, key=lambda a: (a["id"], a["qid"])))
     for k in sorted(stats):
         print(f"{k[0]:8} {k[1]:26} {stats[k]:>7}")

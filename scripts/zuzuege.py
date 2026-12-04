@@ -362,7 +362,7 @@ def imported(entity: dict[str, str], known: set[str]) -> tuple[list[dict], dict[
 
 def find() -> None:
     load_houses(config())
-    ab = open_csv(NORM / "ab_entries.csv.gz")
+    ab = open_csv(NORM / "ab_entries")
     entries = [x for x in ab if x["municipality"] in CITIES and x["entry_type"] == "person"]
     known = {x["id"] for x in ab if x["municipality"] not in CITIES}  # für die übernommenen Städte
     del ab

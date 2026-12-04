@@ -2,13 +2,20 @@
 
 Am 23.11.2026 hielt data/norm/ab_entries.csv (98,5 MB) die Zürcher Bände 1903–1907 auf: mit 1903 wäre sie über
 100 MB gewachsen. Seither liegt sie gepackt als ab_entries.csv.gz. Die Grenze hier liegt bei 90 MB, damit eine
-wachsende Datei auffällt, bevor der Push scheitert; dann gehört sie gepackt (common.write_csv packt bei .gz).
+wachsende Datei auffällt, bevor der Push scheitert; dann gehört sie gepackt (common.write_csv packt bei .gz) oder
+geteilt (common.write_parts). Seit 04.12.2026 liegen die Adressbuch-Einträge je Stadt in data/norm/ab_entries/
+(gepackt zusammen 91 MB).
 """
 
+import sys
+import tempfile
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from common import config, open_csv, write_parts  # noqa: E402
+
 GRENZE = 90_000_000
 
 
@@ -20,12 +27,27 @@ class Dateigroesse(unittest.TestCase):
             for p in (ROOT / d).rglob("*")
             if p.is_file() and p.stat().st_size > GRENZE
         ]
-        self.assertEqual(zu_gross, [], "über 90 MB, als .gz ablegen")
+        self.assertEqual(zu_gross, [], "über 90 MB, als .gz ablegen oder teilen")
 
     def test_grosse_tabellen_gepackt(self):
-        for p in (ROOT / "data" / "norm" / "ab_entries.csv", ROOT / "links" / "ptt_ab.csv"):
-            self.assertTrue(p.with_suffix(".csv.gz").exists(), p)
-            self.assertFalse(p.exists(), p)
+        p = ROOT / "links" / "ptt_ab.csv"
+        self.assertTrue(p.with_suffix(".csv.gz").exists(), p)
+        self.assertFalse(p.exists(), p)
+
+    def test_adressbuecher_je_stadt(self):
+        norm = ROOT / "data" / "norm"
+        self.assertEqual({p.name.removesuffix(".csv.gz") for p in (norm / "ab_entries").iterdir()},
+                         {c["id"] for c in config()["city"]})
+        self.assertFalse((norm / "ab_entries.csv.gz").exists())
+
+    def test_teile_lesen_sich_wie_eine_tabelle(self):
+        rows = [{"id": "a:1", "city": "a"}, {"id": "b:1", "city": "b"}, {"id": "b:2", "city": "b"}]
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp) / "t"
+            write_parts(d, ["id", "city"], rows + [{"id": "c:1", "city": "c"}], "city")
+            write_parts(d, ["id", "city"], rows, "city")
+            self.assertEqual(sorted(p.name for p in d.iterdir()), ["a.csv.gz", "b.csv.gz"])
+            self.assertEqual(open_csv(d), rows)
 
 
 if __name__ == "__main__":

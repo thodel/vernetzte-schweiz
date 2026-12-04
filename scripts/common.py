@@ -61,8 +61,22 @@ def in_window(year: str | int, cfg: dict) -> bool:
     return cfg["window"]["year_from"] <= y <= cfg["window"]["year_to"]
 
 
+def write_parts(folder: Path, fields: list[str], rows: list[dict], key: str) -> None:
+    """Schreibt eine Tabelle in Teilen, `<folder>/<Wert von key>.csv.gz`; alte Teile ohne Zeilen fallen weg."""
+    parts: dict[str, list[dict]] = {}
+    for r in rows:
+        parts.setdefault(r[key], []).append(r)
+    for old in folder.glob("*.csv.gz"):
+        if old.name.removesuffix(".csv.gz") not in parts:
+            old.unlink()
+    for name, part in parts.items():
+        write_csv(folder / f"{name}.csv.gz", fields, part)
+
+
 def open_csv(path: Path) -> list[dict]:
-    """Liest eine CSV-Datei aus data/, gepackt oder nicht."""
+    """Liest eine CSV-Datei aus data/, gepackt oder nicht; ein Ordner zählt als eine Tabelle in Teilen (write_parts)."""
+    if path.is_dir():
+        return [r for p in sorted(path.glob("*.csv.gz")) for r in open_csv(p)]
     opener = gzip.open if path.suffix == ".gz" else open
     with opener(path, "rt", encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))

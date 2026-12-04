@@ -20,7 +20,10 @@ Die Bezeichner der Quellen bleiben unverändert erhalten; das Präfix macht sie 
 hinweg eindeutig. Ändert eine Quelle ihre `entry_id` (neue Zeilentrennung), zeigt der
 Diff in `data/norm/` die verlorenen Bezeichner.
 
-## data/norm/ab_entries.csv.gz — Adressbuch-Einträge
+## data/norm/ab_entries/[Stadt].csv.gz — Adressbuch-Einträge
+
+Eine Datei je Stadt (seit 04.12.2026, weil GitHub höchstens 100 MB je Datei annimmt); `common.open_csv(NORM / "ab_entries")`
+liest den Ordner als eine Tabelle, sortiert nach `id`.
 
 | Spalte | Inhalt |
 |---|---|

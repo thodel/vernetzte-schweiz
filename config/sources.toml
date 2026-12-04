@@ -207,15 +207,17 @@ files = [
 id = "zuerich"
 label = "Zürich"
 repo = "thodel/adressbuecher-zuerich"
-commit = "1493f4a72fca0d48f4aaf30d9a9da14db600c129"
+commit = "7dc6cb3adc8eadf7d373fc2a35b28eec8d5ad9d3"
 site = "https://thodel.github.io/adressbuecher-zuerich/"
 authority = "data/csv/10_authority_links.csv"
 # Gelesen mit qwen3.8 (ohne Nachkorrektur; Stichprobe der Verknüpfung in data/review/m5_zuerich.csv).
 # Bände 1859–1945; übernommen werden die Bände im Zeitfenster, 1867–1914. Seit 9db327f auch 1901, seit 144354d auch 1902, seit f07f0a9 auch 1903, 1904, 1907, 1909 und 1910, seit c3545ec auch 1911, seit 8396b7b auch 1913 (Wochenlauf,
 # scripts/weekly/ im Zürcher Repo); die übrigen Bände 1877–1913 kommen nach und nach. Seit 1493f4a neue Regeln in
-# convert.py: Allianzname aus «— -Name», Firmen mit «&» ganz, Trennstrich im Beruf; im Berufsregister 1901–1917 ist das
-# Zeichen vor dem Namen der Gewerbe-Verband (qa_flags «gewerbeverband»), `phone_flag` nur bei gedruckter Nummer.
-# 1905, 1906, 1908 (Stichprobe unter 80 %) und 1912 (Berufe-Seiten fehlen) bleiben aussen vor.
+# convert.py: Allianzname aus «— -Name», Firmen mit «&» ganz, Trennstrich im Beruf.
+# Seit 7dc6cb3 auch 1905, 1906, 1908 und 1912, neu gelesen mit gemini-3.8-flash (Stichproben 26/26, 22/25, 26/27 und 28/30;
+# scripts/gemini/ im Zürcher Repo), dazu die Lückenseiten der Bände 1901–1914 und berichtigte Felder in allen Bänden: im
+# Berufsregister 1901–1917 ist die Zickzacklinie das Telefon (`phone_flag`) und nur der Stern mit v der Gewerbe-Verband,
+# «Part.» steht im Beruf, lange Firmennamen bleiben ganz.
 # Seit c2eabb4 je Band eine Datei (zusammen über 100 MB); 1900 hat kein Berufsregister.
 # Schema wie Aarau, dazu Spalte `district` (Kreis 1900/1914, alte Gemeinde 1867–1885, Grosse/Kleine Stadt 1859);
 # seit 3c1a6a7 ist 1914 in 12 015 Einträgen die gedruckte Hausnummer statt des Kreises in `building_no`.
@@ -228,10 +230,14 @@ files = [
   { path = "data/csv/04_entries_1902.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1903.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1904.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1905.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1906.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1907.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1908.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1909.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1910.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1911.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1912.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1913.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1914.csv", kind = "einwohner" },
   { path = "data/csv/04_berufe_1867.csv",  kind = "berufe" },
@@ -240,10 +246,14 @@ files = [
   { path = "data/csv/04_berufe_1901.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1902.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1904.csv",  kind = "berufe" },
+  { path = "data/csv/04_berufe_1905.csv",  kind = "berufe" },
+  { path = "data/csv/04_berufe_1906.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1907.csv",  kind = "berufe" },
+  { path = "data/csv/04_berufe_1908.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1909.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1910.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1911.csv",  kind = "berufe" },
+  { path = "data/csv/04_berufe_1912.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1913.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1914.csv",  kind = "berufe" },
 ]

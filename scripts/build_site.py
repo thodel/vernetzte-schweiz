@@ -25,7 +25,7 @@ def latest_precision(strata: list[dict], city: str, tier: str) -> dict | None:
 def main() -> None:
     with open(ROOT / "config" / "sources.toml", "rb") as f:
         cfg = tomllib.load(f)
-    ab = open_csv(NORM / "ab_entries.csv.gz")
+    ab = open_csv(NORM / "ab_entries")
     auth = open_csv(NORM / "ab_authority.csv")
     ptt = open_csv(NORM / "ptt_entries.csv.gz")
 
