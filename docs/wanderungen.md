@@ -403,7 +403,7 @@ Zivilstand (ledig → verheiratet → Witwe, Ehemann → Witwe) prüft ein eigen
   Rufnummer und Adresse helfen hier nicht, weil sie sich beim Umzug ändern. Allianzname,
   Geburtsjahr oder Heimatort (Adressbücher) könnten helfen.
 - **Firmen und Institutionen**, die den Sitz verlegen, sind nicht gesucht.
-- **Adressbücher allein** (Basel 1862–1910, Zürich 1859–1914, Bern, Lausanne) zählen mit, wo sie
+- **Adressbücher allein** (Basel 1862–1914, Zürich 1859–1914, Bern, Lausanne) zählen mit, wo sie
   vorliegen. Die meisten Orte stehen aber nur im Telefonbuch.
 
 ## Zuzüge mit Heimatort

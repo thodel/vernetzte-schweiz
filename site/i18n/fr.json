@@ -118,7 +118,7 @@
   "links_tier": "Niveau",
   "links_decisions": "Entrée × volume",
   "links_precision": "correct, échantillon de {n}",
-  "links_gap": "Bâle compte cinq volumes de 1862 à 1874, puis 1877, 1880 et, de 1883 à 1910, tous les volumes. Dans l'échantillon du volume 1900, plus d'une entrée sur cinq n'était pas lue de façon entièrement correcte (9 sur 40). 1911–1914 ne sont pas encore repris.",
+  "links_gap": "Bâle compte cinq volumes de 1862 à 1874, puis 1877, 1880 et, de 1883 à 1914, tous les volumes. Dans l'échantillon du volume 1900, plus d'une entrée sur cinq n'était pas lue de façon entièrement correcte (9 sur 40). 1911 n'a atteint le seuil qu'au troisième échantillon (32 sur 37), repris sur décision.",
   "links_recall": "Exhaustivité, mesurée à Aarau sur les entrées qui portent le signe du téléphone dans l'annuaire d'adresses et dont le nom de famille figure dans l'annuaire téléphonique des années ± 2:",
   "links_data": "Jeu de données:",
   "links_method": "Règles et niveaux",
@@ -779,5 +779,5 @@
   "eos_how_hausname": "nom de maison dans la même rue",
   "eos_how_adresse": "même adresse",
   "eos_family": "même nom dans la maison",
-  "eos_note": "La même maison, pas la même personne: le registre couvre environ 1400 à 1700. Relié par l'adresse actuelle et le nom de la maison; dans les annuaires téléphoniques, les numéros correspondent à la numérotation actuelle dans 75 % des cas exactement, dans 89 % à deux près; dans les annuaires d'adresses bâlois de 1880 à 1910, dans 89 % des cas exactement; pour 1862–1877, les cas sont trop peu nombreux."
+  "eos_note": "La même maison, pas la même personne: le registre couvre environ 1400 à 1700. Relié par l'adresse actuelle et le nom de la maison; dans les annuaires téléphoniques, les numéros correspondent à la numérotation actuelle dans 75 % des cas exactement, dans 89 % à deux près; dans les annuaires d'adresses bâlois de 1880 à 1914, dans 88 % des cas exactement; pour 1862–1877, les cas sont trop peu nombreux."
 }
