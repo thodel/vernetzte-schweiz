@@ -84,7 +84,7 @@ Ein Teil davon sind Lesevarianten im Schlüssel. Wie viele, misst der Abgleich i
 
 - `scripts/ptt_orte_b.py` lässt den Ortsresolver der Vernetzten Schweiz (`places.resolve_all`: Läufe prüfen, Abonnenten
   über die Jahrgänge abstimmen) über alle 4,03 Mio. Zeilen 1911–1937 laufen (`data/norm/ptt_orte_b_1911_1937.json`).
-  Sicher (hoch/mittel) sind 1911–1914 rund 100 %, 1915–1929 85–96 %, ab 1930 sinkend bis 64 % (1937).
+  Sicher (hoch/mittel) sind 1911–1914 rund 100 %, 1915–1929 84–98 %, ab 1930 sinkend bis 64 % (1937).
 - **Charge B fehlen ganze Städte über Jahre:** Zürich 1917–1929 (Band 3 schrumpft 1917 von 33 000 auf 21 000 Zeilen),
   Genf 1921–1928, Basel 1924–1930, Bern 1929–1931. Wer dorthin zieht oder von dort kommt, ist in diesen Jahren unsichtbar.
 - `scripts/ptt_migration_b.py` zählt Wechsel nur, wo alter und neuer Ort in beiden Jahren vorliegen. Verbindungen über
