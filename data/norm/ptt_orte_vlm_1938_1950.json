@@ -1,0 +1,247 @@
+{
+ "stand": "5.12.2026",
+ "zeilen": 6558860,
+ "orte_gedruckt": 64621,
+ "konfidenz_je_jahr": {
+  "1938": {
+   "keine": 37508,
+   "mittel": 63544,
+   "hoch": 244518,
+   "unsicher": 18061
+  },
+  "1939": {
+   "hoch": 258103,
+   "keine": 38853,
+   "mittel": 60485,
+   "unsicher": 21493
+  },
+  "1940": {
+   "hoch": 265412,
+   "keine": 36639,
+   "mittel": 64723,
+   "unsicher": 20748
+  },
+  "1941": {
+   "keine": 45239,
+   "mittel": 67011,
+   "hoch": 265047,
+   "unsicher": 20143
+  },
+  "1942": {
+   "keine": 41719,
+   "mittel": 72922,
+   "hoch": 285499,
+   "unsicher": 20436
+  },
+  "1943": {
+   "keine": 38980,
+   "hoch": 311737,
+   "mittel": 75919,
+   "unsicher": 20673
+  },
+  "1944": {
+   "mittel": 76643,
+   "keine": 40751,
+   "hoch": 331394,
+   "unsicher": 22642
+  },
+  "1945": {
+   "mittel": 84528,
+   "hoch": 359206,
+   "keine": 46160,
+   "unsicher": 23512
+  },
+  "1946": {
+   "keine": 30221,
+   "mittel": 93277,
+   "hoch": 411424,
+   "unsicher": 17399
+  },
+  "1947": {
+   "keine": 33944,
+   "mittel": 100235,
+   "hoch": 445141,
+   "unsicher": 18172
+  },
+  "1948": {
+   "mittel": 110881,
+   "hoch": 462513,
+   "keine": 46669,
+   "unsicher": 22640
+  },
+  "1949": {
+   "mittel": 113005,
+   "keine": 52216,
+   "hoch": 482625,
+   "unsicher": 24316
+  },
+  "1950": {
+   "keine": 49932,
+   "mittel": 129662,
+   "hoch": 511753,
+   "unsicher": 22587
+  }
+ },
+ "nicht_aufgeloest_haeufigste": [
+  [
+   "Fernkennzahl",
+   7700
+  ],
+  [
+   "Cifra interurbana",
+   7407
+  ],
+  [
+   "Platz",
+   6697
+  ],
+  [
+   "WIL",
+   3505
+  ],
+  [
+   "Müller",
+   3199
+  ],
+  [
+   "Hasle-Rüegsau",
+   2740
+  ],
+  [
+   "Rechtsanwalt",
+   2720
+  ],
+  [
+   "LAUFEN",
+   2689
+  ],
+  [
+   "GOSSAU",
+   2533
+  ],
+  [
+   "IV",
+   2344
+  ],
+  [
+   "Montana-Vermala",
+   2296
+  ],
+  [
+   "Telephonnetz",
+   2185
+  ],
+  [
+   "Feldmeilen",
+   2176
+  ],
+  [
+   "V",
+   2162
+  ],
+  [
+   "Indicatif interurbain",
+   2027
+  ],
+  [
+   "Brugg",
+   1953
+  ],
+  [
+   "Sprechstationen",
+   1863
+  ],
+  [
+   "Schmid",
+   1851
+  ],
+  [
+   "Meyer",
+   1725
+  ],
+  [
+   "Keller",
+   1670
+  ],
+  [
+   "III",
+   1633
+  ],
+  [
+   "SIERRA",
+   1538
+  ],
+  [
+   "MONTANA-VERMALA",
+   1502
+  ],
+  [
+   "Tour-de-Peitz, La",
+   1498
+  ],
+  [
+   "Unterdorf",
+   1470
+  ],
+  [
+   "Grange-Canal",
+   1443
+  ],
+  [
+   "Huber",
+   1399
+  ],
+  [
+   "Oberdorf",
+   1398
+  ],
+  [
+   "",
+   1374
+  ],
+  [
+   "Netzgruppe",
+   1373
+  ],
+  [
+   "Tour-de-Peolz, La",
+   1216
+  ],
+  [
+   "Table alphabétique",
+   1198
+  ],
+  [
+   "Meier",
+   1161
+  ],
+  [
+   "Kempten",
+   1144
+  ],
+  [
+   "Indice alfabetico",
+   1109
+  ],
+  [
+   "Chailly",
+   1105
+  ],
+  [
+   "Kronbühl",
+   1095
+  ],
+  [
+   "RENS",
+   1061
+  ],
+  [
+   "Coiffeur",
+   1047
+  ],
+  [
+   "Brunner",
+   1038
+  ]
+ ]
+}

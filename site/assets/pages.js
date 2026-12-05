@@ -821,7 +821,7 @@
   // ── Wanderungen (M10, experimentell; scripts/migration.py) ──────────────
   // moves: [von, nach, letztes Jahr alt, erstes Jahr neu, Klasse, Stufe 0–2, km, Name, Beruf alt, Beruf neu, entity alt, entity neu, beide vorliegend]
   const migTabs = v => el("nav", { class: "tabs" }, ...[["orte", "#/wanderungen", t.zz_tab_moves], ["zuzug", "#/wanderungen?v=zuzug", t.zz_tab],
-    ["frauen", "#/wanderungen?v=frauen", t.mw_sub_women]]
+    ["frauen", "#/wanderungen?v=frauen", t.mw_sub_women], ["nach1914", "#/wanderungen?v=nach1914", t.n14_tab]]
     .map(([k, href, txt]) => el("a", { href, class: v === k ? "on" : "", "aria-current": v === k ? "page" : "false" }, txt)));
   // Balken der Seitenleiste. Zeile: [Beschriftung, Zahl, Zusatz, Link, aktiv]; mit Link ist der Balken ein Filter
   // (aktiv: nochmals klicken hebt ihn auf)
@@ -874,7 +874,66 @@
       el("p", { class: "sub note" }, t.fw_measure, " ", link("https://github.com/thodel/vernetzte-schweiz/blob/main/docs/frauen_wege.md", t.mw_doc)));
   }
 
+  // ── Migration nach 1914 (M11, in Vorbereitung; scripts/ptt_abdeckung.py, docs/migration_1950.md) ──
+  // nach1914.json: band[quelle][jahr][band] = Einträge, orte[quelle][jahr] = Orte mit ≥ 3 Einträgen, luecken: [fehlende Jahre, Übergänge]
+  async function nach1914() {
+    const D = await get("data/nach1914.json");
+    const years = Array.from({ length: 1950 - 1911 + 1 }, (_, i) => String(1911 + i));
+    const bands = ["1", "2", "2a", "2b", "2c", "3", "3a", "3b"].filter(b => years.some(y => D.band.b[y]?.[b] || D.band.vlm[y]?.[b]));
+    const cell = (y, b) => {
+      const x = D.band.b[y]?.[b], v = D.band.vlm[y]?.[b];
+      if (!x && !v) return el("td", { class: "num muted" }, "–");
+      return el("td", { class: "num" + (v ? "" : " n14-ocr") }, n(v || x));
+    };
+    const missing = (y, b) => !D.band.b[y]?.[b] && !D.band.vlm[y]?.[b] && years.filter(z => Math.abs(+z - +y) === 1).every(z => D.band.b[z]?.[b] || D.band.vlm[z]?.[b]);
+    const table = el("div", { class: "grid-scroll" }, el("table", { class: "hl-groups n14" },
+      el("thead", {}, el("tr", {}, el("th", {}, t.n14_year), ...bands.map(b => el("th", { class: "num" }, `${t.n14_band} ${b}`)),
+        el("th", { class: "num" }, t.n14_places), el("th", {}, t.n14_source))),
+      el("tbody", {}, ...years.map(y => el("tr", {}, el("td", {}, y),
+        ...bands.map(b => missing(y, b) ? el("td", { class: "num n14-gap", title: t.n14_gap_tip }, t.n14_gap) : cell(y, b)),
+        el("td", { class: "num" }, n((D.orte.vlm[y] ?? D.orte.b[y]) || 0)),
+        el("td", { class: "muted" }, D.band.vlm[y] ? t.n14_src_vlm : t.n14_src_b))))));
+    const total = D.luecken.reduce((s, [, c]) => s + c, 0);
+    const gapRows = [[0, t.n14_g0], [1, t.n14_g1], [2, t.n14_g2]].map(([k, lab]) => {
+      const c = D.luecken.filter(([g]) => k === 2 ? g >= 2 : g === k).reduce((s, [, x]) => s + x, 0);
+      return [lab, c, `${(100 * c / total).toFixed(1)} %`];
+    });
+    // Umzüge 1938–1950 (scripts/ptt_migration_b.py vlm): belegte Wechsel, eine Untergrenze
+    const M = D.migration;
+    const pct = x => `${x} %`;
+    const fill = (s, map) => Object.entries(map).reduce((a, [k, v]) => a.replaceAll(`{${k}}`, v), s);
+    const flowTable = (rows, head) => el("table", { class: "hl-groups n14-flows" },
+      el("thead", {}, el("tr", {}, ...head.map((h, i) => el("th", i === head.length - 1 ? { class: "num" } : {}, h)))),
+      el("tbody", {}, ...rows.map(r => el("tr", {}, ...r.map((c, i) => el("td", i === r.length - 1 ? { class: "num" } : {}, typeof c === "number" ? n(c) : c))))));
+    const migSection = M ? [
+      el("h2", {}, t.n14_h_mig),
+      el("p", { class: "sub" }, fill(t.n14_mig_p, { u: n(M.personen.mit_umzug), p: n(M.personen.mit_beobachtbarem_uebergang),
+        s: pct(M.personen.anteil_prozent), ok: M.stichprobe.plausibel, k: M.stichprobe.gezogen })),
+      el("h3", {}, t.n14_h_year),
+      hbars(Object.entries(M.je_jahr).map(([y, c]) => [y, c.umzuege, `${c.rate_promille} ‰`])),
+      el("h3", {}, t.n14_h_dist),
+      hbars(Object.entries(M.distanz.klassen).map(([k, c]) => [k.replace("über", t.n14_over), c])),
+      el("p", { class: "sub" }, fill(t.n14_who, { m: M.distanz.median_km, k: pct(M.kantonswechsel_prozent),
+        f1: pct(M.frauen_prozent.beobachtbar), f2: pct(M.frauen_prozent.umzuege),
+        d1: pct(M.dr_prof_prozent.beobachtbar), d2: pct(M.dr_prof_prozent.umzuege) })),
+      el("h3", {}, t.n14_h_flows),
+      el("div", { class: "grid-scroll" }, flowTable(M.stroeme.slice(0, 15), [t.n14_from, t.n14_to, t.n14_moves])),
+      el("div", { class: "n14-pair" },
+        el("div", {}, el("h3", {}, t.n14_h_gain), flowTable(M.gewinn.slice(0, 10), [t.n14_place, t.n14_net])),
+        el("div", {}, el("h3", {}, t.n14_h_loss), flowTable(M.verlust.slice(0, 10), [t.n14_place, t.n14_net]))),
+      el("p", { class: "sub note" }, t.n14_mig_caveat),
+    ] : [];
+    view.replaceChildren(el("h1", {}, t.mw_h), migTabs("nach1914"),
+      el("p", { class: "intro" }, t.n14_p),
+      ...migSection,
+      el("h2", {}, t.n14_h_cov), el("p", { class: "sub" }, t.n14_cov_p), table,
+      el("h2", {}, t.n14_h_gaps), el("p", { class: "sub" }, t.n14_gaps_p.replace("{n}", n(D.reihen)).replace("{t}", n(total))), hbars(gapRows),
+      el("h2", {}, t.n14_h_next), el("ol", {}, ...[1, 2, 3, 4].map(i => el("li", {}, t[`n14_step${i}`]))),
+      el("p", { class: "sub note" }, t.n14_note.replace("{d}", D.stand), " ", link("https://github.com/thodel/vernetzte-schweiz/blob/main/docs/migration_1950.md", t.mw_doc)));
+  }
+
   async function wanderungen(params) {
+    if (params.get("v") === "nach1914") return nach1914();
     if (params.get("v") === "frauen") return frauenWege(params);
     if (params.get("v") === "zuzug") return zuzuege(params);
     const D = migData ??= await get("data/wanderungen.json.gz");

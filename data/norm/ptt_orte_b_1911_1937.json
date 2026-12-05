@@ -1,0 +1,283 @@
+{
+ "stand": "5.12.2026",
+ "zeilen": 4033345,
+ "konfidenz_je_jahr": {
+  "1911": {
+   "hoch": 61304,
+   "mittel": 15397,
+   "keine": 311
+  },
+  "1912": {
+   "hoch": 65205,
+   "mittel": 16467,
+   "keine": 357
+  },
+  "1913": {
+   "hoch": 70417,
+   "mittel": 17165,
+   "keine": 315
+  },
+  "1914": {
+   "hoch": 75068,
+   "keine": 457,
+   "mittel": 18155
+  },
+  "1915": {
+   "hoch": 57984,
+   "mittel": 27949,
+   "keine": 1026,
+   "unsicher": 944
+  },
+  "1916": {
+   "hoch": 56397,
+   "unsicher": 1938,
+   "mittel": 27892,
+   "keine": 1481
+  },
+  "1917": {
+   "hoch": 50161,
+   "mittel": 28556,
+   "keine": 1395,
+   "unsicher": 994
+  },
+  "1918": {
+   "hoch": 48588,
+   "mittel": 35952,
+   "unsicher": 1983,
+   "keine": 1430
+  },
+  "1919": {
+   "hoch": 53891,
+   "mittel": 38972,
+   "keine": 2166,
+   "unsicher": 3548
+  },
+  "1920": {
+   "hoch": 53957,
+   "mittel": 47156,
+   "keine": 2523,
+   "unsicher": 5468
+  },
+  "1921": {
+   "hoch": 41916,
+   "unsicher": 6395,
+   "mittel": 44378,
+   "keine": 2455
+  },
+  "1922": {
+   "hoch": 43275,
+   "keine": 2753,
+   "mittel": 47769,
+   "unsicher": 7582
+  },
+  "1923": {
+   "hoch": 47385,
+   "mittel": 48583,
+   "unsicher": 8495,
+   "keine": 2800
+  },
+  "1924": {
+   "hoch": 48192,
+   "mittel": 42084,
+   "unsicher": 10054,
+   "keine": 3036
+  },
+  "1925": {
+   "hoch": 52497,
+   "unsicher": 8833,
+   "mittel": 42041,
+   "keine": 2715
+  },
+  "1926": {
+   "hoch": 51266,
+   "unsicher": 9408,
+   "mittel": 49094,
+   "keine": 2939
+  },
+  "1927": {
+   "hoch": 54848,
+   "unsicher": 12648,
+   "mittel": 50289,
+   "keine": 3021
+  },
+  "1928": {
+   "hoch": 58120,
+   "unsicher": 15644,
+   "mittel": 55188,
+   "keine": 2801
+  },
+  "1929": {
+   "hoch": 69231,
+   "mittel": 66042,
+   "unsicher": 21575,
+   "keine": 3425
+  },
+  "1930": {
+   "hoch": 105695,
+   "mittel": 67984,
+   "unsicher": 28164,
+   "keine": 3643
+  },
+  "1931": {
+   "mittel": 58461,
+   "hoch": 87728,
+   "keine": 3314,
+   "unsicher": 23370
+  },
+  "1932": {
+   "hoch": 109501,
+   "mittel": 103745,
+   "unsicher": 36821,
+   "keine": 4771
+  },
+  "1933": {
+   "hoch": 134523,
+   "mittel": 93795,
+   "unsicher": 41908,
+   "keine": 5230
+  },
+  "1934": {
+   "hoch": 125322,
+   "mittel": 101509,
+   "unsicher": 51552,
+   "keine": 5153
+  },
+  "1935": {
+   "hoch": 135910,
+   "mittel": 82988,
+   "unsicher": 62621,
+   "keine": 15148
+  },
+  "1936": {
+   "hoch": 90314,
+   "mittel": 113932,
+   "keine": 14633,
+   "unsicher": 81028
+  },
+  "1937": {
+   "hoch": 91553,
+   "unsicher": 101098,
+   "mittel": 108824,
+   "keine": 11361
+  }
+ },
+ "methode_je_jahr": {
+  "1911": {
+   "überschrift": 77012
+  },
+  "1912": {
+   "überschrift": 82029
+  },
+  "1913": {
+   "überschrift": 87897
+  },
+  "1914": {
+   "überschrift": 93680
+  },
+  "1915": {
+   "überschrift": 64187,
+   "jahresabgleich": 23716
+  },
+  "1916": {
+   "überschrift": 64157,
+   "jahresabgleich": 23549,
+   "netz": 2
+  },
+  "1917": {
+   "überschrift": 58946,
+   "jahresabgleich": 22139,
+   "netz": 21
+  },
+  "1918": {
+   "überschrift": 59999,
+   "jahresabgleich": 27935,
+   "netz": 19
+  },
+  "1919": {
+   "überschrift": 74359,
+   "jahresabgleich": 24186,
+   "netz": 32
+  },
+  "1920": {
+   "überschrift": 77876,
+   "jahresabgleich": 31228
+  },
+  "1921": {
+   "überschrift": 56467,
+   "jahresabgleich": 38677
+  },
+  "1922": {
+   "überschrift": 69264,
+   "jahresabgleich": 32115
+  },
+  "1923": {
+   "überschrift": 72869,
+   "jahresabgleich": 34269,
+   "netz": 125
+  },
+  "1924": {
+   "überschrift": 66994,
+   "jahresabgleich": 36372
+  },
+  "1925": {
+   "überschrift": 69067,
+   "jahresabgleich": 36992,
+   "netz": 27
+  },
+  "1926": {
+   "überschrift": 66427,
+   "jahresabgleich": 46256,
+   "netz": 24
+  },
+  "1927": {
+   "überschrift": 71376,
+   "jahresabgleich": 49426,
+   "netz": 4
+  },
+  "1928": {
+   "überschrift": 77823,
+   "jahresabgleich": 53815,
+   "netz": 115
+  },
+  "1929": {
+   "überschrift": 94049,
+   "jahresabgleich": 66222,
+   "netz": 2
+  },
+  "1930": {
+   "überschrift": 132571,
+   "jahresabgleich": 72914,
+   "netz": 1
+  },
+  "1931": {
+   "überschrift": 132196,
+   "jahresabgleich": 40677
+  },
+  "1932": {
+   "überschrift": 150069,
+   "jahresabgleich": 104769
+  },
+  "1933": {
+   "überschrift": 203412,
+   "jahresabgleich": 72043,
+   "netz": 1
+  },
+  "1934": {
+   "überschrift": 167483,
+   "jahresabgleich": 116052,
+   "netz": 1
+  },
+  "1935": {
+   "überschrift": 220607,
+   "jahresabgleich": 76060
+  },
+  "1936": {
+   "überschrift": 179884,
+   "jahresabgleich": 120023
+  },
+  "1937": {
+   "überschrift": 204672,
+   "jahresabgleich": 108164
+  }
+ }
+}
