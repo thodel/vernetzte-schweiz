@@ -61,6 +61,25 @@ Erste Messung 1938–1950 (`data/norm/ptt_luecken_1938_1950.json`, exakter Schl�
 Übergängen von einem Jahr zum nächsten Vorkommen sind 81,2 % lückenlos, 10,8 % haben ein fehlendes Jahr, 8,0 % zwei oder mehr.
 Ein Teil davon sind Lesevarianten im Schlüssel. Wie viele, misst der Abgleich in Schritt 1, bevor Zahlen auf die Seite kommen.
 
+**Erster Lauf auf Charge B 1911–1937** (`scripts/ptt_reihen.py`, `data/norm/ptt_reihen_b_1911_1937.json`, Stand 5.12.2026;
+1911–1914 aus den Neulesungen in `data/override/ptt`):
+
+- **Die Ortsspalte von Charge B taugt nicht als Schlüssel.** Falsch gelesene Ortsüberschriften gelten seitenweise weiter:
+  1921–1929 stehen Zürcher Einträge unter «Zwingensteinhub» oder «Phoniste», 1934 26 351 Einträge unter «durch die Telephonistin
+  achten Zürich», 1936 40 773 unter «Zuort». Darum verbindet der Lauf über die **ganze Schweiz** und beurteilt die Abdeckung
+  **je Band**. Der Ort ist nur Angabe. Ortswechsel (Schritt 4) lassen sich mit Charge B nicht messen.
+- 2,78 Mio. Personeneinträge, 668 483 Reihen. Verbunden: 2 064 657 über die Nummer, 34 853 über die Adresse, 36 306 über den
+  Namen (landesweit eindeutig, dazu gleicher Ort oder gleiches Berufswort).
+- Von 2,14 Mio. Übergängen sind **94,5 % lückenlos**, 4,5 % haben ein fehlendes Jahr, **1,0 % (21 173) zwei oder mehr** und sind
+  getrennt (`.cache/ptt_luecken_b.csv.gz`). 32 791 Übergänge überbrücken ein Jahr, in dem der Band fehlt (vor allem 1931 Band 1).
+- Neu (ohne Vorgänger) sind je Jahr 12–25 %, 1928–1932 bis 36 %: Umnummerierung bei der Automatisierung der Zentralen und
+  der fehlende Band 1931; Adresse und Name fangen einen Teil auf.
+- **Vorbehalt:** Eine Textstichprobe der getrennten Paare zeigt meist dieselbe Person mit gleicher Nummer und gleichem Beruf.
+  Die Lücke liegt dann in Charge B (fehlende Zeilen oder Seiten), nicht im Leben. Die Abdeckung je Band erkennt fehlende
+  Seiten nicht. Für die Liste «Lücken ab zwei Jahren» taugt Charge B deshalb nur mit Prüfung am Seitenbild.
+- Bekannte Fehler der Regeln (Textstichprobe, noch keine Prüfung am Bild): Vater und Sohn an derselben Adresse
+  («Volland Dr. M.» → «Dr. F.»); Zweitzeilen («Wohng.», «Appart.») sind ausgeschlossen.
+
 ### 4. Ortswechsel erkennen
 
 Ein **Wechsel** liegt vor, wenn eine Reihe in Jahr *t* am Ort A und im Jahr *t+1* (oder nach einer überbrückten Lücke) am Ort B
@@ -105,5 +124,6 @@ geschätzt unter 20 MB).
    gedruckt und sind auf historic.localsearch einsehbar; die Seite zeigt Namen in allen Jahren wie bis 1914.
 2. **Lizenz der Daten nach 1914.** Bis 1914 gemeinfrei und CC0. Für die Bände ab 1915 ist zu klären, unter welchen Bedingungen die PTT
    die Daten freigibt (historic.localsearch zeigt sie öffentlich).
-3. **1915–1937:** abwarten, bis die Neulesung tabelliert ist (93 von 93 Bänden gelesen), oder vorher mit Charge B beginnen?
+3. ~~**1915–1937:**~~ Entschieden 5.12.2026: **mit Charge B beginnen** (`scripts/ptt_reihen.py`). Sobald die Neulesung
+   1911–1937 tabelliert ist, ersetzt sie Charge B wie die Neulesungen 1911–1914 (`data/override/ptt`).
 4. **Frauen:** Der Namenswechsel bei Heirat bricht Reihen ab. Anschluss über M10b (Wege von Frauen) oder vorerst nur Männer und Firmen?
