@@ -70,7 +70,8 @@ def clean(v):
     return " ".join((v or "").split())
 
 
-def load() -> list[dict]:
+def raw() -> list[dict]:
+    """Zeilen von Charge B 1911–1937 in Lesereihenfolge, Spalten wie ingest_ptt.py; 1911–1914 aus den Neulesungen."""
     cfg = config()["ptt"]
     repo = Path(os.environ.get("PTT_LOCAL") or cfg["local"]).expanduser()
     head = subprocess.run(["git", "-C", str(repo), "rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
@@ -84,7 +85,8 @@ def load() -> list[dict]:
         year = clean(r.get("Year"))
         if not year.isdigit() or int(year) not in YEARS or not clean(r.get("EntityName1")):
             return
-        rows.append({"id": f"ptt:{stem}:{n}", "refcode": stem, "year": int(year),
+        rows.append({"id": f"ptt:{stem}:{n}", "batch": "B", "seq": n, "refcode": stem, "year": int(year),
+                     "network": clean(r.get("Network")), "page": clean(r.get("Page")), "image": clean(r.get("Image")),
                      "name1": clean(r.get("EntityName1")), "name2": clean(r.get("EntityName2")),
                      "supplement": clean(r.get("Supplement")), "street": clean(r.get("Street")),
                      "locality": clean(r.get("Locality")), "phone": clean(r.get("PhoneNumber"))})
@@ -100,6 +102,11 @@ def load() -> list[dict]:
     for stem, path in overrides.items():
         for i, r in enumerate(read(path), start=1):
             take(r, stem, i)
+    return rows
+
+
+def load() -> list[dict]:
+    rows = raw()
     for r in rows:
         repair(r)
     # parse_all schreibt seine Vornamenliste nach <ROOT>/data/ref/forenames.csv; die Liste der Vernetzten Schweiz (bis 1914)

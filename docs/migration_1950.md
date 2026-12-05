@@ -80,6 +80,24 @@ Ein Teil davon sind Lesevarianten im Schlüssel. Wie viele, misst der Abgleich i
 - Bekannte Fehler der Regeln (Textstichprobe, noch keine Prüfung am Bild): Vater und Sohn an derselben Adresse
   («Volland Dr. M.» → «Dr. F.»); Zweitzeilen («Wohng.», «Appart.») sind ausgeschlossen.
 
+**Orte und Umzüge aus Charge B: versucht, nicht tragfähig** (Stand 5.12.2026):
+
+- `scripts/ptt_orte_b.py` lässt den Ortsresolver der Vernetzten Schweiz (`places.resolve_all`: Läufe prüfen, Abonnenten
+  über die Jahrgänge abstimmen) über alle 4,03 Mio. Zeilen 1911–1937 laufen (`data/norm/ptt_orte_b_1911_1937.json`).
+  Sicher (hoch/mittel) sind 1911–1914 rund 100 %, 1915–1929 85–96 %, ab 1930 sinkend bis 64 % (1937).
+- **Charge B fehlen ganze Städte über Jahre:** Zürich 1917–1929 (Band 3 schrumpft 1917 von 33 000 auf 21 000 Zeilen),
+  Genf 1921–1928, Basel 1924–1930, Bern 1929–1931. Wer dorthin zieht oder von dort kommt, ist in diesen Jahren unsichtbar.
+- `scripts/ptt_migration_b.py` zählt Wechsel nur, wo alter und neuer Ort in beiden Jahren vorliegen. Verbindungen über
+  gleiche Nummer oder Adresse an zwei Orten (34 221) sind **Zuweisungsfehler**, keine Umzüge: Wer umzieht, bekommt eine
+  neue Nummer. Umzüge kommen darum aus dem Anschluss (Ende einer Reihe am alten Ort, Anfang einer neuen am anderen Ort ein
+  bis zwei Jahre später, gleicher Name, Vorname und Beruf).
+- Ergebnis: 1 153 Umzüge bei 1,54 Mio. beobachtbaren Übergängen, rund 1 Promille je Jahr, sicher viel zu tief. In einer
+  Textstichprobe sind **rund 18 von 30 plausibel** (Schwelle 80 %). Fehler: falscher Ort einer Seite (Zürcher Strasse
+  unter «Balterswil»), dieselbe Wirtschaft an zwei Orten, verschiedene Vornamen mit gleicher Initiale, Firmen.
+- Darum liegen die Zahlen nur in `.cache/` und **nicht auf der Seite**. Für Umzüge 1915–1937 braucht es Orte je Eintrag:
+  die Tabellen der Neulesung (Ortsprüfung 97,8 %). Die Neulesung 1938–1950 ist schon tabelliert; dort kann Schritt 4
+  zuerst gebaut werden.
+
 ### 4. Ortswechsel erkennen
 
 Ein **Wechsel** liegt vor, wenn eine Reihe in Jahr *t* am Ort A und im Jahr *t+1* (oder nach einer überbrückten Lücke) am Ort B
