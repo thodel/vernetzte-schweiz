@@ -1,0 +1,613 @@
+{
+ "stand": "5.12.2026",
+ "regeln": {
+  "seen_share": 0.5,
+  "near_km": 5,
+  "return_years": 3,
+  "gezaehlt": [
+   "sicher",
+   "wahrscheinlich"
+  ],
+  "orte": "Gemeinde 1914, Konfidenz hoch oder mittel (ptt_orte_b.py)"
+ },
+ "uebergaenge": {
+  "beobachtbar": 2547806,
+  "ort unsicher": 672863,
+  "gemeinde fehlt in einem der Jahre": 68965
+ },
+ "personen": {
+  "mit_beobachtbarem_uebergang": 595222,
+  "mit_umzug": 6058,
+  "anteil_prozent": 1.0
+ },
+ "stufen": {
+  "zuweisungsfehler": 66577,
+  "nachbarort": 1386,
+  "sicher": 4946,
+  "wahrscheinlich": 1157,
+  "hin_und_zurueck": 114
+ },
+ "je_jahr": {
+  "1939": {
+   "beobachtbar": 135100,
+   "umzuege": 188,
+   "rate_promille": 1.4,
+   "sicher": 143,
+   "wahrscheinlich": 45,
+   "nachbarort": 48,
+   "hin_und_zurueck": 3,
+   "zuweisungsfehler": 3319
+  },
+  "1940": {
+   "beobachtbar": 153877,
+   "umzuege": 214,
+   "rate_promille": 1.4,
+   "sicher": 162,
+   "wahrscheinlich": 52,
+   "nachbarort": 50,
+   "hin_und_zurueck": 10,
+   "zuweisungsfehler": 3712
+  },
+  "1941": {
+   "beobachtbar": 151251,
+   "umzuege": 225,
+   "rate_promille": 1.5,
+   "sicher": 168,
+   "wahrscheinlich": 57,
+   "nachbarort": 65,
+   "hin_und_zurueck": 6,
+   "zuweisungsfehler": 4749
+  },
+  "1942": {
+   "beobachtbar": 158342,
+   "umzuege": 312,
+   "rate_promille": 2.0,
+   "sicher": 227,
+   "wahrscheinlich": 85,
+   "nachbarort": 71,
+   "hin_und_zurueck": 17,
+   "zuweisungsfehler": 5082
+  },
+  "1943": {
+   "beobachtbar": 177493,
+   "umzuege": 279,
+   "rate_promille": 1.6,
+   "sicher": 213,
+   "wahrscheinlich": 66,
+   "nachbarort": 69,
+   "hin_und_zurueck": 11,
+   "zuweisungsfehler": 4916
+  },
+  "1944": {
+   "beobachtbar": 178369,
+   "umzuege": 397,
+   "rate_promille": 2.2,
+   "sicher": 302,
+   "wahrscheinlich": 95,
+   "nachbarort": 71,
+   "hin_und_zurueck": 13,
+   "zuweisungsfehler": 4671
+  },
+  "1945": {
+   "beobachtbar": 200777,
+   "umzuege": 448,
+   "rate_promille": 2.2,
+   "sicher": 350,
+   "wahrscheinlich": 98,
+   "nachbarort": 110,
+   "hin_und_zurueck": 8,
+   "zuweisungsfehler": 5000
+  },
+  "1946": {
+   "beobachtbar": 230532,
+   "umzuege": 607,
+   "rate_promille": 2.6,
+   "sicher": 497,
+   "wahrscheinlich": 110,
+   "nachbarort": 164,
+   "hin_und_zurueck": 21,
+   "zuweisungsfehler": 5894
+  },
+  "1947": {
+   "beobachtbar": 265214,
+   "umzuege": 715,
+   "rate_promille": 2.7,
+   "sicher": 589,
+   "wahrscheinlich": 126,
+   "nachbarort": 127,
+   "hin_und_zurueck": 8,
+   "zuweisungsfehler": 6628
+  },
+  "1948": {
+   "beobachtbar": 282672,
+   "umzuege": 940,
+   "rate_promille": 3.3,
+   "sicher": 773,
+   "wahrscheinlich": 167,
+   "nachbarort": 180,
+   "hin_und_zurueck": 10,
+   "zuweisungsfehler": 7785
+  },
+  "1949": {
+   "beobachtbar": 307817,
+   "umzuege": 578,
+   "rate_promille": 1.9,
+   "sicher": 488,
+   "wahrscheinlich": 90,
+   "nachbarort": 121,
+   "hin_und_zurueck": 7,
+   "zuweisungsfehler": 7106
+  },
+  "1950": {
+   "beobachtbar": 306362,
+   "umzuege": 1200,
+   "rate_promille": 3.9,
+   "sicher": 1034,
+   "wahrscheinlich": 166,
+   "nachbarort": 310,
+   "hin_und_zurueck": 0,
+   "zuweisungsfehler": 7715
+  }
+ },
+ "perioden": {
+  "1939–1945": {
+   "beobachtbar": 1155209,
+   "umzuege": 2063,
+   "rate_promille": 1.8
+  },
+  "1946–1950": {
+   "beobachtbar": 1392597,
+   "umzuege": 4040,
+   "rate_promille": 2.9
+  }
+ },
+ "distanz": {
+  "median_km": 31.3,
+  "klassen": {
+   "5–20 km": 2324,
+   "20–50 km": 1508,
+   "50–100 km": 1595,
+   "über 100 km": 676
+  },
+  "ohne_koordinaten": 0
+ },
+ "kantonswechsel_prozent": 54.9,
+ "frauen_prozent": {
+  "beobachtbar": 8.0,
+  "umzuege": 4.2
+ },
+ "dr_prof_prozent": {
+  "beobachtbar": 5.4,
+  "umzuege": 9.6
+ },
+ "stroeme": [
+  [
+   "Basel",
+   "Riehen",
+   90
+  ],
+  [
+   "Bern",
+   "Zürich",
+   79
+  ],
+  [
+   "Zürich",
+   "Bern",
+   69
+  ],
+  [
+   "Bern",
+   "Muri bei Bern",
+   65
+  ],
+  [
+   "Zürich",
+   "Basel",
+   61
+  ],
+  [
+   "Basel",
+   "Zürich",
+   58
+  ],
+  [
+   "Zürich",
+   "Küsnacht (ZH)",
+   54
+  ],
+  [
+   "Zürich",
+   "Kilchberg (ZH)",
+   42
+  ],
+  [
+   "Zürich",
+   "Zollikon",
+   41
+  ],
+  [
+   "Genève",
+   "Lausanne",
+   36
+  ],
+  [
+   "Bern",
+   "Bolligen",
+   35
+  ],
+  [
+   "Basel",
+   "Bern",
+   34
+  ],
+  [
+   "Lausanne",
+   "Genève",
+   32
+  ],
+  [
+   "Bern",
+   "Basel",
+   32
+  ],
+  [
+   "Zollikon",
+   "Zürich",
+   31
+  ],
+  [
+   "Riehen",
+   "Basel",
+   28
+  ],
+  [
+   "Zürich",
+   "St. Gallen",
+   28
+  ],
+  [
+   "Genève",
+   "Chêne-Bougeries",
+   27
+  ],
+  [
+   "Kilchberg (ZH)",
+   "Zürich",
+   27
+  ],
+  [
+   "St. Gallen",
+   "Zürich",
+   26
+  ],
+  [
+   "Chêne-Bougeries",
+   "Genève",
+   25
+  ],
+  [
+   "Genève",
+   "Collonge-Bellerive",
+   25
+  ],
+  [
+   "Winterthur",
+   "Zürich",
+   25
+  ],
+  [
+   "Zürich",
+   "Winterthur",
+   25
+  ],
+  [
+   "Zürich",
+   "Luzern",
+   21
+  ],
+  [
+   "Luzern",
+   "Zürich",
+   21
+  ],
+  [
+   "Luzern",
+   "Bern",
+   20
+  ],
+  [
+   "Muri bei Bern",
+   "Bern",
+   18
+  ],
+  [
+   "Zürich",
+   "Wallisellen",
+   18
+  ],
+  [
+   "Genève",
+   "Chêne-Bourg",
+   17
+  ]
+ ],
+ "kantonsstroeme": [
+  [
+   "BE",
+   "ZH",
+   163
+  ],
+  [
+   "ZH",
+   "BE",
+   155
+  ],
+  [
+   "ZH",
+   "AG",
+   106
+  ],
+  [
+   "ZH",
+   "SG",
+   82
+  ],
+  [
+   "ZH",
+   "BS",
+   80
+  ],
+  [
+   "SG",
+   "ZH",
+   78
+  ],
+  [
+   "BS",
+   "ZH",
+   70
+  ],
+  [
+   "GE",
+   "VD",
+   69
+  ],
+  [
+   "AG",
+   "ZH",
+   67
+  ],
+  [
+   "VD",
+   "GE",
+   64
+  ],
+  [
+   "TG",
+   "ZH",
+   59
+  ],
+  [
+   "BS",
+   "BE",
+   54
+  ],
+  [
+   "BE",
+   "BS",
+   51
+  ],
+  [
+   "LU",
+   "ZH",
+   50
+  ],
+  [
+   "AG",
+   "BE",
+   48
+  ],
+  [
+   "ZH",
+   "LU",
+   47
+  ],
+  [
+   "BE",
+   "SO",
+   47
+  ],
+  [
+   "BE",
+   "AG",
+   46
+  ],
+  [
+   "BE",
+   "LU",
+   45
+  ],
+  [
+   "ZH",
+   "TG",
+   39
+  ]
+ ],
+ "gewinn": [
+  [
+   "Riehen",
+   73
+  ],
+  [
+   "Muri bei Bern",
+   57
+  ],
+  [
+   "Küsnacht (ZH)",
+   44
+  ],
+  [
+   "Kilchberg (ZH)",
+   21
+  ],
+  [
+   "Luzern",
+   20
+  ],
+  [
+   "Zollikon",
+   17
+  ],
+  [
+   "Neuchâtel",
+   17
+  ],
+  [
+   "Uster",
+   15
+  ],
+  [
+   "Thun",
+   15
+  ],
+  [
+   "Eschenbach (LU)",
+   12
+  ],
+  [
+   "Burgdorf",
+   12
+  ],
+  [
+   "Bolligen",
+   12
+  ],
+  [
+   "Arbon",
+   12
+  ],
+  [
+   "Lugano",
+   11
+  ],
+  [
+   "Meilen",
+   10
+  ],
+  [
+   "Reinach (AG)",
+   10
+  ],
+  [
+   "Rüschlikon",
+   9
+  ],
+  [
+   "Bümpliz",
+   9
+  ],
+  [
+   "Kloten",
+   9
+  ],
+  [
+   "Wangen (ZH)",
+   8
+  ]
+ ],
+ "verlust": [
+  [
+   "Zürich",
+   -207
+  ],
+  [
+   "Bern",
+   -125
+  ],
+  [
+   "Basel",
+   -66
+  ],
+  [
+   "Davos",
+   -19
+  ],
+  [
+   "Escholzmatt",
+   -15
+  ],
+  [
+   "Bellinzona",
+   -13
+  ],
+  [
+   "St. Gallen",
+   -12
+  ],
+  [
+   "Winterthur",
+   -11
+  ],
+  [
+   "Freienbach",
+   -10
+  ],
+  [
+   "Zofingen",
+   -8
+  ],
+  [
+   "La Chaux-de-Fonds",
+   -8
+  ],
+  [
+   "Kriens",
+   -8
+  ],
+  [
+   "Sumiswald",
+   -7
+  ],
+  [
+   "Olten",
+   -7
+  ],
+  [
+   "Neukirch an der Thur",
+   -7
+  ],
+  [
+   "Malters",
+   -7
+  ],
+  [
+   "Amriswil",
+   -7
+  ],
+  [
+   "Wolhusen",
+   -6
+  ],
+  [
+   "Thônex",
+   -6
+  ],
+  [
+   "Le Locle",
+   -6
+  ]
+ ],
+ "stichprobe": {
+  "datum": "5.12.2026",
+  "art": "Text (Zeile alt und neu), Seed 1950",
+  "gezogen": 40,
+  "plausibel": 34,
+  "fehler": [
+   "gleichnamige Orte verwechselt (Wil SG/ZH, Reinach AG/BL)",
+   "Organisation statt Person",
+   "häufiger Name mit anderem Beruf",
+   "zwei unklar"
+  ]
+ }
+}

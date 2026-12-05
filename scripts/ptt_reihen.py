@@ -1,6 +1,9 @@
 """Migration nach 1914 (M11), Schritt 1–3: Abonnentenreihen aus den Telefonbüchern, Jahr für Jahr.
 
     python scripts/ptt_reihen.py            # Charge B 1911–1937 (1911–1914 aus den Neulesungen in data/override/ptt)
+    python scripts/ptt_reihen.py vlm <ptt-vlm-1938-1950/tables>   # Neulesung 1938–1950 (Ort je Eintrag geprüft)
+
+Für die Neulesung gilt die Abdeckung je gedrucktem Ort statt je Band (die Bände 2 und 3 teilen sich 1947 in 2a/2b, 3a/3b).
 
 Eine **Reihe** ist ein Abonnent (Person) über die Jahre. Die Ortsspalte von Charge B taugt dafür nicht (falsch gelesene
 Ortsüberschriften gelten seitenweise weiter); verbunden wird darum über die ganze Schweiz, der Ort ist nur Angabe.
@@ -120,11 +123,42 @@ def load() -> list[dict]:
     return rows
 
 
+def load_vlm(folder: str) -> list[dict]:
+    """Personenzeilen der Neulesung (ptt-phonebook-vlm, Tabellen je Band) als Einträge wie in main()."""
+    from parse_ptt import street_key
+    from ptt_orte_vlm import clean_heading
+    recs = []
+    for path in sorted(Path(folder).glob("P-260-1_*.tsv.gz")):
+        band = re.match(r"P-260-1_(\w+?)_\d{4}", path.name).group(1)
+        with gzip.open(path, "rt", encoding="utf-8") as fh:
+            for r in csv.DictReader(fh, delimiter="\t", quoting=csv.QUOTE_NONE):
+                if r["type"] != "person" or not r["name1"] or r["name1"].lower().strip(".") in NOT_NAME:
+                    continue
+                s = fkey(r["name1"])
+                p = place(clean_heading(r["heading"])[0] or r["locality"])   # Ortsüberschrift ohne Vorwahl und Register
+                if not p or len(s) < 2:
+                    continue
+                n2 = r["name2"]
+                given = n2[len(r["name1"]):].strip() if n2.startswith(r["name1"]) else n2.strip()
+                given = re.sub(r"^(Frau|Fr\.|Wwe\.?|Mme|Mlle|Frl\.?|Dr\.?|Prof\.?)\s+", "", given)
+                m = re.match(r"^(.*?)[\s,]+(\d{1,4}\s?[a-hA-H]?)\.?$", r["street"] or "")
+                addr = f"{street_key(m.group(1))}|{m.group(2).replace(' ', '')}" if m else ""
+                recs.append({"id": r["id"], "year": int(r["year"]), "band": band, "place": p, "surname": r["name1"],
+                             "skey": s, "init": fkey(given)[:1], "phone": re.sub(r"\D", "", r["phone"]), "addr": addr,
+                             "occ": r["supplement"][:40],
+                             "line": " | ".join((r["name1"], given, r["supplement"], r["street"]))})
+    return recs
+
+
 def initial(r: dict) -> str:
     return (r["initials"] or "")[:1].lower()
 
 
 def main() -> None:
+    quelle = sys.argv[1] if len(sys.argv) > 1 else "b"
+    if quelle == "vlm":
+        return run(load_vlm(sys.argv[2]), "vlm", "1938_1950", "ort",
+                   "Neulesung 1938–1950 mit qwen3.8-27b (ptt-phonebook-vlm, Tabellen v3-ABC-placecheck-3)")
     rows = load()
     band = re.compile(r"P-260-1_(\w+?)_\d{4}")
     recs = []
@@ -139,15 +173,20 @@ def main() -> None:
                      "addr": f"{r['street_key']}|{r['house_no']}" if r["street_key"] and r["house_no"] else "",
                      "occ": r["occupation"][:40], "line": " | ".join(x for x in (r["name1"], r["name2"], r["supplement"], r["street"]) if x)})
     del rows
+    return run(recs, "b", "1911_1937", "band",
+               "Charge B (DHBern/PTT_phonebook_data_tsv, tsv/b*.tsv); 1911–1914 aus den Neulesungen in data/override/ptt")
 
+
+def run(recs: list[dict], tag: str, span: str, cover: str, quelle: str) -> None:
+    """Reihen bilden; Abdeckung je Band (cover="band") oder je gedrucktem Ort (cover="ort")."""
     # Die Ortsspalte von Charge B ist unzuverlässig (falsch gelesene Ortsüberschriften gelten weiter, 1934 stehen 26 000
     # Einträge unter «durch die Telephonistin achten Zürich»). Darum: eine Gruppe für die ganze Schweiz, Abdeckung je Band.
     per = defaultdict(lambda: defaultdict(list))          # Gruppe → Jahr → Einträge
     for i, r in enumerate(recs):
         per["ch"][r["year"]].append(i)
-    band_n = defaultdict(Counter)                         # Band → Jahr → Einträge
+    band_n = defaultdict(Counter)                         # Band oder Ort → Jahr → Einträge
     for r in recs:
-        band_n[r["band"]][r["year"]] += 1
+        band_n[r[cover == "ort" and "place" or "band"]][r["year"]] += 1
 
     def seen(band: str, y: int) -> bool:
         counts = band_n[band]
@@ -222,7 +261,7 @@ def main() -> None:
                     sid, how = match[i]
                     last = recs[open_[sid]]
                     missing = [yy for yy in range(last["year"] + 1, y)]
-                    person = [yy for yy in missing if seen(last["band"], yy)]
+                    person = [yy for yy in missing if seen(last["place" if cover == "ort" else "band"], yy)]
                     stats[f"verbunden {how}"] += 1
                     how_of[i] = how
                     stage_year[y][how] += 1
@@ -251,22 +290,22 @@ def main() -> None:
                 series_of[recs[i]["id"]] = sid
 
     CACHE.mkdir(exist_ok=True)
-    with gzip.open(CACHE / "ptt_reihen_b.csv.gz", "wt", newline="") as fh:
+    with gzip.open(CACHE / f"ptt_reihen_{tag}.csv.gz", "wt", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["id", "year", "band", "place", "surname", "init", "phone", "addr", "reihe", "beleg", "zeile"])
         for i, r in enumerate(recs):
             w.writerow([r["id"], r["year"], r["band"], r["place"], r["surname"], r["init"], r["phone"], r["addr"],
                         series_of[r["id"]], how_of.get(i, ""), r["line"]])
-    with gzip.open(CACHE / "ptt_luecken_b.csv.gz", "wt", newline="") as fh:
+    with gzip.open(CACHE / f"ptt_luecken_{tag}.csv.gz", "wt", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(pairs[0]) if pairs else ["ort"])
         w.writeheader()
         w.writerows(sorted(pairs, key=lambda x: (-x["luecke"], x["ort_alt"], x["von"])))
 
     out = {
         "stand": STAND,
-        "quelle": "Charge B (DHBern/PTT_phonebook_data_tsv, tsv/b*.tsv); 1911–1914 aus den Neulesungen in data/override/ptt",
+        "quelle": quelle,
         "regeln": {"max_span": MAX_SPAN, "seen_share": SEEN_SHARE,
-                   "belege": ["nummer", "adresse", "name"], "nur": "Personen, ganze Schweiz (Ortsspalte unzuverlässig), Abdeckung je Band"},
+                   "belege": ["nummer", "adresse", "name"], "nur": "Personen, verbunden über die ganze Schweiz", "abdeckung": f"je {'gedrucktem Ort' if cover == 'ort' else 'Band'}"},
         "personen_je_jahr": sorted(Counter(r["year"] for r in recs).items()),
         "reihen": len(set(series_of.values())),
         "verbunden": {k.split()[1]: v for k, v in stats.items() if k.startswith("verbunden")},
@@ -277,7 +316,7 @@ def main() -> None:
         "getrennt_nach_laenge": sorted(Counter(x["luecke"] for x in pairs).items()),
         "laengen": sorted(lengths.items()),
     }
-    with open(NORM / "ptt_reihen_b_1911_1937.json", "w") as fh:
+    with open(NORM / f"ptt_reihen_{tag}_{span}.json", "w") as fh:
         json.dump(out, fh, ensure_ascii=False, indent=1)
     print(json.dumps({k: v for k, v in out.items() if k not in ("beleg_je_jahr", "laengen")}, ensure_ascii=False))
 

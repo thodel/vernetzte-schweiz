@@ -98,6 +98,34 @@ Ein Teil davon sind Lesevarianten im Schlüssel. Wie viele, misst der Abgleich i
   die Tabellen der Neulesung (Ortsprüfung 97,8 %). Die Neulesung 1938–1950 ist schon tabelliert; dort kann Schritt 4
   zuerst gebaut werden.
 
+**Umzüge 1938–1950 aus der Neulesung: auf der Seite** (Stand 5.12.2026):
+
+```
+python scripts/ptt_orte_vlm.py   T      # T = ptt-vlm-1938-1950/tables (Forschungsspeicher)
+python scripts/ptt_reihen.py vlm T
+python scripts/ptt_migration_b.py vlm   # → data/norm/ptt_migration_vlm_1938_1950.json; Liste nur .cache/migration_vlm.csv.gz
+python scripts/ptt_abdeckung.py site
+```
+
+- **Orte:** Die Neulesung nennt die Ortsüberschrift je Eintrag (`heading`, Stadtüberschriften mit Vorwahl «ZÜRICH 051»,
+  Registerbereiche «Vevey Ha-La»). `ptt_orte_vlm.py` bereinigt sie und löst sie mit dem Resolver der Vernetzten Schweiz
+  auf; die Vorwahl trennt gleichnamige Orte («GOSSAU 051» ist Gossau ZH), ein Kantonszusatz oder eine Vorwahl, die dem
+  Ergebnis widerspricht, macht den Ort offen («Muri BE» gab sonst Muri AG). Ein Ortsteil (`locality`) gilt nur bis 10 km
+  von seiner Überschrift. Sicher (hoch/mittel) sind 84–91 % der Einträge je Jahr.
+- **Reihen:** 4,44 Mio. Personeneinträge, 1 134 781 Reihen; von 3,34 Mio. Übergängen 95,8 % lückenlos, 3,1 % mit einem fehlenden Jahr,
+  1,1 % (36 740 Paare) mit Lücke ab zwei Jahren getrennt.
+- **Umzüge:** 6 058 belegte Umzüge (Stufe sicher und wahrscheinlich) bei 2,55 Mio. beobachtbaren Übergängen; 1939–1945
+  1,8 Promille, 1946–1950 2,9 Promille. Median 31 km, 55 % über eine Kantonsgrenze. Frauen 8,0 % der Beobachteten, 4,2 %
+  der Umziehenden; Dr. und Prof. 5,4 % und 9,6 %. Häufigste Wege: Basel→Riehen, Bern→Zürich, Zürich→Bern, Bern→Muri,
+  Zürich→Küsnacht; Zürich, Bern und Basel verlieren an ihre Vororte.
+- **Stichprobe** (Text der beiden Zeilen, Seed 1950, vor den letzten Ortskorrekturen): 34 von 40 plausibel (85 %).
+  Fehler: gleichnamige Orte (Wil SG/ZH, Reinach AG/BL), eine Organisation («Haschomer Hatzair»), ein häufiger Name mit
+  anderem Beruf, zwei unklar. Die Prüfung am Seitenbild steht aus.
+- **Untergrenze:** Der Anschluss verlangt Vorname und Beruf oder einen seltenen Namen, beide Gemeinden müssen in beiden
+  Jahren vorliegen. Die Promille sind darum keine Umzugsrate. Wechsel unter 5 km oder innerhalb der heutigen Gemeinde
+  (Bern–Bümpliz, Zürich–Oerlikon) gelten als Nachbarort und zählen nicht.
+- **Keine Namen veröffentlicht:** Die Liste der Umzüge bleibt in `.cache`, bis die Lizenz der Daten nach 1914 entschieden ist.
+
 ### 4. Ortswechsel erkennen
 
 Ein **Wechsel** liegt vor, wenn eine Reihe in Jahr *t* am Ort A und im Jahr *t+1* (oder nach einer überbrückten Lücke) am Ort B

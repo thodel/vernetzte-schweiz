@@ -898,8 +898,34 @@
       const c = D.luecken.filter(([g]) => k === 2 ? g >= 2 : g === k).reduce((s, [, x]) => s + x, 0);
       return [lab, c, `${(100 * c / total).toFixed(1)} %`];
     });
+    // Umzüge 1938–1950 (scripts/ptt_migration_b.py vlm): belegte Wechsel, eine Untergrenze
+    const M = D.migration;
+    const pct = x => `${x} %`;
+    const fill = (s, map) => Object.entries(map).reduce((a, [k, v]) => a.replaceAll(`{${k}}`, v), s);
+    const flowTable = (rows, head) => el("table", { class: "hl-groups n14-flows" },
+      el("thead", {}, el("tr", {}, ...head.map((h, i) => el("th", i === head.length - 1 ? { class: "num" } : {}, h)))),
+      el("tbody", {}, ...rows.map(r => el("tr", {}, ...r.map((c, i) => el("td", i === r.length - 1 ? { class: "num" } : {}, typeof c === "number" ? n(c) : c))))));
+    const migSection = M ? [
+      el("h2", {}, t.n14_h_mig),
+      el("p", { class: "sub" }, fill(t.n14_mig_p, { u: n(M.personen.mit_umzug), p: n(M.personen.mit_beobachtbarem_uebergang),
+        s: pct(M.personen.anteil_prozent), ok: M.stichprobe.plausibel, k: M.stichprobe.gezogen })),
+      el("h3", {}, t.n14_h_year),
+      hbars(Object.entries(M.je_jahr).map(([y, c]) => [y, c.umzuege, `${c.rate_promille} ‰`])),
+      el("h3", {}, t.n14_h_dist),
+      hbars(Object.entries(M.distanz.klassen).map(([k, c]) => [k.replace("über", t.n14_over), c])),
+      el("p", { class: "sub" }, fill(t.n14_who, { m: M.distanz.median_km, k: pct(M.kantonswechsel_prozent),
+        f1: pct(M.frauen_prozent.beobachtbar), f2: pct(M.frauen_prozent.umzuege),
+        d1: pct(M.dr_prof_prozent.beobachtbar), d2: pct(M.dr_prof_prozent.umzuege) })),
+      el("h3", {}, t.n14_h_flows),
+      el("div", { class: "grid-scroll" }, flowTable(M.stroeme.slice(0, 15), [t.n14_from, t.n14_to, t.n14_moves])),
+      el("div", { class: "n14-pair" },
+        el("div", {}, el("h3", {}, t.n14_h_gain), flowTable(M.gewinn.slice(0, 10), [t.n14_place, t.n14_net])),
+        el("div", {}, el("h3", {}, t.n14_h_loss), flowTable(M.verlust.slice(0, 10), [t.n14_place, t.n14_net]))),
+      el("p", { class: "sub note" }, t.n14_mig_caveat),
+    ] : [];
     view.replaceChildren(el("h1", {}, t.mw_h), migTabs("nach1914"),
       el("p", { class: "intro" }, t.n14_p),
+      ...migSection,
       el("h2", {}, t.n14_h_cov), el("p", { class: "sub" }, t.n14_cov_p), table,
       el("h2", {}, t.n14_h_gaps), el("p", { class: "sub" }, t.n14_gaps_p.replace("{n}", n(D.reihen)).replace("{t}", n(total))), hbars(gapRows),
       el("h2", {}, t.n14_h_next), el("ol", {}, ...[1, 2, 3, 4].map(i => el("li", {}, t[`n14_step${i}`]))),

@@ -61,10 +61,16 @@ def vlm(*folders):
 def site():
     root = os.path.join(os.path.dirname(__file__), "..")
     cov = json.load(open(os.path.join(root, "data", "norm", "ptt_abdeckung_1950.json")))
-    gaps = json.load(open(os.path.join(root, "data", "norm", "ptt_luecken_1938_1950.json")))
+    rows = json.load(open(os.path.join(root, "data", "norm", "ptt_reihen_vlm_1938_1950.json")))
+    mig = json.load(open(os.path.join(root, "data", "norm", "ptt_migration_vlm_1938_1950.json")))
+    # Lücken der Reihen 1938–1950 (scripts/ptt_reihen.py vlm): 0 und 1 fehlende Jahre verbunden, ab 2 getrennt
+    luecken = [list(x) for x in rows["luecken"]] + [[2, rows["getrennt_ab_2"]]]
     out = {"band": {k: v["band"] for k, v in cov.items()},
            "orte": {k: {y: len(o) for y, o in v["ort"].items()} for k, v in cov.items()},
-           "luecken": gaps["luecken"], "personen": gaps["personen_je_jahr"], "reihen": gaps["reihen"], "stand": gaps["stand"]}
+           "luecken": luecken, "personen": rows["personen_je_jahr"], "reihen": rows["reihen"], "stand": rows["stand"],
+           "migration": {k: mig[k] for k in ("stand", "uebergaenge", "personen", "stufen", "je_jahr", "perioden", "distanz",
+                                              "kantonswechsel_prozent", "frauen_prozent", "dr_prof_prozent", "stroeme",
+                                              "gewinn", "verlust", "stichprobe")}}
     with open(os.path.join(root, "site", "data", "nach1914.json"), "w") as fh:
         json.dump(out, fh, ensure_ascii=False, separators=(",", ":"))
 

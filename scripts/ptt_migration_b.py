@@ -1,6 +1,7 @@
-"""Migration nach 1914 (M11), Schritt 4: Ortswechsel 1912–1937 aus Charge B, mit Auswertungen.
+"""Migration nach 1914 (M11), Schritt 4: Ortswechsel aus den Telefonbüchern, mit Auswertungen.
 
-    python scripts/ptt_reihen.py && python scripts/ptt_orte_b.py && python scripts/ptt_migration_b.py
+    python scripts/ptt_reihen.py && python scripts/ptt_orte_b.py && python scripts/ptt_migration_b.py          # Charge B
+    python scripts/ptt_reihen.py vlm T && python scripts/ptt_orte_vlm.py T && python scripts/ptt_migration_b.py vlm   # 1938–1950
 
 Eingaben: die Reihen (`.cache/ptt_reihen_b.csv.gz`, Abonnenten über die Jahre, landesweit verbunden) und die
 reparierten Orte (`.cache/ptt_orte_b.csv.gz`, Gemeinde 1914 je Eintrag mit Konfidenz).
@@ -16,7 +17,8 @@ Stufen:
                   Zeile an zwei Orten, kein Umzug (wer umzieht, bekommt eine neue Nummer und meist eine neue Adresse)
   sicher          beide Orte mit Konfidenz hoch, mindestens NEAR_KM entfernt, keine Rückkehr
   wahrscheinlich  sonst mindestens NEAR_KM, keine Rückkehr
-  nachbarort      unter NEAR_KM: oft nur eine andere Ortszuweisung derselben Zeile (Rubrik des Telefonbuchs)
+  nachbarort      unter NEAR_KM, oder beide Gemeinden gehören heute zur selben (Bern–Bümpliz): oft nur eine andere
+                  Ortszuweisung derselben Zeile; nicht als Umzug gezählt
   hin_und_zurueck der nächste Eintrag steht innert RETURN_YEARS wieder am alten Ort: meist ein Fehler der Ortszuweisung
 Als Umzug gezählt werden «sicher» und «wahrscheinlich».
 
@@ -25,9 +27,11 @@ einer Reihe mit dem Anfang einer anderen ein bis MAX_JUMP Jahre später an einer
 vor): gleicher Familienname und dazu zwei von drei Belegen (ausgeschriebener Vorname gleich, erstes Berufswort gleich,
 Familienname selten), eindeutig in beide Richtungen. Stufe «sicher» mit mindestens vier Punkten.
 
-Ausgabe nur nach .cache/ (ptt_migration_b.json, migration_b.csv.gz): Stand 5.12.2026 erreicht die Stufe «sicher» +
-«wahrscheinlich» in einer Textstichprobe rund 18 von 30 (Schwelle 80 %), und die Rate (rund 1 Promille je Jahr) ist viel
-zu tief. Die Zahlen gehören nicht auf die Seite, bis die Orte aus der Neulesung kommen (docs/migration_1950.md).
+Ausgabe nach .cache/ (ptt_migration_<q>.json, migration_<q>.csv.gz). Charge B (b) erreicht in einer Textstichprobe rund
+18 von 30 (Schwelle 80 %) und bleibt darum dort. Die Neulesung (vlm) erreicht 34 von 40; ihre Zahlen stehen zusätzlich in
+data/norm/ptt_migration_vlm_1938_1950.json (für die Seite). Die Liste mit Namen bleibt in .cache, bis die Lizenz der Daten
+nach 1914 entschieden ist.
+Die Zahlen sind belegte Umzüge, eine Untergrenze: Der Anschluss verlangt Vorname und Beruf oder einen seltenen Namen.
 """
 from __future__ import annotations
 
@@ -43,20 +47,24 @@ import sys
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(__file__))
-from common import CACHE, NORM, open_csv  # noqa: E402
+from common import CACHE, NORM, ROOT, open_csv  # noqa: E402
 from migration import NOT_PERSON, WIDOW, sex  # noqa: E402
 from fuzzy import fkey  # noqa: E402
-from ptt_reihen import STAND, YEARS, occ_key  # noqa: E402
+from ptt_reihen import STAND  # noqa: E402
 
 SEEN_SHARE = 0.5
 NEAR_KM = 5
 RETURN_YEARS = 3
+STICHPROBE_VLM = {"datum": "5.12.2026", "art": "Text (Zeile alt und neu), Seed 1950", "gezogen": 40, "plausibel": 34,
+                  "fehler": ["gleichnamige Orte verwechselt (Wil SG/ZH, Reinach AG/BL)", "Organisation statt Person",
+                             "häufiger Name mit anderem Beruf", "zwei unklar"]}
 MAX_JUMP = 2             # Anschluss: Jahre zwischen letztem Eintrag am alten und erstem am neuen Ort
 RARE = 3                 # Familienname höchstens so oft im Jahrgang: selten
 SURE = ("hoch", "mittel")
 COUNTED = ("sicher", "wahrscheinlich")
 TITLE = re.compile(r"\b(Dr|Prof)\b\.?")
-PERIODS = [("1912–1914", 1912, 1914), ("1915–1918", 1915, 1918), ("1919–1929", 1919, 1929), ("1930–1937", 1930, 1937)]
+PERIODS = [("1912–1914", 1912, 1914), ("1915–1918", 1915, 1918), ("1919–1929", 1919, 1929), ("1930–1937", 1930, 1937),
+           ("1939–1945", 1939, 1945), ("1946–1950", 1946, 1950)]
 KM_BINS = [(5, 20), (20, 50), (50, 100), (100, 1000)]
 FIELDS = ["reihe", "von_id", "nach_id", "jahr_von", "jahr_nach", "name", "von", "nach", "kanton_von", "kanton_nach",
           "km", "stufe", "beleg", "geschlecht", "zeile_von", "zeile_nach"]
@@ -99,7 +107,18 @@ def given_occ(line: str) -> tuple[str, str]:
     g = fkey(tok)
     if tok.endswith(".") or len(g) <= 2:
         g = g[:1]
-    return g, occ_key(segs[2]) if len(segs) > 2 else ""
+    return g, occ_word(segs[2]) if len(segs) > 2 else ""
+
+
+TITLE_WORD = re.compile(r"^(dr|prof|frau|fr|frl|mme|mlle|m|herr|dipl|eidg|h|c|phil|med|jur|iur|rer|pol|ing|lic|sig|sigra)$", re.I)
+
+
+def occ_word(occ: str) -> str:
+    """Erstes Berufswort ohne Titel und Anrede: «Dr. prakt. Arzt» → «prakt», «Dr. Advokat» → «advoka»."""
+    for w in re.split(r"[\s.,;]+", occ or ""):
+        if w and not TITLE_WORD.match(w) and len(w) > 1:
+            return fkey(w)[:6]
+    return ""
 
 
 def same_rest(a: str, b: str) -> bool:
@@ -116,16 +135,30 @@ def compatible(a: str, b: str) -> bool:
 
 
 def main() -> None:
+    q = sys.argv[1] if len(sys.argv) > 1 else "b"         # b: Charge B 1911–1937; vlm: Neulesung 1938–1950
     place = {}
-    for r in csv.DictReader(gzip.open(CACHE / "ptt_orte_b.csv.gz", "rt")):
+    cen = centroids()
+    pts = defaultdict(lambda: [0.0, 0.0, 0])
+    for r in csv.DictReader(gzip.open(CACHE / f"ptt_orte_{q}.csv.gz", "rt")):
         if r["hist_code_1914"]:
             place[r["id"]] = (r["hist_code_1914"], r["municipality_1914"], r["canton"], r["place_confidence"])
+            if r.get("lat") and r["place_confidence"] in SURE:
+                x = pts[r["hist_code_1914"]]
+                x[0] += float(r["lat"]); x[1] += float(r["lon"]); x[2] += 1
+    for m, v in pts.items():                              # Gemeinden, die 1911–1914 kein Telefon hatten
+        cen.setdefault(m, (v[0] / v[2], v[1] / v[2]))
+    today = {r["hist_code"]: r["bfs_today"] for r in open_csv(ROOT / "data" / "ref" / "municipalities_1914.csv")}
     series = defaultdict(list)
-    for r in csv.DictReader(gzip.open(CACHE / "ptt_reihen_b.csv.gz", "rt")):
+    for r in csv.DictReader(gzip.open(CACHE / f"ptt_reihen_{q}.csv.gz", "rt")):
         if NOT_PERSON.search(r["surname"]):
             continue
         series[r["reihe"]].append((int(r["year"]), r["id"], r["surname"], r["zeile"], r["beleg"], r["phone"]))
-    cen = centroids()
+
+    def same_today(a: str, b: str) -> bool:
+        """Beide Gemeinden von 1914 gehören heute zur selben Gemeinde (Bümpliz → Bern 1919, Oerlikon → Zürich 1934)."""
+        return bool(today.get(a)) and today.get(a) == today.get(b)
+
+    first, last = min(e[0] for v in series.values() for e in v), max(e[0] for v in series.values() for e in v)
 
     cov = defaultdict(Counter)                     # Gemeinde → Jahr → sichere Personeneinträge
     for ents in series.values():
@@ -176,7 +209,7 @@ def main() -> None:
                 tier = "zuweisungsfehler"
             elif back:
                 tier = "hin_und_zurueck"
-            elif d is not None and d < NEAR_KM:
+            elif (d is not None and d < NEAR_KM) or same_today(p1[0], p2[0]):
                 tier = "nachbarort"
             elif p1[3] == p2[3] == "hoch":
                 tier = "sicher"
@@ -206,11 +239,11 @@ def main() -> None:
     for sid, ents in series.items():
         y, i, sn, line, _, ph = ents[-1]
         p = place.get(i)
-        if y < max(YEARS) and p and p[3] in SURE and present(p[0], y) and present(p[0], y + 1):
+        if y < last and p and p[3] in SURE and present(p[0], y) and present(p[0], y + 1):
             ends[fkey(sn)].append((sid, y, i, sn, line, ph, p))
         y, i, sn, line, _, ph = ents[0]
         p = place.get(i)
-        if y > min(YEARS) and p and p[3] in SURE and present(p[0], y) and present(p[0], y - 1):
+        if y > first and p and p[3] in SURE and present(p[0], y) and present(p[0], y - 1):
             starts[fkey(sn)].append((sid, y, i, sn, line, ph, p))
     cand = defaultdict(list)                       # Ende → [(Punkte, Anfang)]
     back_of = defaultdict(list)
@@ -245,7 +278,7 @@ def main() -> None:
         d = km(cen[p1[0]], cen[p2[0]]) if p1[0] in cen and p2[0] in cen else None
         if same_rest(e[4], s[4]):
             tier = "zuweisungsfehler"
-        elif d is not None and d < NEAR_KM:
+        elif (d is not None and d < NEAR_KM) or same_today(p1[0], p2[0]):
             tier = "nachbarort"
         else:
             tier = "sicher" if pts >= 4 else "wahrscheinlich"
@@ -273,7 +306,8 @@ def main() -> None:
     for name, a, b in PERIODS:
         o = sum(per_year[y]["beobachtbar"] for y in range(a, b + 1))
         u = sum(per_year[y]["sicher"] + per_year[y]["wahrscheinlich"] for y in range(a, b + 1))
-        periods[name] = {"beobachtbar": o, "umzuege": u, "rate_promille": round(1000 * u / o, 1) if o else None}
+        if o:
+            periods[name] = {"beobachtbar": o, "umzuege": u, "rate_promille": round(1000 * u / o, 1)}
     dists = [m["km"] for m in counted if m["km"] != ""]
     bins = {f"{a}–{b} km" if b < 1000 else f"über {a} km": sum(a <= d < b for d in dists) for a, b in KM_BINS}
     flows = Counter((m["von"], m["nach"]) for m in counted)
@@ -305,9 +339,17 @@ def main() -> None:
         "gewinn": sorted(([t, n] for t, n in net.items() if n > 0), key=lambda x: -x[1])[:20],
         "verlust": sorted(([t, n] for t, n in net.items() if n < 0), key=lambda x: x[1])[:20],
     }
-    with open(CACHE / "ptt_migration_b.json", "w") as fh:
+    with open(CACHE / f"ptt_migration_{q}.json", "w") as fh:
         json.dump(out, fh, ensure_ascii=False, indent=1)
-    with gzip.open(CACHE / "migration_b.csv.gz", "wt", newline="") as fh:
+    if q == "vlm":
+        # 1938–1950 erreicht die Schwelle (Textstichprobe 5.12.2026: 34 von 40 plausibel); veröffentlicht werden die
+        # Zahlen und die Wechsel ohne Zuweisungsfehler
+        out["stichprobe"] = STICHPROBE_VLM
+        # Nur Zahlen: Die Lizenz der Daten nach 1914 ist offen (docs/migration_1950.md, Entscheid 2); die Liste mit Namen
+        # bleibt bis dahin in .cache/migration_vlm.csv.gz
+        with open(NORM / "ptt_migration_vlm_1938_1950.json", "w") as fh:
+            json.dump(out, fh, ensure_ascii=False, indent=1)
+    with gzip.open(CACHE / f"migration_{q}.csv.gz", "wt", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=FIELDS)
         w.writeheader()
         w.writerows(sorted(moves, key=lambda m: (m["jahr_nach"], m["von"], m["name"])))
