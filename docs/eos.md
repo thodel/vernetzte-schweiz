@@ -22,7 +22,7 @@ als Abzug in `data/ref/eos/`.
   - Dazu kommen die Hausnamen in ihren alten Schreibungen («Hus zem roten Juden», «Hus zer
     Megt»).
 - **Vernetzte Schweiz:** alle Einträge in Basel mit Strasse:
-  - die Adressbücher 1862–1910: 1 165 131 Einträge;
+  - die Adressbücher 1862–1914: 1 406 848 Einträge;
   - die Telefonbücher 1880–1914: 95 850 Einträge.
 
   Neuere Strassen (Austrasse, Güterstrasse) liegen ausserhalb des Grundbuchs.
@@ -60,9 +60,9 @@ Strasse, wird verglichen, unter welcher Nummer er dort steht.
 | Adressbücher 1870–1877 | 3 | 0 | 2 | 5 |
 | Adressbücher 1880–1889 | 25 | 0 | 0 | 25 |
 | Adressbücher 1890–1899 | 90 | 1 | 10 | 101 |
-| Adressbücher 1900–1909 | 127 | 8 | 8 | 143 |
-| Adressbuch 1910 | 12 | 1 | 2 | 15 |
-| **Adressbücher 1880–1910** | **254 (89 %)** | **10** | **20** | **284** |
+| Adressbücher 1900–1909 | 128 | 8 | 8 | 144 |
+| Adressbücher 1910–1914 | 87 | 6 | 14 | 107 |
+| **Adressbücher 1880–1914** | **330 (88 %)** | **15** | **32** | **377** |
 
 **Lesart:**
 - Die Telefonbücher nummerieren wie heute: 75 % gleich, 89 % bis auf zwei Nummern.
@@ -70,20 +70,20 @@ Strasse, wird verglichen, unter welcher Nummer er dort steht.
   («Theil von 35 neben 33»).
 - Was weiter weg liegt, sind meist zwei Häuser gleichen Namens an einer Strasse («zum Greifen»
   an der Greifengasse 17 und 35).
-- Auch die Adressbücher 1880–1910 nummerieren wie heute: 89 % gleich. Dasselbe Haus zählt dabei in
+- Auch die Adressbücher 1880–1914 nummerieren wie heute: 88 % gleich (bis 1910: 89 %). Dasselbe Haus zählt dabei in
   jedem Band neu, die Fälle sind also nicht unabhängig.
 - Für die Bände 1862–1877 reichen 19 Fälle nicht; ob ihre Nummern den heutigen entsprechen, ist offen.
 
-## Stufen und Ergebnis (03.12.2026)
+## Stufen und Ergebnis (05.12.2026)
 
 | Stufe | Bedeutung | Paare Einheit–Haus |
 |---|---|---|
-| `sicher` | Adresse und Hausname stimmen überein | 127 |
-| `wahrscheinlich` | Hausname an derselben Strasse, oder Adresse aus einem Telefonbuch | 6 436 |
-| `möglich` | nur Adresse, nur aus einem Adressbuch | 75 212 |
+| `sicher` | Adresse und Hausname stimmen überein | 146 |
+| `wahrscheinlich` | Hausname an derselben Strasse, oder Adresse aus einem Telefonbuch | 6 441 |
+| `möglich` | nur Adresse, nur aus einem Adressbuch | 82 946 |
 
-- **Umfang:** zusammen 81 775 Paare, 49 061 Einheiten, 2 630 Häuser.
-- **Gleicher Name im Haus:** 406 Einheiten tragen einen Familiennamen, der im Grundbuch im selben
+- **Umfang:** zusammen 89 533 Paare, 53 724 Einheiten, 2 636 Häuser (03.12.2026 mit den Basler Bänden bis 1910: 81 775 Paare, 49 061 Einheiten, 2 630 Häuser).
+- **Gleicher Name im Haus:** 443 Einheiten tragen einen Familiennamen, der im Grundbuch im selben
   Haus vorkommt.
 
 ## Auf der Seite
