@@ -101,8 +101,8 @@ geschätzt unter 20 MB).
 
 ## Offen (Entscheide)
 
-1. **Persönlichkeitsschutz.** Wer 1950 im Telefonbuch steht, kann heute noch leben. Sollen Namen nach z. B. 1930 auf der Seite nur
-   als Zahl erscheinen, oder ganz?
+1. ~~**Persönlichkeitsschutz.**~~ Entschieden 5.12.2026: **alle Namen zeigen**, bis 1950. Die Telefonbücher waren öffentlich
+   gedruckt und sind auf historic.localsearch einsehbar; die Seite zeigt Namen in allen Jahren wie bis 1914.
 2. **Lizenz der Daten nach 1914.** Bis 1914 gemeinfrei und CC0. Für die Bände ab 1915 ist zu klären, unter welchen Bedingungen die PTT
    die Daten freigibt (historic.localsearch zeigt sie öffentlich).
 3. **1915–1937:** abwarten, bis die Neulesung tabelliert ist (93 von 93 Bänden gelesen), oder vorher mit Charge B beginnen?
