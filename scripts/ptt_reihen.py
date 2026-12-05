@@ -35,6 +35,7 @@ from pathlib import Path
 sys.path.insert(0, os.path.dirname(__file__))
 from common import CACHE, NORM, ROOT, config  # noqa: E402
 from fuzzy import dist, fkey, threshold  # noqa: E402
+import parse_ptt  # noqa: E402
 from parse_ptt import parse_all, repair  # noqa: E402
 
 csv.field_size_limit(10**9)
@@ -101,7 +102,14 @@ def load() -> list[dict]:
             take(r, stem, i)
     for r in rows:
         repair(r)
-    parse_all(rows)
+    # parse_all schreibt seine Vornamenliste nach <ROOT>/data/ref/forenames.csv; die Liste der Vernetzten Schweiz (bis 1914)
+    # darf dieser Lauf nicht überschreiben, darum nach .cache/reihen_b/data/ref/
+    parse_ptt.ROOT = CACHE / "reihen_b"
+    (parse_ptt.ROOT / "data" / "ref").mkdir(parents=True, exist_ok=True)
+    try:
+        parse_all(rows)
+    finally:
+        parse_ptt.ROOT = ROOT
     return rows
 
 
