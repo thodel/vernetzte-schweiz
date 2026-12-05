@@ -353,6 +353,10 @@ mittel, 128 schwach), Karte mit Linien und Saldo, nach Berufsklasse, Entfernung 
   - mehrdeutige Paare über Heimatort und Lebensdaten (klar vorne liegende sind seit 17.11. dabei);
   - Firmen mit neuem Sitz.
 
+**M11 — Migration nach 1914 (in Vorbereitung, 5.12.2026).** Ortswechsel 1915–1950 aus den jährlichen Telefonbüchern, mit den
+Personen bis 1914 als Anker. Lücken ab zwei Jahren gelten als unsicher und kommen in eine eigene Liste. Vorgehen, Quellenlage und offene
+Entscheide: [docs/migration_1950.md](docs/migration_1950.md); Seite `#/wanderungen?v=nach1914` (bisher nur Abdeckung und erste Messung).
+
 ## Offene Fragen
 
 1. ~~Lizenz der Daten~~ und 2. ~~Verknüpfungen ohne Lizenz~~: entschieden 11.11.2026. Die

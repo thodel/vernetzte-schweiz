@@ -394,3 +394,7 @@ a.hbar.on .fill { background: #d21938; }
 .fw-pair { margin: 2px 0; }
 .fw-text summary { cursor: pointer; color: #555; font-size: .9rem; }
 .card.eos .pill.fam { margin-left: 6px; }
+
+/* Migration nach 1914: Abdeckung je Jahr und Band */
+table.n14 td.n14-ocr { color: var(--muted); font-style: italic; }
+table.n14 td.n14-gap { color: #d21938; font-weight: 600; }

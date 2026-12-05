@@ -43,6 +43,7 @@ site:
 	$(PY) scripts/zuzuege.py site
 	$(PY) scripts/infrastruktur.py site
 	$(PY) scripts/durchdringung_bern.py site
+	$(PY) scripts/ptt_abdeckung.py site
 serve: site
 	cd site && python3 -m http.server 8000
 test:

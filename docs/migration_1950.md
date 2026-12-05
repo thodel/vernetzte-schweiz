@@ -1,0 +1,109 @@
+# Migration nach 1914 (M11, in Vorbereitung)
+
+Stand 5.12.2026. Die Seite zeigt den Stand unter `#/wanderungen?v=nach1914`.
+
+Bis 1914 verbindet die Vernetzte Schweiz Adress- und Telefonbücher. Danach gibt es hier keine Adressbücher mehr,
+aber die Telefonbücher der PTT erscheinen weiter **jedes Jahr** und für die **ganze Schweiz**, bis 1950. M11 verfolgt
+die Abonnentinnen und Abonnenten über 1914 hinaus von Jahr zu Jahr und fragt, wer den Ort wechselt. Das Vorgehen
+stützt sich vorrangig auf die Telefonbücher. Die Personen bis 1914 (Einheiten aus M3) dienen nur als Anker am Anfang.
+
+## Quellen
+
+| Jahre | Quelle | Stand 5.12.2026 |
+|---|---|---|
+| 1911–1937 | Charge B in `DHBern/PTT_phonebook_data_tsv` (`tsv/b*.tsv`): OCR, zu Einträgen zerlegt | vollständig, aber lückenhaft (unten) |
+| 1911–1937 | Neulesung mit qwen3.8-27b (thodel/ptt-phonebook-vlm), Forschungsspeicher `ptt-vlm-1911-1937/` | 93 Bände gelesen (`raw/`), noch keine Tabellen |
+| 1938–1950 | Neulesung mit qwen3.8-27b, `ptt-vlm-1938-1950/tables/` | 47 Bände, rund 6,3 Mio. Zeilen, fertig |
+
+Die Neulesung 1938–1950 erreichte in zwei vorregistrierten Stichproben 97,8 % und 98,1 % voll richtige Einträge
+(PREREGISTRATION_2 und _4 im Repo ptt-phonebook-vlm). Rund ein Fünftel der Zeilen trägt einen Prüfvermerk (`review`).
+
+**Abdeckung** (`scripts/ptt_abdeckung.py`, `data/norm/ptt_abdeckung_1950.json`): je Jahr und Band die Zahl der Einträge,
+je Jahr und Ort ebenso. Auffällig in Charge B:
+
+- **1931 fehlt Band 1** (u. a. Genf) ganz. Die Bilder sind da und neu gelesen; Charge B hat den Band nicht.
+- **1917–1919 ist Band 3** um rund ein Drittel kleiner als 1916 und 1920. Wahrscheinlich nicht ganz übernommen.
+- **1936 und 1937** haben in Charge B nur noch 1 316 und 933 Orte mit mindestens drei Einträgen (1935: 3 073). Das Feld
+  `Locality` ist dort offenbar meist leer oder falsch. Für die Ortsfrage taugt Charge B diese Jahre nicht.
+
+Daraus folgt: **1915–1937 erst mit den Tabellen der Neulesung**. Charge B dient bis dahin nur zum Erproben der Regeln.
+
+## Vorgehen
+
+### 1. Abonnentenreihen bilden (je Jahr zum nächsten)
+
+Eine **Reihe** ist ein Abonnent über die Jahre. Verbunden werden die Einträge zweier Jahrgänge mit diesen Belegen, stärkste zuerst:
+
+1. **Gleiche Telefonnummer** in derselben Netzgruppe, dazu verträglicher Name. Die Nummer bleibt meist jahrelang gleich und ist der
+   stärkste Beleg. Grenze: Netzumstellungen (Automatisierung der Zentralen in den 1920er- und 1930er-Jahren) vergeben neue Nummern;
+   sie werden je Netz erkannt (viele Nummern wechseln im selben Jahr) und dann über Name und Adresse überbrückt.
+2. **Name, Vorname, Adresse** (Strasse und Nummer) am selben Ort.
+3. **Name, Vorname, Beruf** am selben Ort, wenn der Name dort selten ist.
+
+Lesevarianten zählen als gleich, wenn sie die Regeln von M2/M3 erlauben (`link_ptt_ab.py`, `cluster.py`). Firmen, Ämter und
+Institutionen bilden eigene Reihen und gehen nicht in die Migration ein (wie in M10).
+
+### 2. Abdeckung prüfen, bevor etwas als Lücke gilt
+
+Fehlt eine Reihe in einem Jahr, zählt das nur als **Lücke der Person**, wenn ihr Ort in diesem Jahr vorliegt: Der Band erschien und
+wurde gelesen, und der Ort hat mindestens die Hälfte seiner Einträge aus den Nachbarjahren (`SEEN_SHARE` wie in M10). Sonst ist es
+eine **Lücke der Quelle** und wird überbrückt, ohne die Reihe abzuwerten.
+
+### 3. Lücken einstufen
+
+| Lücke (fehlende Jahre, Ort liegt vor) | Einstufung | Behandlung |
+|---|---|---|
+| 0 | durchgehend | sicher |
+| 1 | überbrückt | gilt als durchgehend. Meist ein Lesefehler oder ein ausgelassener Eintrag |
+| ≥ 2 | **unsicher** | Reihe wird an der Lücke **nicht** einfach verbunden. Die beiden Teile stehen als Paar in einer eigenen Liste, mit Länge der Lücke und Belegen. Mögliche Gründe: Aufenthalt im Ausland, bei Verwandten, Militärdienst, Telefon abgemeldet, Heirat (bei Frauen Namenswechsel), oder zwei verschiedene Personen |
+
+Erste Messung 1938–1950 (`data/norm/ptt_luecken_1938_1950.json`, exakter Schlüssel ohne unscharfen Abgleich): von 1,82 Mio.
+Übergängen von einem Jahr zum nächsten Vorkommen sind 81,2 % lückenlos, 10,8 % haben ein fehlendes Jahr, 8,0 % zwei oder mehr.
+Ein Teil davon sind Lesevarianten im Schlüssel. Wie viele, misst der Abgleich in Schritt 1, bevor Zahlen auf die Seite kommen.
+
+### 4. Ortswechsel erkennen
+
+Ein **Wechsel** liegt vor, wenn eine Reihe in Jahr *t* am Ort A und im Jahr *t+1* (oder nach einer überbrückten Lücke) am Ort B
+steht und beide Einträge durch Nummer, Adresse oder Beruf verbunden sind. Zusätzlich:
+
+- **Gemeinden:** Orte werden auf die Gemeinde zum Stichtag 1.1.1914 abgebildet (wie bisher), Eingemeindungen nach 1914 (z. B. Zürich
+  1934) zählen nicht als Umzug. Wer nur innerhalb der heutigen Gemeinde den Ort wechselt, erscheint getrennt («Nachbarort»).
+- **Gegenproben aus M10:** A erscheint später wieder am alten Ort; B stand schon vorher am neuen Ort; Nachbarorte unter 5 km sind oft
+  nur eine andere Ortszuweisung derselben Zeile (Rubrik des Telefonbuchs).
+- **Netzgruppe:** Ein Wechsel zwischen Bänden (z. B. von Band 1 nach Band 3) ist besonders interessant und wird eigens gezählt.
+
+### 5. Anschluss an die Zeit bis 1914
+
+Reihen, die 1911–1914 beginnen, werden über die Telefonbuch-Einträge mit den Einheiten aus M3 verbunden. So reicht ein Lebenslauf,
+wo die Belege tragen, vom Adressbuch des 19. Jahrhunderts bis 1950.
+
+### 6. Prüfen
+
+- Je Schritt eine Stichprobe am Seitenbild (IIIF der PTT), vorher festgelegt wie bei der Neulesung: Reihenbildung (verbundene
+  Jahrespaare), überbrückte Lücken (Lücke = 1), unsichere Lücken (≥ 2, getrennt), Ortswechsel.
+- Schwelle wie bei den Adressbüchern: mindestens 80 % richtig, sonst wird die Regel geändert oder die Stufe nicht gezeigt.
+- Gegentest: eine Reihe absichtlich mit einer Nachbarperson gleichen Namens verwechseln; die Regeln müssen das ablehnen.
+
+### 7. Seite
+
+Untertab **«Nach 1914»** im Bereich Migration (`#/wanderungen?v=nach1914`):
+
+1. Abdeckung je Jahr und Band (heute zu sehen).
+2. Ortswechsel 1915–1950: Liste und Karte wie «Zwischen Orten», mit Jahr, Stufe und Belegen.
+3. Eigene Liste **«Lücken ab zwei Jahren»**: die getrennten Teile, nach Länge der Lücke, mit dem Hinweis, was die Lücke bedeuten kann.
+4. Verläufe: Zahl der Wechsel je Jahr, getrennt nach Netzgruppen; Krisen- und Kriegsjahre fallen so auf (1918, 1930er, 1939–1945).
+
+## Umfang und Ablage
+
+Rund 9 Mio. Zeilen 1915–1950. Die Reihen und Wechsel gehören nicht als CSV ins Repo (GitHub-Grenze 100 MB je Datei): Rechnen auf dem
+Forschungsspeicher oder in `.cache/`, im Repo nur Zusammenfassungen (`data/norm/*.json`) und die Wechsel (`links/migration_1950.csv.gz`,
+geschätzt unter 20 MB).
+
+## Offen (Entscheide)
+
+1. **Persönlichkeitsschutz.** Wer 1950 im Telefonbuch steht, kann heute noch leben. Sollen Namen nach z. B. 1930 auf der Seite nur
+   als Zahl erscheinen, oder ganz?
+2. **Lizenz der Daten nach 1914.** Bis 1914 gemeinfrei und CC0. Für die Bände ab 1915 ist zu klären, unter welchen Bedingungen die PTT
+   die Daten freigibt (historic.localsearch zeigt sie öffentlich).
+3. **1915–1937:** abwarten, bis die Neulesung tabelliert ist (93 von 93 Bänden gelesen), oder vorher mit Charge B beginnen?
+4. **Frauen:** Der Namenswechsel bei Heirat bricht Reihen ab. Anschluss über M10b (Wege von Frauen) oder vorerst nur Männer und Firmen?
