@@ -165,12 +165,12 @@
   },
   "1875": {
    "personen": 15088,
-   "gebiet": 7512,
-   "neu_familie": 2722,
+   "gebiet": 7519,
+   "neu_familie": 2716,
    "witwe": 731,
    "bleibt": 2229,
    "haushalt": 359,
-   "neu": 1535,
+   "neu": 1534,
    "nicht_erfasst": [
     "Aussersihl",
     "Enge",
@@ -187,13 +187,26 @@
    "bleibt_mit_heimatort": 0,
    "bleibt_ausland": 0
   },
+  "1877": {
+   "personen": 17708,
+   "neu": 1498,
+   "neu_familie": 7003,
+   "bleibt": 7757,
+   "haushalt": 917,
+   "witwe": 533,
+   "nicht_erfasst": [],
+   "zuzug_mit_heimatort": 0,
+   "zuzug_ausland": 0,
+   "bleibt_mit_heimatort": 0,
+   "bleibt_ausland": 0
+  },
   "1885": {
-   "personen": 26502,
-   "neu": 4326,
-   "neu_familie": 14864,
-   "bleibt": 6054,
-   "witwe": 769,
-   "haushalt": 489,
+   "personen": 26500,
+   "neu": 4019,
+   "neu_familie": 11390,
+   "bleibt": 10064,
+   "witwe": 570,
+   "haushalt": 457,
    "nicht_erfasst": [],
    "zuzug_mit_heimatort": 1,
    "zuzug_ausland": 0,
@@ -201,12 +214,12 @@
    "bleibt_ausland": 0
   },
   "1900": {
-   "personen": 59267,
-   "neu": 11497,
-   "neu_familie": 33332,
-   "bleibt": 11674,
-   "witwe": 2259,
-   "haushalt": 505,
+   "personen": 59266,
+   "neu": 11484,
+   "neu_familie": 33025,
+   "bleibt": 12023,
+   "witwe": 2236,
+   "haushalt": 498,
    "nicht_erfasst": [],
    "zuzug_mit_heimatort": 1,
    "zuzug_ausland": 0,
@@ -227,9 +240,9 @@
    "bleibt_ausland": 0
   },
   "1902": {
-   "personen": 55289,
+   "personen": 55288,
    "bleibt": 49972,
-   "neu": 774,
+   "neu": 773,
    "neu_familie": 3655,
    "haushalt": 652,
    "witwe": 236,
@@ -240,9 +253,9 @@
    "bleibt_ausland": 0
   },
   "1903": {
-   "personen": 47402,
-   "bleibt": 43175,
-   "neu_familie": 3004,
+   "personen": 47401,
+   "bleibt": 43173,
+   "neu_familie": 3005,
    "haushalt": 322,
    "witwe": 105,
    "neu": 796,
@@ -254,10 +267,10 @@
   },
   "1904": {
    "personen": 46682,
-   "bleibt": 41614,
+   "bleibt": 41613,
    "neu": 1462,
    "haushalt": 331,
-   "neu_familie": 3097,
+   "neu_familie": 3098,
    "witwe": 178,
    "nicht_erfasst": [],
    "zuzug_mit_heimatort": 0,
@@ -266,10 +279,10 @@
    "bleibt_ausland": 0
   },
   "1905": {
-   "personen": 48046,
+   "personen": 48045,
    "bleibt": 41677,
    "neu_familie": 4697,
-   "neu": 993,
+   "neu": 992,
    "haushalt": 556,
    "witwe": 123,
    "nicht_erfasst": [],
@@ -344,11 +357,11 @@
    "bleibt_ausland": 0
   },
   "1911": {
-   "personen": 59504,
+   "personen": 59503,
    "bleibt": 52020,
    "haushalt": 913,
    "neu_familie": 5206,
-   "neu": 1299,
+   "neu": 1298,
    "witwe": 66,
    "nicht_erfasst": [],
    "zuzug_mit_heimatort": 3,
@@ -370,8 +383,8 @@
    "bleibt_ausland": 0
   },
   "1913": {
-   "personen": 61002,
-   "bleibt": 54180,
+   "personen": 61001,
+   "bleibt": 54179,
    "haushalt": 596,
    "neu_familie": 4687,
    "neu": 1471,

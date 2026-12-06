@@ -23,12 +23,12 @@
   "ptt_linked": 86527,
   "pairs": 3282684,
   "decisions": {
-   "zu-schwach": 497669,
+   "zu-schwach": 497676,
    "möglich": 254638,
-   "mehrdeutig": 451410,
+   "mehrdeutig": 451401,
    "wahrscheinlich": 589110,
    "kein-name": 647642,
-   "widerspruch": 529557,
+   "widerspruch": 529559,
    "sicher": 863440
   },
   "by_tier": {
@@ -96,21 +96,21 @@
  },
  "zuerich": {
   "ptt_entries": 64459,
-  "ptt_linked": 48833,
-  "pairs": 848179,
+  "ptt_linked": 48837,
+  "pairs": 848821,
   "decisions": {
-   "kein-name": 263201,
-   "möglich": 27591,
-   "zu-schwach": 133718,
-   "mehrdeutig": 159896,
-   "wahrscheinlich": 179345,
-   "widerspruch": 109328,
-   "sicher": 249335
+   "kein-name": 288265,
+   "möglich": 27904,
+   "zu-schwach": 146445,
+   "mehrdeutig": 170611,
+   "wahrscheinlich": 179394,
+   "widerspruch": 121812,
+   "sicher": 249349
   },
   "by_tier": {
-   "möglich": 41261,
-   "wahrscheinlich": 304748,
-   "sicher": 502170
+   "möglich": 41778,
+   "wahrscheinlich": 304841,
+   "sicher": 502202
   }
  }
 }

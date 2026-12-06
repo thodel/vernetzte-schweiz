@@ -227,6 +227,10 @@ Verknüpfung und Bau laufen durch.
   Einträge 2 876 554 → 3 172 388, Einheiten 881 615 → 904 583; Zürich mit Telefonbuch verknüpft 47 794 → 48 833;
   Wanderungen 1 274 → 1 349 (stark 204, mittel 861, schwach 284). Die Adressbuch-Einträge liegen neu je
   Stadt in `data/norm/ab_entries/<Stadt>.csv.gz`: gepackt waren es 91 MB, GitHub nimmt höchstens 100 MB je Datei.
+- ✔ 06.12.2026 **Zürich 1877** (adressbuecher-zuerich 31e65b8; Wochenlauf 1877–1899, qwen3.8, Stichprobe am Seitenbild 19/20):
+  23 218 Einträge (Einwohner 18 368, Berufsregister 4 851; im Berufsregister fehlen S. 247 und 298–301). Dazu in 1875/1885
+  Stockwerk und Gemeinde aus `building_no` genommen. Einträge 3 414 058 → 3 437 276, Einheiten 942 044 → 955 204; Zürich mit
+  Telefonbuch verknüpft 48 833 → 48 837; Wanderungen 1 405 → 1 406 (stark 229, mittel 893, schwach 284).
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).
 
 **M6 — Visualisierungen.** ✔ 10.11.2026: Karten «Wer bekam wann ein Telefon», «Berufe», «Namen» (`#/karten`), Berufssuche mit Karte und Quellenfilter in der Suche; [Aufbau und Messung](docs/karten.md). Umgesetzt sind die ersten drei Punkte; die weiteren Ideen bleiben offen. Nachgetragen: Regler für Jahre (ein Jahr oder Bereich) statt Zeiträumen, Quelle Telefon-/Adressbuch in «Berufe» und «Namen». Grundlage sind die Einheiten aus M3 (eine Person oder Firma

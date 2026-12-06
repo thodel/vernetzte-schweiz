@@ -216,7 +216,7 @@ files = [
 id = "zuerich"
 label = "Zürich"
 repo = "thodel/adressbuecher-zuerich"
-commit = "7dc6cb3adc8eadf7d373fc2a35b28eec8d5ad9d3"
+commit = "31e65b8d0b489a17575f7b40d33c8268039cf991"
 site = "https://thodel.github.io/adressbuecher-zuerich/"
 authority = "data/csv/10_authority_links.csv"
 # Gelesen mit qwen3.8 (ohne Nachkorrektur; Stichprobe der Verknüpfung in data/review/m5_zuerich.csv).
@@ -227,12 +227,15 @@ authority = "data/csv/10_authority_links.csv"
 # scripts/gemini/ im Zürcher Repo), dazu die Lückenseiten der Bände 1901–1914 und berichtigte Felder in allen Bänden: im
 # Berufsregister 1901–1917 ist die Zickzacklinie das Telefon (`phone_flag`) und nur der Stern mit v der Gewerbe-Verband,
 # «Part.» steht im Beruf, lange Firmennamen bleiben ganz.
+# Seit 31e65b8 auch 1877 (Wochenlauf 1877–1899, Stichprobe 19/20; im Berufsregister fehlen S. 247 und 298–301); Stockwerk und
+# alte Gemeinde stehen nicht mehr in building_no (auch 1875/1885).
 # Seit c2eabb4 je Band eine Datei (zusammen über 100 MB); 1900 hat kein Berufsregister.
 # Schema wie Aarau, dazu Spalte `district` (Kreis 1900/1914, alte Gemeinde 1867–1885, Grosse/Kleine Stadt 1859);
 # seit 3c1a6a7 ist 1914 in 12 015 Einträgen die gedruckte Hausnummer statt des Kreises in `building_no`.
 files = [
   { path = "data/csv/04_entries_1867.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1875.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1877.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1885.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1900.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1901.csv", kind = "einwohner" },
@@ -251,6 +254,7 @@ files = [
   { path = "data/csv/04_entries_1914.csv", kind = "einwohner" },
   { path = "data/csv/04_berufe_1867.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1875.csv",  kind = "berufe" },
+  { path = "data/csv/04_berufe_1877.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1885.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1901.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1902.csv",  kind = "berufe" },
