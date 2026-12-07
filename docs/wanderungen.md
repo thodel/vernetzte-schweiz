@@ -360,7 +360,7 @@ Namenszeilen und der Neulesung von Band 2c: **423 Paare** (50, 252, 121). Stand 
 Neulesung von Band 2b 1913/14 ([neulesung_2b.md](neulesung_2b.md)): **430 Paare** (50, 258, 122). Stand 20.11.2026,
 mit Zürich 1901: 482 Paare; nach der Neulesung von Band 2a 1911–1914 ([neulesung_2a.md](neulesung_2a.md)):
 **480 Paare** (57, 298, 125); mit den Ortschaften aus `data/ref/place_aliases.csv` (Wengen, Ostermundigen,
-Wabern …): **484 Paare** (56, 303, 125); mit Zürich 1902: **493 Paare** (58, 309, 126); mit Zürich 1903, 1904, 1907, 1909 und 1910: **524 Paare** (59, 336, 129); mit Zürich 1911: **526 Paare** (59, 336, 131); nach der Neulesung der Bände 1 und 3 1911–1914 ([neulesung_13.md](neulesung_13.md)): **557 Paare** (61, 367, 129); mit Montreux bei Le Châtelard-Montreux: **563 Paare** (62, 370, 131); mit Zürich 1913: **571 Paare** (66, 376, 129); mit Bern 1861 und 1862: **568 Paare** (66, 376, 126); mit Bern 1863 und 1865: **569 Paare** (65, 378, 126); mit Bern 1866, 1868, 1870, 1871, 1873, 1875, 1877 und 1879: **577 Paare** (65, 386, 126). Stand 04.12.2026, mit Basel 1865–1910 und Zürich 1905, 1906, 1908 und 1912: **1 349 Paare** (204, 861, 284; vor den vier Zürcher Bänden 1 274: 186, 815, 273). Stand 06.12.2026, mit Zürich 1877 (adressbuecher-zuerich 31e65b8): **1 406 Paare** (229, 893, 284; davor 1 405: 230, 889, 286).
+Wabern …): **484 Paare** (56, 303, 125); mit Zürich 1902: **493 Paare** (58, 309, 126); mit Zürich 1903, 1904, 1907, 1909 und 1910: **524 Paare** (59, 336, 129); mit Zürich 1911: **526 Paare** (59, 336, 131); nach der Neulesung der Bände 1 und 3 1911–1914 ([neulesung_13.md](neulesung_13.md)): **557 Paare** (61, 367, 129); mit Montreux bei Le Châtelard-Montreux: **563 Paare** (62, 370, 131); mit Zürich 1913: **571 Paare** (66, 376, 129); mit Bern 1861 und 1862: **568 Paare** (66, 376, 126); mit Bern 1863 und 1865: **569 Paare** (65, 378, 126); mit Bern 1866, 1868, 1870, 1871, 1873, 1875, 1877 und 1879: **577 Paare** (65, 386, 126). Stand 04.12.2026, mit Basel 1865–1910 und Zürich 1905, 1906, 1908 und 1912: **1 349 Paare** (204, 861, 284; vor den vier Zürcher Bänden 1 274: 186, 815, 273). Stand 06.12.2026, mit Zürich 1877 (adressbuecher-zuerich 31e65b8): **1 406 Paare** (229, 893, 284; davor 1 405: 230, 889, 286); mit Zürich 1878 und 1879 (5687200): **1 408 Paare** (233, 892, 283).
 
 **Stichprobe 6** (`data/review/m10_wanderungen_6.csv`, Seed 15) prüft, was neu dazukommt:
 30 der 110 Paare aus «klar vorn» und 3 Paare mit seltenem Beruf.
@@ -504,15 +504,17 @@ und ähnliche Familiennamen werden über eine Liste der Namen gesucht statt Eint
 
 | Band | Vorband | Personen | Zuzüge | davon Name neu | bleibt | Quartier im Vorband nicht erfasst |
 |---|---|---|---|---|---|---|
-| 1875 | 1867 | 15'088 | 4'250 (28 %) | 1'534 | 2'229 | 7'519 |
-| 1877 | 1875 | 17'708 | 8'501 (48 %) | 1'498 | 7'757 |  |
-| 1885 | 1877 | 26'500 | 15'409 (58 %) | 4'019 | 10'064 |  |
-| 1900 | 1885 | 59'266 | 44'509 (75 %) | 11'484 | 12'023 |  |
-| 1901 | 1900 | 62'528 | 10'898 (17 %) | 3'397 | 50'219 |  |
+| 1875 | 1867 | 15'088 | 4'252 (28 %) | 1'534 | 2'229 | 7'519 |
+| 1877 | 1875 | 17'709 | 8'506 (48 %) | 1'500 | 7'752 |  |
+| 1878 | 1877 | 20'015 | 3'699 (18 %) | 1'087 | 15'751 |  |
+| 1879 | 1878 | 21'504 | 3'472 (16 %) | 863 | 17'693 |  |
+| 1885 | 1879 | 26'500 | 13'683 (52 %) | 3'198 | 11'736 |  |
+| 1900 | 1885 | 59'266 | 44'131 (74 %) | 11'463 | 12'448 |  |
+| 1901 | 1900 | 62'528 | 10'898 (17 %) | 3'397 | 50'220 |  |
 | 1902 | 1901 | 55'288 | 4'428 (8 %) | 773 | 49'972 |  |
-| 1903 | 1902 | 47'401 | 3'801 (8 %) | 796 | 43'173 |  |
+| 1903 | 1902 | 47'401 | 3'802 (8 %) | 796 | 43'172 |  |
 | 1904 | 1903 | 46'682 | 4'560 (10 %) | 1'462 | 41'613 |  |
-| 1905 | 1904 | 48'045 | 5'689 (12 %) | 992 | 41'677 |  |
+| 1905 | 1904 | 48'045 | 5'690 (12 %) | 992 | 41'676 |  |
 | 1906 | 1905 | 47'236 | 4'377 (9 %) | 678 | 42'205 |  |
 | 1907 | 1906 | 50'774 | 6'894 (14 %) | 1'776 | 42'818 |  |
 | 1908 | 1907 | 51'790 | 5'249 (10 %) | 1'094 | 45'630 |  |
@@ -526,10 +528,10 @@ und ähnliche Familiennamen werden über eine Liste der Namen gesucht statt Eint
 - **1867 umfasst fast nur die Altstadt** (Quartier leer; Riesbach 111 Einträge gegen 1 571 im Jahr
   1875). Ein Quartier mit weniger als einem Viertel der Einträge im Vorband gilt als nicht erfasst;
   wer dort neu ist, hat den Status `gebiet` und zählt nicht als Zuzug.
-- **Bis 1900 liegen die Bände 8 bis 15 Jahre auseinander, ab 1901 liegt jeder Jahresband vor (Stand 04.12.2026, mit 1905, 1906, 1908 und 1912).** «Zuzug» heisst
+- **Bis 1900 liegen die Bände meist 6 bis 15 Jahre auseinander (1877–1879 jährlich, Stand 07.12.2026), ab 1901 liegt jeder Jahresband vor (Stand 04.12.2026, mit 1905, 1906, 1908 und 1912).** «Zuzug» heisst
   «neu seit dem Vorband» und schliesst Söhne ein, die einen eigenen Eintrag bekommen, ebenso Frauen, die neu
   unter eigenem Namen stehen. Mit den Jahresbänden liegt der Anteil bei 8 bis 17 %; solange 1905, 1906 und 1912
-  fehlten, waren es 1907 nach 1904 26 % und 1913 nach 1911 18 %, jetzt 14 % und 10 %.
+  fehlten, waren es 1907 nach 1904 26 % und 1913 nach 1911 18 %, jetzt 14 % und 10 %. Auch 1878 und 1879 liegen mit 18 und 16 % in dieser Grösse.
 - **Nach der Eingemeindung 1893** wurden Strassen umbenannt: 1885→1900 trägt die Strasse bei 9 % der
   verknüpften Paare bei (1 083 von 11 674), zwischen den Jahresbänden ab 1901 bei 73–82 % (1913→1914:
   43 550 von 55 267). Vor 1900 hängt die Verknüpfung an Name, Vorname und Beruf.

@@ -231,6 +231,10 @@ Verknüpfung und Bau laufen durch.
   23 218 Einträge (Einwohner 18 368, Berufsregister 4 851; im Berufsregister fehlen S. 247 und 298–301). Dazu in 1875/1885
   Stockwerk und Gemeinde aus `building_no` genommen. Einträge 3 414 058 → 3 437 276, Einheiten 942 044 → 955 204; Zürich mit
   Telefonbuch verknüpft 48 833 → 48 837; Wanderungen 1 405 → 1 406 (stark 229, mittel 893, schwach 284).
+- ✔ 07.12.2026 **Zürich 1878 und 1879** (adressbuecher-zuerich 5687200; Wochenlauf 1877–1899, qwen3.8, Stichproben am Seitenbild
+  17/20 und 16/20; 1880 abgelehnt mit 15/20): Einträge 3 437 276 → 3 492 773, Einheiten 955 204 → 969 522; Zürich mit Telefonbuch
+  verknüpft 48 837 → 48 853; Wanderungen 1 406 → 1 408 (stark 233, mittel 892, schwach 283). Zuzüge Zürich 1878 18 %, 1879 16 %;
+  1885 jetzt mit Vorband 1879 (52 %).
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).
 
 **M6 — Visualisierungen.** ✔ 10.11.2026: Karten «Wer bekam wann ein Telefon», «Berufe», «Namen» (`#/karten`), Berufssuche mit Karte und Quellenfilter in der Suche; [Aufbau und Messung](docs/karten.md). Umgesetzt sind die ersten drei Punkte; die weiteren Ideen bleiben offen. Nachgetragen: Regler für Jahre (ein Jahr oder Bereich) statt Zeiträumen, Quelle Telefon-/Adressbuch in «Berufe» und «Namen». Grundlage sind die Einheiten aus M3 (eine Person oder Firma
