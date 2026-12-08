@@ -235,6 +235,11 @@ Verknüpfung und Bau laufen durch.
   17/20 und 16/20; 1880 abgelehnt mit 15/20): Einträge 3 437 276 → 3 492 773, Einheiten 955 204 → 969 522; Zürich mit Telefonbuch
   verknüpft 48 837 → 48 853; Wanderungen 1 406 → 1 408 (stark 233, mittel 892, schwach 283). Zuzüge Zürich 1878 18 %, 1879 16 %;
   1885 jetzt mit Vorband 1879 (52 %).
+- ✔ 08.12.2026 **Zürich 1880–1883** und 1878/1879 berichtigt (adressbuecher-zuerich e1ed4e1; Wochenlauf 1877–1899, qwen3.8,
+  Stichproben am Seitenbild 18/20, 18/20, 16/20, 16/20; 1880, 1881, 1878 und 1879 mit Abgleich gegen die Nachbarbände):
+  Einträge 3 492 773 → 3 620 688, Einheiten 969 522 → 990 434; Zürich mit Telefonbuch verknüpft 48 853 → 49 001; Wanderungen
+  1 408 → 1 416 (stark 239, mittel 895, schwach 282). Zuzüge Zürich 1880 17 %, 1881 18 %, 1882 17 %, 1883 18 %; 1885 jetzt mit
+  Vorband 1883 (28 % statt 52 %).
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).
 
 **M6 — Visualisierungen.** ✔ 10.11.2026: Karten «Wer bekam wann ein Telefon», «Berufe», «Namen» (`#/karten`), Berufssuche mit Karte und Quellenfilter in der Suche; [Aufbau und Messung](docs/karten.md). Umgesetzt sind die ersten drei Punkte; die weiteren Ideen bleiben offen. Nachgetragen: Regler für Jahre (ein Jahr oder Bereich) statt Zeiträumen, Quelle Telefon-/Adressbuch in «Berufe» und «Namen». Grundlage sind die Einheiten aus M3 (eine Person oder Firma
