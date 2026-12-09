@@ -28,7 +28,9 @@ Berufe übersetzt (feine Liste, scripts/occupations_fine.py):
 - `berufe.json`: `k` = [Schlüssel, Gruppe, deutsch, französisch, italienisch, englisch] je
   Beruf; `v` = {Berufswort ohne Akzente: [Schlüssel, …]} für alle Wörter des Berufsfelds,
   die einen Beruf der Liste nennen («horloger» → uhrmacher).
-  `n` = {Schlüssel: Zahl der Einheiten mit diesem Beruf} (Übersicht der häufigsten Berufe in der Berufssuche).
+  `n` = {Schlüssel: Zahl der Einheiten mit diesem Beruf} (Übersicht der häufigsten Berufe in der Berufssuche);
+  `t` = Verlauf: `y0` erstes Jahr, `all` = Einheiten je Jahr (in einem Telefon- oder Adressbuch dieses Jahres), `k` =
+  {Schlüssel: Einheiten mit diesem Beruf je Jahr}; die Seite zeigt den Anteil.
 - `fk/<Schlüssel ohne Akzente>.json.gz`: je Beruf alle Einheiten damit, Zeilen wie in `ow/` (`e`).
 - In `ow/` steht an siebter Stelle jeder Zeile die Liste der Berufe (Schlüssel).
 Überall stehen Schlüssel, keine laufenden Nummern: Kommt ein Beruf dazu, passen Dateien aus
@@ -55,6 +57,7 @@ from occupations_fine import FINE, LABELS, fine  # noqa: E402
 import re  # noqa: E402
 
 # Wörter im Berufsfeld, die keinen Beruf nennen
+Y0, Y1 = 1860, 1914                # Verlauf der Berufe (berufe.json `t`)
 OCC_STOP = {"wohnung", "wohng", "bureau", "buero", "burean", "und", "appartement", "appart", "filiale", "magazin",
             "lager", "privat", "derselbe", "dieselbe", "dasselbe", "siehe", "voir", "aussi", "auch", "unter", "sous",
             "frau", "herrn", "fils", "sohn", "sohne", "freres", "nachf", "succ", "cie", "comp", "rue", "strasse",
@@ -95,6 +98,8 @@ def main() -> None:
     vocab: dict[str, set] = defaultdict(set)
     vocab_seen: set[str] = set()
     fk_rows: dict[str, dict] = defaultdict(dict)
+    per_year = [0] * (Y1 - Y0 + 1)
+    fk_year: dict[str, list] = defaultdict(lambda: [0] * (Y1 - Y0 + 1))
     for s in open_csv(NORM / "entities.csv.gz"):
         if s["municipality"] not in idx:
             continue
@@ -121,6 +126,11 @@ def main() -> None:
         if row:
             for k in keys:
                 fk_rows[k][s["entity_id"]] = row
+            for yr in ya:                                  # Verlauf: Einheiten je Jahr, alle und je Beruf
+                if Y0 <= yr <= Y1:
+                    per_year[yr - Y0] += 1
+                    for k in keys:
+                        fk_year[k][yr - Y0] += 1
         c = classify(s["occupations"], s["name"] if firm else "")
         span = lambda ys: [min(ys), max(ys)] if ys else [0, 0]  # noqa: E731
         ent.append([p, *span(y["ptt"]), *span(y["ab"]), int(firm), ckey.get(c, -1)])
@@ -156,7 +166,8 @@ def main() -> None:
         dump(OUT / "ow" / f"{k}.json.gz", {"w": dict(words), "e": ow_ent[k]})
     dump(OUT / "berufe.json", {"k": [[k, g, *LABELS[k]] for k, g, _ in FINE],
                                "v": {w: sorted(v) for w, v in sorted(vocab.items()) if w not in OCC_STOP},
-                               "n": {k: len(rows) for k, rows in sorted(fk_rows.items())}})
+                               "n": {k: len(rows) for k, rows in sorted(fk_rows.items())},
+                               "t": {"y0": Y0, "all": per_year, "k": {k: v for k, v in sorted(fk_year.items())}}})
     shutil.rmtree(OUT / "fk", ignore_errors=True)
     for k, rows in fk_rows.items():
         dump(OUT / "fk" / f"{fold(k)}.json.gz", rows)

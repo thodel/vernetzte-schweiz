@@ -820,5 +820,10 @@
   "n14_mig_caveat": "Ces chiffres sont des déménagements attestés, une borne inférieure et non un taux : qui indique sa profession autrement ou porte un nom fréquent n’est pas relié, et les inscriptions sans commune sûre ne comptent pas. Un changement de moins de 5 km ou à l’intérieur de la commune actuelle (Berne–Bümpliz) compte comme localité voisine et n’est pas compté. L’échantillon a été vérifié sur le texte des inscriptions, pas encore sur l’image de la page. Une liste nominative suivra dès que la licence des données postérieures à 1914 sera clarifiée.",
   "pg_occ_top_h": "Professions les plus fréquentes",
   "pg_occ_top_p": "Personnes et entreprises par profession dans tous les annuaires téléphoniques et d’adresses 1860–1914, selon la liste traduite des professions (une entité peut avoir plusieurs professions). Un clic cherche la profession dans toutes les langues.",
-  "pg_occ_top_click": "Chercher cette profession"
+  "pg_occ_top_click": "Chercher cette profession",
+  "pg_occ_time_h": "Évolution des professions",
+  "pg_occ_time_p": "Part de toutes les personnes et entreprises inscrites cette année-là dans un annuaire téléphonique ou d’adresses. Les annuaires disponibles changent d’une année à l’autre (des villes s’ajoutent, les annuaires téléphoniques grandissent) ; les sauts peuvent donc venir des sources. Les années de moins de 20 000 inscriptions sont omises (avant 1875 presque toutes : selon l’année, seul l’annuaire d’une ville est disponible). Afficher ou masquer les professions ci-dessous ; un point cherche la profession cette année-là.",
+  "pg_occ_time_on": "Afficher dans l’évolution",
+  "pg_occ_time_off": "Masquer de l’évolution",
+  "pg_occ_time_max": "Dix professions au plus à la fois ; en masquer une d’abord"
 }

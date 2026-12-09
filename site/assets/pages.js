@@ -727,6 +727,42 @@
     const words = [own, ...[2, 3, 4, 5].map(c => r[c])].flatMap(x => (x || "").split(/[,\s/()]+/)).filter(w => w.length >= 4);
     return words.find(w => { const v = B.v[fold(w)]; return v && v.length === 1 && v[0] === k; }) || own.split(/[,\s]+/)[0];
   };
+  // Verlauf der Berufe: Anteil an allen Personen und Firmen eines Jahres (berufe.json `t`), Berufe per Klick ein- und aus-
+  // blenden. Farben werden beim Einblenden vergeben und bleiben beim Beruf, solange er gezeigt wird (höchstens 10).
+  const occTimeline = (B, keys) => {
+    const T = B.t, chart = el("div", { class: "chart" }), legend = el("div", { class: "chips" });
+    const color = new Map();
+    keys.slice(0, 5).forEach((k, i) => color.set(k, LINE_COLORS[i]));
+    const draw = () => {
+      const series = keys.filter(k => color.has(k) && T.k[k]).map(k => ({
+        name: occLabel(k), color: color.get(k), key: k,
+        pts: T.k[k].map((c, i) => [T.y0 + i, T.all[i] >= MIN_YEAR ? c / T.all[i] : 0]).filter(p => T.all[p[0] - T.y0] >= MIN_YEAR) }));
+      const first = T.all.findIndex(c => c >= MIN_YEAR);
+      lineChart(chart, series, { share: true, x0: T.y0 + Math.max(0, first), x1: T.y0 + T.all.length - 1, label: t.pg_occ_time_h,
+        fmt: v => `${(v * 100).toLocaleString(lang, { maximumFractionDigits: 1 })} %`,
+        href: (sr, pt) => `#/suche?b=${encodeURIComponent(occWord(B, sr.key))}&a=${pt[0]}&z=${pt[0]}&u=1` });
+      legend.replaceChildren(...keys.map(k => {
+        const on = color.has(k);
+        const a = el("a", { href: "#", class: "chip" + (on ? " on" : ""), "aria-pressed": on ? "true" : "false",
+          style: on ? `--chip:${color.get(k)}` : "", title: on ? t.pg_occ_time_off : t.pg_occ_time_on }, el("span", { class: "sw" }), occLabel(k));
+        a.addEventListener("click", e => {
+          e.preventDefault();
+          if (color.has(k)) color.delete(k);
+          else {
+            const free = LINE_COLORS.find(c => ![...color.values()].includes(c));
+            if (!free) { a.title = t.pg_occ_time_max; return; }
+            color.set(k, free);
+          }
+          draw();
+        });
+        return a;
+      }));
+    };
+    requestAnimationFrame(draw);                   // erst zeichnen, wenn der Behälter eine Breite hat
+    return [el("h2", {}, t.pg_occ_time_h), el("p", { class: "sub" }, t.pg_occ_time_p), chart, legend];
+  };
+  const MIN_YEAR = 20000;                          // dünn belegte Jahre (vor 1875 je nach Stadt 6 000–20 000) lassen den Anteil springen
+
   const occOverview = () => {
     const box = el("section", { class: "occ-overview" });
     occList().then(B => {
@@ -736,6 +772,7 @@
       box.append(el("h2", {}, t.pg_occ_top_h), el("p", { class: "sub" }, t.pg_occ_top_p),
         hbars(rows.map(([k, c]) => [occLabel(k), c, "", `#/suche?b=${encodeURIComponent(occWord(B, k))}&u=1`])));
       box.querySelectorAll("a.hbar").forEach(a => { a.title = t.pg_occ_top_click; });
+      if (B.t) box.append(...occTimeline(B, rows.map(([k]) => k)));
     }).catch(() => {});
     return box;
   };
