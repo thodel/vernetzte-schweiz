@@ -28,6 +28,7 @@ Berufe übersetzt (feine Liste, scripts/occupations_fine.py):
 - `berufe.json`: `k` = [Schlüssel, Gruppe, deutsch, französisch, italienisch, englisch] je
   Beruf; `v` = {Berufswort ohne Akzente: [Schlüssel, …]} für alle Wörter des Berufsfelds,
   die einen Beruf der Liste nennen («horloger» → uhrmacher).
+  `n` = {Schlüssel: Zahl der Einheiten mit diesem Beruf} (Übersicht der häufigsten Berufe in der Berufssuche).
 - `fk/<Schlüssel ohne Akzente>.json.gz`: je Beruf alle Einheiten damit, Zeilen wie in `ow/` (`e`).
 - In `ow/` steht an siebter Stelle jeder Zeile die Liste der Berufe (Schlüssel).
 Überall stehen Schlüssel, keine laufenden Nummern: Kommt ein Beruf dazu, passen Dateien aus
@@ -154,7 +155,8 @@ def main() -> None:
     for k, words in ow_words.items():
         dump(OUT / "ow" / f"{k}.json.gz", {"w": dict(words), "e": ow_ent[k]})
     dump(OUT / "berufe.json", {"k": [[k, g, *LABELS[k]] for k, g, _ in FINE],
-                               "v": {w: sorted(v) for w, v in sorted(vocab.items()) if w not in OCC_STOP}})
+                               "v": {w: sorted(v) for w, v in sorted(vocab.items()) if w not in OCC_STOP},
+                               "n": {k: len(rows) for k, rows in sorted(fk_rows.items())}})
     shutil.rmtree(OUT / "fk", ignore_errors=True)
     for k, rows in fk_rows.items():
         dump(OUT / "fk" / f"{fold(k)}.json.gz", rows)

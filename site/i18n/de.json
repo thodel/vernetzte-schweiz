@@ -817,5 +817,8 @@
   "n14_h_loss": "Verluste",
   "n14_place": "Gemeinde",
   "n14_net": "Saldo",
-  "n14_mig_caveat": "Die Zahlen sind belegte Umzüge, eine Untergrenze, keine Umzugsrate: Wer den Beruf anders angibt oder einen häufigen Namen trägt, wird nicht angeschlossen, und Einträge ohne sicher zugeordnete Gemeinde zählen nicht. Ein Wechsel unter 5 km oder innerhalb der heutigen Gemeinde (Bern–Bümpliz) gilt als Nachbarort und zählt nicht. Die Stichprobe ist am Text der Einträge geprüft, noch nicht am Seitenbild. Eine Liste mit Namen folgt, sobald die Lizenz der Daten nach 1914 geklärt ist."
+  "n14_mig_caveat": "Die Zahlen sind belegte Umzüge, eine Untergrenze, keine Umzugsrate: Wer den Beruf anders angibt oder einen häufigen Namen trägt, wird nicht angeschlossen, und Einträge ohne sicher zugeordnete Gemeinde zählen nicht. Ein Wechsel unter 5 km oder innerhalb der heutigen Gemeinde (Bern–Bümpliz) gilt als Nachbarort und zählt nicht. Die Stichprobe ist am Text der Einträge geprüft, noch nicht am Seitenbild. Eine Liste mit Namen folgt, sobald die Lizenz der Daten nach 1914 geklärt ist.",
+  "pg_occ_top_h": "Häufigste Berufe",
+  "pg_occ_top_p": "Personen und Firmen je Beruf in allen Telefon- und Adressbüchern 1860–1914, nach der übersetzten Berufsliste (eine Einheit kann mehrere Berufe haben). Ein Klick sucht den Beruf in allen Sprachen.",
+  "pg_occ_top_click": "Diesen Beruf suchen"
 }
