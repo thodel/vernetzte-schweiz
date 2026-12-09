@@ -817,5 +817,8 @@
   "n14_h_loss": "Losses",
   "n14_place": "Municipality",
   "n14_net": "Balance",
-  "n14_mig_caveat": "These are attested moves, a lower bound, not a migration rate: people who state their occupation differently or have a common surname are not linked, and entries without a securely assigned municipality do not count. A change under 5 km or within today’s municipality (Bern–Bümpliz) counts as a neighbouring place and is not counted. The sample was checked against the text of the entries, not yet against the page image. A list with names will follow once the licence of the post-1914 data is settled."
+  "n14_mig_caveat": "These are attested moves, a lower bound, not a migration rate: people who state their occupation differently or have a common surname are not linked, and entries without a securely assigned municipality do not count. A change under 5 km or within today’s municipality (Bern–Bümpliz) counts as a neighbouring place and is not counted. The sample was checked against the text of the entries, not yet against the page image. A list with names will follow once the licence of the post-1914 data is settled.",
+  "pg_occ_top_h": "Most frequent occupations",
+  "pg_occ_top_p": "People and firms per occupation in all telephone and address books 1860–1914, by the translated list of occupations (one entity can have several). A click searches the occupation in all languages.",
+  "pg_occ_top_click": "Search this occupation"
 }

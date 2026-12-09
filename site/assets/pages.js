@@ -718,6 +718,28 @@
       }));
   };
 
+  // Übersicht unten auf der Berufssuche: die häufigsten Berufe der feinen Liste (berufe.json `n` = Einheiten je Beruf),
+  // in der Sprache der Seite; ein Klick sucht den Beruf mit Übersetzungen (u=1)
+  // Suchwort für einen Beruf: ein Wort seiner Bezeichnungen, das in der Liste nur diesen Beruf meint («Privat, Rentier»
+  // → «Rentier»; «Privat» fände auch Privatlehrer); sonst das erste Wort der Bezeichnung in der Sprache der Seite
+  const occWord = (B, k) => {
+    const r = B.byKey.get(k), own = occLabel(k);
+    const words = [own, ...[2, 3, 4, 5].map(c => r[c])].flatMap(x => (x || "").split(/[,\s/()]+/)).filter(w => w.length >= 4);
+    return words.find(w => { const v = B.v[fold(w)]; return v && v.length === 1 && v[0] === k; }) || own.split(/[,\s]+/)[0];
+  };
+  const occOverview = () => {
+    const box = el("section", { class: "occ-overview" });
+    occList().then(B => {
+      if (!B.n) return;
+      const rows = Object.entries(B.n).filter(([k]) => B.byKey.has(k) && occLabel(k)).sort((x, y) => y[1] - x[1]).slice(0, 40);
+      if (!rows.length) return;
+      box.append(el("h2", {}, t.pg_occ_top_h), el("p", { class: "sub" }, t.pg_occ_top_p),
+        hbars(rows.map(([k, c]) => [occLabel(k), c, "", `#/suche?b=${encodeURIComponent(occWord(B, k))}&u=1`])));
+      box.querySelectorAll("a.hbar").forEach(a => { a.title = t.pg_occ_top_click; });
+    }).catch(() => {});
+    return box;
+  };
+
   async function occSearch(params) {
     const b = params.get("b") || "", m = params.get("m") || "", src = params.get("s") || "", nm = params.get("q") || "";
     const tr = params.get("u") === "1";
@@ -748,7 +770,8 @@
       el("div", { class: "searchbar" }, input, muni, perSel, srcSel),
       el("label", { class: "check fuzzy" }, trIn, " ", el("b", {}, t.pg_tr), " ", el("span", { class: "muted" }, t.pg_tr_hint)),
       el("details", { class: "filters", ...(nm ? { open: "" } : {}) }, el("summary", {}, t.pg_more_filters_occ),
-        el("div", { class: "controls" }, el("label", { class: "ctl wide" }, el("span", {}, t.pg_name), nameIn))), out);
+        el("div", { class: "controls" }, el("label", { class: "ctl wide" }, el("span", {}, t.pg_name), nameIn))), out,
+      occOverview());
     const f = focusPlace === "job" ? nameIn : focusPlace ? muni : input;
     f.focus(); f.setSelectionRange(f.value.length, f.value.length);
     const toks = b.split(/[\s,;]+/).map(fold).filter(w => w.length >= 3);
