@@ -216,7 +216,7 @@ files = [
 id = "zuerich"
 label = "Zürich"
 repo = "thodel/adressbuecher-zuerich"
-commit = "e1ed4e13383bb5c531d490f58334e91592613161"
+commit = "9b1c2cac06382148b2d6a432ac6332c56f06dc84"
 site = "https://thodel.github.io/adressbuecher-zuerich/"
 authority = "data/csv/10_authority_links.csv"
 # Gelesen mit qwen3.8 (ohne Nachkorrektur; Stichprobe der Verknüpfung in data/review/m5_zuerich.csv).
@@ -232,6 +232,8 @@ authority = "data/csv/10_authority_links.csv"
 # Seit 5687200 auch 1878 und 1879 (Wochenlauf 1877–1899, Stichproben 17/20 und 16/20); 1880 abgelehnt (15/20).
 # Seit e1ed4e1 auch 1880–1883 (Stichproben 18/20, 18/20, 16/20, 16/20; 1880 und 1881 mit Abgleich gegen die Nachbarbände,
 # scripts/nachbarbaende.py) und 1878/1879 mit demselben Abgleich berichtigt (6a7ff88, je 17/20).
+# Seit 9b1c2ca auch 1884 und 1886–1891 (Stichproben 16/20, 17/20, 18/20, 16/20, 17/20, 19/20, 18/20; alle mit Abgleich
+# gegen die Nachbarbände, 046096f und a2f769c).
 # Seit c2eabb4 je Band eine Datei (zusammen über 100 MB); 1900 hat kein Berufsregister.
 # Schema wie Aarau, dazu Spalte `district` (Kreis 1900/1914, alte Gemeinde 1867–1885, Grosse/Kleine Stadt 1859);
 # seit 3c1a6a7 ist 1914 in 12 015 Einträgen die gedruckte Hausnummer statt des Kreises in `building_no`.
@@ -245,7 +247,14 @@ files = [
   { path = "data/csv/04_entries_1881.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1882.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1883.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1884.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1885.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1886.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1887.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1888.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1889.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1890.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1891.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1900.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1901.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1902.csv", kind = "einwohner" },
@@ -270,7 +279,14 @@ files = [
   { path = "data/csv/04_berufe_1881.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1882.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1883.csv",  kind = "berufe" },
+  { path = "data/csv/04_berufe_1884.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1885.csv",  kind = "berufe" },
+  { path = "data/csv/04_berufe_1886.csv",  kind = "berufe" },
+  { path = "data/csv/04_berufe_1887.csv",  kind = "berufe" },
+  { path = "data/csv/04_berufe_1888.csv",  kind = "berufe" },
+  { path = "data/csv/04_berufe_1889.csv",  kind = "berufe" },
+  { path = "data/csv/04_berufe_1890.csv",  kind = "berufe" },
+  { path = "data/csv/04_berufe_1891.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1901.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1902.csv",  kind = "berufe" },
   { path = "data/csv/04_berufe_1904.csv",  kind = "berufe" },

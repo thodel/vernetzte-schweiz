@@ -20,21 +20,21 @@
  },
  "basel": {
   "ptt_entries": 98294,
-  "ptt_linked": 86508,
-  "pairs": 3280993,
+  "ptt_linked": 86505,
+  "pairs": 3280237,
   "decisions": {
-   "zu-schwach": 497660,
-   "möglich": 254627,
-   "mehrdeutig": 451401,
-   "wahrscheinlich": 588829,
-   "kein-name": 648193,
-   "widerspruch": 529499,
-   "sicher": 863257
+   "zu-schwach": 497678,
+   "möglich": 254596,
+   "mehrdeutig": 451005,
+   "wahrscheinlich": 588668,
+   "kein-name": 648277,
+   "widerspruch": 530042,
+   "sicher": 863200
   },
   "by_tier": {
-   "möglich": 412579,
-   "wahrscheinlich": 1082823,
-   "sicher": 1785591
+   "möglich": 412513,
+   "wahrscheinlich": 1082285,
+   "sicher": 1785439
   }
  },
  "baden": {
@@ -59,19 +59,19 @@
  "bern": {
   "ptt_entries": 54818,
   "ptt_linked": 27065,
-  "pairs": 101765,
+  "pairs": 101744,
   "decisions": {
    "kein-name": 387157,
-   "wahrscheinlich": 16496,
-   "möglich": 25358,
-   "zu-schwach": 185309,
-   "mehrdeutig": 166786,
-   "widerspruch": 83637,
+   "wahrscheinlich": 16487,
+   "möglich": 25355,
+   "zu-schwach": 185327,
+   "mehrdeutig": 166752,
+   "widerspruch": 83665,
    "sicher": 12345
   },
   "by_tier": {
-   "wahrscheinlich": 31202,
-   "möglich": 41759,
+   "wahrscheinlich": 31184,
+   "möglich": 41756,
    "sicher": 28804
   }
  },
@@ -96,21 +96,21 @@
  },
  "zuerich": {
   "ptt_entries": 64459,
-  "ptt_linked": 49001,
-  "pairs": 878331,
+  "ptt_linked": 49271,
+  "pairs": 973388,
   "decisions": {
-   "kein-name": 422122,
-   "möglich": 41487,
-   "zu-schwach": 218371,
-   "mehrdeutig": 246463,
-   "wahrscheinlich": 181650,
-   "widerspruch": 193000,
-   "sicher": 249488
+   "kein-name": 559992,
+   "möglich": 86471,
+   "zu-schwach": 293538,
+   "mehrdeutig": 337745,
+   "wahrscheinlich": 191694,
+   "widerspruch": 263543,
+   "sicher": 249569
   },
   "by_tier": {
-   "möglich": 66991,
-   "wahrscheinlich": 308823,
-   "sicher": 502517
+   "möglich": 143276,
+   "wahrscheinlich": 327381,
+   "sicher": 502731
   }
  }
 }
