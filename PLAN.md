@@ -245,6 +245,10 @@ Verknüpfung und Bau laufen durch.
   3 891 889, Einheiten 990 434 → 1 056 298; Zürich mit Telefonbuch verknüpft 49 001 → 49 271; Wanderungen 1 416 → 1 452
   (stark 249, mittel 919, schwach 284). Zuzüge Zürich 1884 21 %, 1886 17 %, 1887 17 %, 1888 15 %, 1889 14 %, 1890 15 %,
   1891 14 %; 1885 jetzt mit Vorband 1884 (15 % statt 28 %).
+- ✔ 10.12.2026 **Zürich 1892 und 1893** (adressbuecher-zuerich 0a395e9; Wochenlauf 1877–1899, qwen3.8, Stichproben am
+  Seitenbild 17/20 und 19/20; mit Abgleich gegen die Nachbarbände): Einträge 3 891 889 → 3 982 756, Einheiten 1 056 298 →
+  1 083 150; Zürich mit Telefonbuch verknüpft 49 271 → 49 316; Wanderungen 1 452 → 1 463 (stark 247, mittel 937, schwach 279).
+  Zuzüge Zürich 1892 20 %, 1893 18 %; 1900 jetzt mit Vorband 1893 (60 % statt 66 %).
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).
 
 **M6 — Visualisierungen.** ✔ 10.11.2026: Karten «Wer bekam wann ein Telefon», «Berufe», «Namen» (`#/karten`), Berufssuche mit Karte und Quellenfilter in der Suche; [Aufbau und Messung](docs/karten.md). Umgesetzt sind die ersten drei Punkte; die weiteren Ideen bleiben offen. Nachgetragen: Regler für Jahre (ein Jahr oder Bereich) statt Zeiträumen, Quelle Telefon-/Adressbuch in «Berufe» und «Namen». Grundlage sind die Einheiten aus M3 (eine Person oder Firma
