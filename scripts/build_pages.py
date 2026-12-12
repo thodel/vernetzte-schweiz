@@ -43,7 +43,7 @@ from occupations_fine import fine  # noqa: E402
 OUT = ROOT / "site" / "data"
 SMALL_PLACE = 50  # Gemeinden mit weniger Einheiten zeigt die Suche nur mit Gemeinde ganz (site/assets/pages.js)
 KIND_LABEL = {"einwohner": "Einwohner", "berufe": "Berufe", "bewohner": "Gebäude", "behoerden": "Behörden",
-              "gemeinden": "Waadtländer Gemeinden"}
+              "eigentuemer": "Hauseigentümer", "gemeinden": "Waadtländer Gemeinden"}
 
 
 def fold(s: str) -> str:

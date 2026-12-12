@@ -5,6 +5,8 @@ Was «Vernetzte Schweiz» von einer Quelle übernimmt und in welcher Form. Die A
 die vereinheitlichten Tabellen nach `data/norm/`. Die Quell-Repos müssen dafür nichts
 ändern; eine neue Stadt braucht nur einen Eintrag in `sources.toml`, solange sie das
 CSV-Schema von [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau/blob/main/docs/schema.md) einhält.
+Steht die Strasse in einer anderen Spalte, nennt der Dateieintrag sie mit `street = "<Spalte>"`
+(Lausanne `05_rues_1907.csv`: `street_name`, der blosse Name wie im Einwohnerteil).
 
 Alle Dateien: UTF-8, Komma, Kopfzeile. Zeitfenster 1860–1914 (`[window]`); was ausserhalb
 liegt, wird nicht übernommen (Basel 1841 und 1850 fallen dadurch weg).
@@ -29,7 +31,7 @@ liest den Ordner als eine Tabelle, sortiert nach `id`.
 |---|---|
 | `id` | siehe oben |
 | `city`, `volume` | Stadt-Id aus `sources.toml`, Band (Jahr) |
-| `kind` | `einwohner`, `berufe`, `bewohner` (Bewohner unter einem Gebäude), `behoerden` (Amtsträger; Basel, aus `30_authority_candidates.csv`, Id `<cand_id>-<Band>`) |
+| `kind` | `einwohner`, `berufe`, `bewohner` (Bewohner unter einem Gebäude), `eigentuemer` (Hauseigentümer aus den Häuserverzeichnissen; Bern 1883, 1900), `behoerden` (Amtsträger; Basel, aus `30_authority_candidates.csv`, Id `<cand_id>-<Band>`) |
 | `page` | PDF-Seite im Band |
 | `entry_type` | `person` / `firma` |
 | `surname`, `alliance_name`, `maiden_name`, `forename`, `title`, `civil_status` | wie in der Quelle; `surname` mit geerbtem Familiennamen gefüllt, wo die Quelle ihn nur über den Gedankenstrich hat |

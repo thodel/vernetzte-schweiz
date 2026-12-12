@@ -32,7 +32,7 @@ def visible(row: dict) -> bool:
     return not (row.get("hls_check") or "").strip().lower().startswith("falsch")
 
 
-def entry(city: str, kind: str, r: dict, label: str = "") -> dict:
+def entry(city: str, kind: str, r: dict, label: str = "", street_field: str = "street_raw") -> dict:
     occupation = (r.get("occupation_raw") or "").strip()
     if not occupation and kind == "berufe":
         occupation = (r.get("heading") or "").strip()
@@ -51,7 +51,7 @@ def entry(city: str, kind: str, r: dict, label: str = "") -> dict:
         "civil_status": r.get("civil_status", ""),
         "occupation": occupation,
         "origin": r.get("origin_raw", ""),
-        "street": r.get("street_raw", ""),
+        "street": r.get(street_field, ""),  # sources.toml: street = "<Spalte>", sonst street_raw
         "building_no": r.get("building_no", ""),
         "building_no_system": r.get("building_no_system", ""),
         "phone_flag": r.get("phone_flag", ""),
@@ -100,7 +100,7 @@ def main() -> None:
                 if not in_window(r.get("volume", ""), cfg):
                     stats[(cid, "ausserhalb Zeitfenster")] += 1
                     continue
-                e = entry(cid, f["kind"], r, c["label"])
+                e = entry(cid, f["kind"], r, c["label"], f.get("street", "street_raw"))
                 if not e["municipality"]:
                     stats[(cid, "ohne Gemeinde")] += 1
                     continue

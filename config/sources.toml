@@ -16,7 +16,7 @@ year_to = 1914
 id = "aarau"
 label = "Aarau"
 repo = "thodel/adressbuecher-aarau"
-commit = "236d006b04706ecf5d704a0c781d14c310a9346f"
+commit = "770137119af6d7d87296e4265679a394c8a0557a"
 site = "https://thodel.github.io/adressbuecher-aarau/"
 authority = "data/csv/10_authority_links.csv"
 # Verzeichnis der neuen Hausnumerierung 1900 (neue Nr. → alte Nr.): Telefonbücher ab 1900 nummerieren neu,
@@ -155,7 +155,7 @@ files = [
 id = "bern"
 label = "Bern"
 repo = "thodel/adressbuecher-bern"
-commit = "69bd7da131de6e2d45a6c7f3f20b619e0d891608"
+commit = "8c9ee4190ae6835d7dd04629a88dfc90eeed692d"
 site = "https://thodel.github.io/adressbuecher-bern/"
 authority = "data/csv/10_authority_links.csv"
 # Eine Datei je Band seit 3d4382e. 1883–84, 1900 gelesen mit qwen3.8 (Stichprobe 83–84 % voll korrekt);
@@ -195,13 +195,16 @@ files = [
   { path = "data/csv/04_berufe_1883.csv",  kind = "berufe" },
   { path = "data/csv/04_entries_1900.csv", kind = "einwohner" },
   { path = "data/csv/04_berufe_1900.csv",  kind = "berufe" },
+  # Häuser- und Eigentümerverzeichnisse (seit 8c9ee41, adressbuecher-bern #3): ein Eintrag je Eigentümer und Haus
+  { path = "data/csv/05_haeuser_1883.csv", kind = "eigentuemer" },
+  { path = "data/csv/05_haeuser_1900.csv", kind = "eigentuemer" },
 ]
 
 [[city]]
 id = "lausanne"
 label = "Lausanne"
 repo = "thodel/adressbuecher-lausanne"
-commit = "e4981566d02e2c4c3899910f00f9889861312fba"
+commit = "725757906cc653e83c227a620fe142cc2323a3ab"
 site = "https://thodel.github.io/adressbuecher-lausanne/"
 authority = "data/csv/10_authority_links.csv"
 # Indicateur vaudois; gelesen mit qwen3.8 (ohne Nachkorrektur). 1907 dazu die übrigen Waadtländer
@@ -210,6 +213,9 @@ files = [
   { path = "data/csv/04_entries.csv",   kind = "einwohner" },
   { path = "data/csv/04_berufe.csv",    kind = "berufe" },
   { path = "data/csv/04_gemeinden.csv", kind = "gemeinden" },
+  # Strassen- und Häuserverzeichnis 1907 (seit 7257579, Gemini-Lesung mit Fettdruck, adressbuecher-lausanne #2): Eigentümer und Bewohner je Haus;
+  # Strasse als blosser Name («Académie»), wie im Einwohnerteil
+  { path = "data/csv/05_rues_1907.csv", kind = "bewohner", street = "street_name" },
 ]
 
 [[city]]
