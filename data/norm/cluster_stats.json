@@ -1,23 +1,23 @@
 {
- "records": 3982756,
- "entities": 1083150,
- "entities_multi": 563530,
- "records_in_multi": 3463136,
- "with_ptt_and_ab": 25080,
- "span_10y": 78402,
+ "records": 4245067,
+ "entities": 1137692,
+ "entities_multi": 586745,
+ "records_in_multi": 3694120,
+ "with_ptt_and_ab": 25189,
+ "span_10y": 83997,
  "edges": {
-  "vereinigt": 2899606,
-  "witwe": 56537,
-  "gleichzeitig": 462199,
-  "nachfolger": 87171,
-  "allianzname": 316171,
-  "schon": 12000645,
-  "vorname": 171004
+  "vereinigt": 3107375,
+  "witwe": 57210,
+  "gleichzeitig": 485367,
+  "nachfolger": 90195,
+  "allianzname": 348987,
+  "schon": 12737863,
+  "vorname": 186815
  },
- "m2_edges": 3232227,
+ "m2_edges": 3292507,
  "by_kind": {
-  "person": 1007864,
-  "firma": 75286
+  "person": 1061632,
+  "firma": 76060
  },
- "largest": 447
+ "largest": 621
 }

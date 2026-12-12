@@ -249,6 +249,12 @@ Verknüpfung und Bau laufen durch.
   Seitenbild 17/20 und 19/20; mit Abgleich gegen die Nachbarbände): Einträge 3 891 889 → 3 982 756, Einheiten 1 056 298 →
   1 083 150; Zürich mit Telefonbuch verknüpft 49 271 → 49 316; Wanderungen 1 452 → 1 463 (stark 247, mittel 937, schwach 279).
   Zuzüge Zürich 1892 20 %, 1893 18 %; 1900 jetzt mit Vorband 1893 (60 % statt 66 %).
+- ✔ 12.12.2026 **Zürich 1895–1898** (adressbuecher-zuerich 179b29b; Wochenlauf 1877–1899, qwen3.8, Stichproben am
+  Seitenbild 19/20, 19/20, 17/20 und 16/20; Kreis I–V vor der Strasse, Abgleich gegen die Nachbarbände ohne Rubriknamen;
+  1894 fehlt, Stichprobe 15/20; in 1898 fehlen die Berufsseiten 660 und 769–779): Einträge 3 982 756 → 4 245 067, Einheiten
+  1 083 150 → 1 137 692; Zürich mit Telefonbuch verknüpft 49 316 → 49 503; Wanderungen 1 463 → 1 536 (stark 266, mittel 996,
+  schwach 274). Zuzüge Zürich 1895 43 % (Vorband 1893, zwei Jahre und neue Kreise), 1896 17 %, 1897 16 %, 1898 15 %; 1900
+  jetzt mit Vorband 1898 (25 % statt 60 %). Die Kette lief unter Speichermangel vom 11.12. 09:34 bis 12.12. 11:14 MEZ.
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).
 
 **M6 — Visualisierungen.** ✔ 10.11.2026: Karten «Wer bekam wann ein Telefon», «Berufe», «Namen» (`#/karten`), Berufssuche mit Karte und Quellenfilter in der Suche; [Aufbau und Messung](docs/karten.md). Umgesetzt sind die ersten drei Punkte; die weiteren Ideen bleiben offen. Nachgetragen: Regler für Jahre (ein Jahr oder Bereich) statt Zeiträumen, Quelle Telefon-/Adressbuch in «Berufe» und «Namen». Grundlage sind die Einheiten aus M3 (eine Person oder Firma
