@@ -259,6 +259,13 @@ Lieutenant» 1905 ↔ «Studer-Steinhäuslin, Bernh., Sohn, Apotheker» 1875) od
 über 20 und mehr Jahre ohne gleiche Adresse. Wie in Zürich erreicht `möglich` die 80 % nur
 im günstigen Fall.
 
+**Neu seit 12.12.2026, noch nicht gemessen:** die Hauseigentümer von Bern 1883 und 1900 und das Strassen- und
+Häuserverzeichnis von Lausanne 1907. Bern: verknüpfte Einträge 27 065 → 27 885, Paare 101 744 → 108 631; Lausanne
+12 589 → 12 771 und 27 474 → 32 404. Ein Blick auf 22 zufällige neue Paare ohne Seitenbild (Seed 20261212): Bern `sicher`
+6 von 6 plausibel; in Lausanne sind Firmen und Ladeninhaber zu grosszügig verbunden («Bonnard et Picot, architectes» ↔
+«Bonnard frères, négociants» als `sicher`, «Imprimerie A. Petter» ↔ «Imprimerie ouvrière» als `wahrscheinlich`). Die Anteile
+in der Tabelle gelten für Lausanne darum nur ohne dieses Verzeichnis.
+
 **Lausanne.** Keine Stufe ist fehlerfrei. Die sechs Fehler:
 - dreimal die Ehefrau statt des Mannes (Nr. 470, 483, 515): zweimal die Folgezeile
   «— — dame, blanchisseuse, m. a.» unter dem Mann (Familienname und Adresse, kein Vorname),

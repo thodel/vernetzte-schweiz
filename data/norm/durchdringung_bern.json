@@ -749,18 +749,18 @@
    "nummern": 1785,
    "person": 1227,
    "person_sektor_1": 13,
-   "person_sektor_2": 340,
+   "person_sektor_2": 342,
    "person_sektor_3": 614,
-   "person_sektor_keine": 160,
+   "person_sektor_keine": 161,
    "person_sektor_ohne": 21,
-   "person_sektor_unbestimmt": 79,
+   "person_sektor_unbestimmt": 76,
    "person_wohnung": 159,
    "sektor_1": 17,
-   "sektor_2": 433,
+   "sektor_2": 435,
    "sektor_3": 880,
-   "sektor_keine": 182,
+   "sektor_keine": 183,
    "sektor_ohne": 22,
-   "sektor_unbestimmt": 93,
+   "sektor_unbestimmt": 90,
    "spezerei": 35
   },
   "1910": {
@@ -784,18 +784,18 @@
    "nummern": 3464,
    "person": 2268,
    "person_sektor_1": 17,
-   "person_sektor_2": 624,
+   "person_sektor_2": 627,
    "person_sektor_3": 1133,
    "person_sektor_keine": 326,
    "person_sektor_ohne": 30,
-   "person_sektor_unbestimmt": 138,
+   "person_sektor_unbestimmt": 135,
    "person_wohnung": 361,
    "sektor_1": 21,
-   "sektor_2": 779,
+   "sektor_2": 782,
    "sektor_3": 1664,
    "sektor_keine": 382,
    "sektor_ohne": 33,
-   "sektor_unbestimmt": 157,
+   "sektor_unbestimmt": 154,
    "spezerei": 52
   }
  },
@@ -887,9 +887,9 @@
    "je_100_1885": 1.9,
    "ab_1900": 5132,
    "ab_quote_1900": 39.0,
-   "tel_1900": 433,
+   "tel_1900": 435,
    "tel_quote_1900": 3.3,
-   "je_100_1900": 8.4
+   "je_100_1900": 8.5
   },
   {
    "gruppe": "3. Sektor",
@@ -937,8 +937,8 @@
    "telefonbuecher": "1884/1885/1886",
    "gruppe": "Personen im Einwohnerverzeichnis",
    "personen": 7681,
-   "mit_telefon": 111,
-   "anteil_prozent": 1.4
+   "mit_telefon": 100,
+   "anteil_prozent": 1.3
   },
   {
    "band": "1883–84",
@@ -953,16 +953,16 @@
    "telefonbuecher": "1884/1885/1886",
    "gruppe": "2. Sektor",
    "personen": 2862,
-   "mit_telefon": 28,
-   "anteil_prozent": 0.98
+   "mit_telefon": 22,
+   "anteil_prozent": 0.77
   },
   {
    "band": "1883–84",
    "telefonbuecher": "1884/1885/1886",
    "gruppe": "3. Sektor",
    "personen": 3259,
-   "mit_telefon": 64,
-   "anteil_prozent": 2.0
+   "mit_telefon": 57,
+   "anteil_prozent": 1.7
   },
   {
    "band": "1883–84",
@@ -977,16 +977,16 @@
    "telefonbuecher": "1884/1885/1886",
    "gruppe": "Angabe ohne Sektor",
    "personen": 208,
-   "mit_telefon": 6,
-   "anteil_prozent": 2.9
+   "mit_telefon": 7,
+   "anteil_prozent": 3.4
   },
   {
    "band": "1883–84",
    "telefonbuecher": "1884/1885/1886",
    "gruppe": "keine Angabe",
    "personen": 868,
-   "mit_telefon": 10,
-   "anteil_prozent": 1.2
+   "mit_telefon": 11,
+   "anteil_prozent": 1.3
   },
   {
    "band": "1883–84",
@@ -1001,16 +1001,16 @@
    "telefonbuecher": "1884/1885/1886",
    "gruppe": "Witwen",
    "personen": 426,
-   "mit_telefon": 6,
-   "anteil_prozent": 1.4
+   "mit_telefon": 8,
+   "anteil_prozent": 1.9
   },
   {
    "band": "1883–84",
    "telefonbuecher": "1884/1885/1886",
    "gruppe": "Ärzte (mit Titel «Dr. med.»)",
    "personen": 50,
-   "mit_telefon": 7,
-   "anteil_prozent": 14.0
+   "mit_telefon": 8,
+   "anteil_prozent": 16.0
   },
   {
    "band": "1883–84",
@@ -1025,40 +1025,40 @@
    "telefonbuecher": "1900/1901",
    "gruppe": "Personen im Einwohnerverzeichnis",
    "personen": 13987,
-   "mit_telefon": 941,
-   "anteil_prozent": 6.7
+   "mit_telefon": 907,
+   "anteil_prozent": 6.5
   },
   {
    "band": "1900",
    "telefonbuecher": "1900/1901",
    "gruppe": "1. Sektor",
    "personen": 218,
-   "mit_telefon": 13,
-   "anteil_prozent": 6.0
+   "mit_telefon": 11,
+   "anteil_prozent": 5.0
   },
   {
    "band": "1900",
    "telefonbuecher": "1900/1901",
    "gruppe": "2. Sektor",
    "personen": 4897,
-   "mit_telefon": 281,
-   "anteil_prozent": 5.7
+   "mit_telefon": 272,
+   "anteil_prozent": 5.6
   },
   {
    "band": "1900",
    "telefonbuecher": "1900/1901",
    "gruppe": "3. Sektor",
    "personen": 6228,
-   "mit_telefon": 523,
-   "anteil_prozent": 8.4
+   "mit_telefon": 501,
+   "anteil_prozent": 8.0
   },
   {
    "band": "1900",
    "telefonbuecher": "1900/1901",
    "gruppe": "ohne Erwerb (Privatier, Rentier)",
    "personen": 785,
-   "mit_telefon": 37,
-   "anteil_prozent": 4.7
+   "mit_telefon": 36,
+   "anteil_prozent": 4.6
   },
   {
    "band": "1900",
@@ -1081,32 +1081,32 @@
    "telefonbuecher": "1900/1901",
    "gruppe": "Frauen",
    "personen": 3142,
-   "mit_telefon": 81,
-   "anteil_prozent": 2.6
+   "mit_telefon": 77,
+   "anteil_prozent": 2.5
   },
   {
    "band": "1900",
    "telefonbuecher": "1900/1901",
    "gruppe": "Witwen",
    "personen": 1219,
-   "mit_telefon": 45,
-   "anteil_prozent": 3.7
+   "mit_telefon": 41,
+   "anteil_prozent": 3.4
   },
   {
    "band": "1900",
    "telefonbuecher": "1900/1901",
    "gruppe": "Ärzte (mit Titel «Dr. med.»)",
    "personen": 121,
-   "mit_telefon": 55,
-   "anteil_prozent": 45.5
+   "mit_telefon": 56,
+   "anteil_prozent": 46.3
   },
   {
    "band": "1900",
    "telefonbuecher": "1900/1901",
    "gruppe": "Spezereihandlungen",
    "personen": 134,
-   "mit_telefon": 34,
-   "anteil_prozent": 25.4
+   "mit_telefon": 33,
+   "anteil_prozent": 24.6
   }
  ],
  "stichprobe": {

@@ -255,6 +255,11 @@ Verknüpfung und Bau laufen durch.
   1 083 150 → 1 137 692; Zürich mit Telefonbuch verknüpft 49 316 → 49 503; Wanderungen 1 463 → 1 536 (stark 266, mittel 996,
   schwach 274). Zuzüge Zürich 1895 43 % (Vorband 1893, zwei Jahre und neue Kreise), 1896 17 %, 1897 16 %, 1898 15 %; 1900
   jetzt mit Vorband 1898 (25 % statt 60 %). Die Kette lief unter Speichermangel vom 11.12. 09:34 bis 12.12. 11:14 MEZ.
+- ✔ 12.12.2026 **Aarau 7701371, Bern 8c9ee41, Lausanne 7257579** neu gepinnt: Hauseigentümer Bern 1883 und 1900 (Art `eigentuemer`),
+  Strassen- und Häuserverzeichnis Lausanne 1907: Einträge 4 245 067 → 4 266 776, Einheiten 1 137 692 → 1 149 246; Wanderungen
+  1 536 → 1 544 (stark 268, mittel 1 002, schwach 274). `cluster.py` braucht 4,4 GB und 13 Minuten statt Stunden (Ausgabe
+  bytegleich geprüft). Nach `hls` die `wanderungen` nochmals rechnen: sie lesen `hls_candidates.csv.gz`.
+- offen: Lausanne 1907 (Häuserverzeichnis) messen; Firmen sind dort zu grosszügig verbunden (docs/verknuepfung.md).
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).
 
 **M6 — Visualisierungen.** ✔ 10.11.2026: Karten «Wer bekam wann ein Telefon», «Berufe», «Namen» (`#/karten`), Berufssuche mit Karte und Quellenfilter in der Suche; [Aufbau und Messung](docs/karten.md). Umgesetzt sind die ersten drei Punkte; die weiteren Ideen bleiben offen. Nachgetragen: Regler für Jahre (ein Jahr oder Bereich) statt Zeiträumen, Quelle Telefon-/Adressbuch in «Berufe» und «Namen». Grundlage sind die Einheiten aus M3 (eine Person oder Firma

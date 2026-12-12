@@ -1,21 +1,21 @@
 {
  "aarau": {
   "ptt_entries": 4681,
-  "ptt_linked": 3902,
-  "pairs": 36179,
+  "ptt_linked": 3901,
+  "pairs": 36182,
   "decisions": {
-   "möglich": 3855,
-   "sicher": 7298,
-   "kein-name": 17390,
+   "möglich": 3841,
+   "sicher": 7308,
+   "kein-name": 17403,
    "widerspruch": 5906,
-   "mehrdeutig": 7732,
-   "wahrscheinlich": 5785,
-   "zu-schwach": 8206
+   "mehrdeutig": 7706,
+   "wahrscheinlich": 5809,
+   "zu-schwach": 8199
   },
   "by_tier": {
-   "möglich": 6786,
-   "sicher": 16921,
-   "wahrscheinlich": 12472
+   "möglich": 6758,
+   "sicher": 16931,
+   "wahrscheinlich": 12493
   }
  },
  "basel": {
@@ -58,40 +58,40 @@
  },
  "bern": {
   "ptt_entries": 54818,
-  "ptt_linked": 27065,
-  "pairs": 101744,
+  "ptt_linked": 27885,
+  "pairs": 108631,
   "decisions": {
-   "kein-name": 387157,
-   "wahrscheinlich": 16487,
-   "möglich": 25355,
-   "zu-schwach": 185326,
-   "mehrdeutig": 166753,
-   "widerspruch": 83665,
-   "sicher": 12345
+   "kein-name": 386035,
+   "wahrscheinlich": 15134,
+   "möglich": 24923,
+   "zu-schwach": 183646,
+   "mehrdeutig": 168627,
+   "widerspruch": 83354,
+   "sicher": 15369
   },
   "by_tier": {
-   "wahrscheinlich": 31184,
-   "möglich": 41756,
-   "sicher": 28804
+   "wahrscheinlich": 29778,
+   "möglich": 41464,
+   "sicher": 37389
   }
  },
  "lausanne": {
   "ptt_entries": 36529,
-  "ptt_linked": 12589,
-  "pairs": 27474,
+  "ptt_linked": 12771,
+  "pairs": 32404,
   "decisions": {
-   "wahrscheinlich": 8469,
-   "möglich": 4214,
-   "kein-name": 19818,
-   "zu-schwach": 6598,
-   "mehrdeutig": 4937,
-   "widerspruch": 7114,
+   "wahrscheinlich": 8728,
+   "zu-schwach": 7170,
+   "kein-name": 18961,
+   "mehrdeutig": 5239,
+   "möglich": 4219,
+   "widerspruch": 6833,
    "sicher": 2327
   },
   "by_tier": {
-   "wahrscheinlich": 16013,
-   "möglich": 6819,
-   "sicher": 4642
+   "wahrscheinlich": 19683,
+   "möglich": 7413,
+   "sicher": 5308
   }
  },
  "zuerich": {
