@@ -35,7 +35,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from cluster import street  # noqa: E402
-from common import NORM, ROOT, open_csv  # noqa: E402
+from common import NORM, ROOT, iter_csv, open_csv  # noqa: E402
 from fuzzy import key_of_label  # noqa: E402
 from link_ptt_ab import VARIANTS, house, num  # noqa: E402
 from occupations_fine import fine  # noqa: E402
@@ -94,8 +94,8 @@ def main() -> None:
         cfg = tomllib.load(f)
     vol_urls = {c["id"]: c.get("volume_urls", {}) for c in cfg["city"]}
     city_label = {c["id"]: c["label"] for c in cfg["city"]}
-    summ = {s["entity_id"]: s for s in open_csv(NORM / "entities.csv.gz")}
-    member = {m["record_id"]: m["entity_id"] for m in open_csv(ROOT / "links" / "entities.csv.gz")}
+    summ = {s["entity_id"]: s for s in iter_csv(NORM / "entities.csv.gz")}
+    member = {m["record_id"]: m["entity_id"] for m in iter_csv(ROOT / "links" / "entities.csv.gz")}
     auth = {a["entity_id"]: a for a in open_csv(ROOT / "links" / "authority.csv")}
     # Elites suisses (UNIL): Personenseiten zu einer Wikidata-Kennung (scripts/elites_suisses.py)
     es: dict[str, list] = defaultdict(list)
@@ -126,7 +126,7 @@ def main() -> None:
 
     # Telefonbücher
     ptt_by_id = {}
-    for r in open_csv(NORM / "ptt_entries.csv.gz"):
+    for r in iter_csv(NORM / "ptt_entries.csv.gz"):
         muni = r["municipality_1914"]
         if muni and r["place_confidence"] in ("hoch", "mittel"):
             place_years[muni][int(r["year"])] += 1
@@ -152,7 +152,7 @@ def main() -> None:
 
     # Adressbücher
     ab_text = {}  # nur der Text: mit ganzen Zeilen (4,2 Mio. Einträge) reichte der Speicher des Pages-Laufs nicht mehr (12.12.2026)
-    for r in open_csv(NORM / "ab_entries"):
+    for r in iter_csv(NORM / "ab_entries"):
         ab_text[r["id"]] = r["text"]
         eid = member.get(r["id"])
         if not eid:
@@ -170,7 +170,7 @@ def main() -> None:
 
     # mögliche weitere Adressbuch-Einträge (M2-Paare ausserhalb der Einheit)
     maybe: dict[str, list] = defaultdict(list)
-    for l in open_csv(ROOT / "links" / "ptt_ab.csv.gz"):
+    for l in iter_csv(ROOT / "links" / "ptt_ab.csv.gz"):
         eid = member.get(l["ptt_id"])
         if eid and member.get(l["ab_id"]) != eid and l["ab_id"] in ab_text:
             maybe[eid].append({"id": l["ab_id"], "y": int(l["ab_volume"]), "tier": l["tier"], "t": ab_text[l["ab_id"]]})

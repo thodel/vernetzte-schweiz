@@ -40,7 +40,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import NORM, ROOT, open_csv, write_csv  # noqa: E402
+from common import NORM, ROOT, iter_csv, open_csv, write_csv  # noqa: E402
 from authority import OCC_GROUPS  # noqa: E402
 from link_ptt_ab import compare_forenames, forename_tokens, nkey  # noqa: E402
 from occupations import _PATTERNS as OCC_PATTERNS  # noqa: E402
@@ -161,12 +161,12 @@ def main(path: Path = HLS_CSV) -> None:
     editions: dict[str, set[int]] = defaultdict(set)
     bfs_of: dict[str, str] = {}
     size: Counter = Counter()
-    for r in open_csv(NORM / "ptt_entries.csv.gz"):
+    for r in iter_csv(NORM / "ptt_entries.csv.gz"):
         if r["bfs_today"] and r["place_confidence"] in ("hoch", "mittel"):
             editions[r["bfs_today"]].add(int(r["year"]))
             bfs_of.setdefault(r["municipality_1914"], r["bfs_today"])
             size[r["municipality_1914"]] += 1
-    for m in open_csv(ROOT / "links" / "entities.csv.gz"):
+    for m in iter_csv(ROOT / "links" / "entities.csv.gz"):
         if m["source"] == "ab" and m["municipality"] in bfs_of:
             editions[bfs_of[m["municipality"]]].add(int(m["year"]))
     gaz = gazetteer(set(bfs_of))
@@ -178,7 +178,7 @@ def main(path: Path = HLS_CSV) -> None:
     # Einheiten je BFS und Familienname
     idx: dict[tuple[str, str], list[dict]] = defaultdict(list)
     by_surname: dict[str, list[dict]] = defaultdict(list)
-    for s in open_csv(NORM / "entities.csv.gz"):
+    for s in iter_csv(NORM / "entities.csv.gz"):
         if s["kind"] != "person" or not s["bfs_today"]:
             continue
         s["_years"] = {int(y) for y in s["years"].split() if y.isdigit()} or {int(s["first_year"]), int(s["last_year"])}

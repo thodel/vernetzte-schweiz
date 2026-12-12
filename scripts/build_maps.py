@@ -50,7 +50,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from build_pages import OUT, dump, fnv, fold, name_shard, src_flag  # noqa: E402
-from common import NORM, ROOT, open_csv  # noqa: E402
+from common import NORM, ROOT, iter_csv  # noqa: E402
 from occupations import CLASSES, classify  # noqa: E402
 from occupations_fine import FINE, LABELS, fine  # noqa: E402
 
@@ -69,7 +69,7 @@ def main() -> None:
     geo: dict[str, list] = defaultdict(lambda: [0.0, 0.0, 0])
     canton: dict[str, str] = {}
     editions: dict[str, set] = defaultdict(set)
-    for r in open_csv(NORM / "ptt_entries.csv.gz"):
+    for r in iter_csv(NORM / "ptt_entries.csv.gz"):
         muni = r["municipality_1914"]
         if not muni or r["place_confidence"] not in ("hoch", "mittel"):
             continue
@@ -81,7 +81,7 @@ def main() -> None:
             g[1] += float(r["lon"])
             g[2] += 1
     years: dict[str, dict[str, set]] = defaultdict(lambda: {"ptt": set(), "ab": set()})
-    for m in open_csv(ROOT / "links" / "entities.csv.gz"):
+    for m in iter_csv(ROOT / "links" / "entities.csv.gz"):
         years[m["entity_id"]][m["source"]].add(int(m["year"]))
 
     names = sorted((m for m in geo if geo[m][2]), key=fold)
@@ -100,7 +100,7 @@ def main() -> None:
     fk_rows: dict[str, dict] = defaultdict(dict)
     per_year = [0] * (Y1 - Y0 + 1)
     fk_year: dict[str, list] = defaultdict(lambda: [0] * (Y1 - Y0 + 1))
-    for s in open_csv(NORM / "entities.csv.gz"):
+    for s in iter_csv(NORM / "entities.csv.gz"):
         if s["municipality"] not in idx:
             continue
         p = idx[s["municipality"]]

@@ -19,7 +19,7 @@ import csv
 import json
 from collections import Counter, defaultdict
 
-from common import NORM, ROOT, open_csv
+from common import NORM, ROOT, iter_csv, open_csv
 from link_ptt_ab import LINKS, TIERS, firm_key, nkey
 
 REVIEW = ROOT / "data" / "review" / "m2_stichprobe.csv"
@@ -49,9 +49,9 @@ def precision() -> dict:
 
 
 def recall(links: list[dict]) -> list[dict]:
-    ab = [r for r in open_csv(NORM / "ab_entries") if r["city"] == "aarau"]
+    ab = [r for r in iter_csv(NORM / "ab_entries") if r["city"] == "aarau"]
     ptt_years: dict[str, set[int]] = defaultdict(set)
-    for r in open_csv(NORM / "ptt_entries.csv.gz"):
+    for r in iter_csv(NORM / "ptt_entries.csv.gz"):
         if r["municipality_1914"] == "Aarau":
             for k in {nkey(r["surname"]), firm_key(r["name1"])} - {""}:
                 ptt_years[k].add(int(r["year"]))

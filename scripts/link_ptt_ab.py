@@ -22,7 +22,7 @@ from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import NORM, ROOT, config, fetch, open_csv, read_csv, write_csv  # noqa: E402
+from common import NORM, ROOT, config, fetch, iter_csv, open_csv, read_csv, write_csv  # noqa: E402
 from parse_ptt import FIRM, street_key  # noqa: E402
 
 LINKS = ROOT / "links"
@@ -648,7 +648,7 @@ def main() -> None:
         city_of[r["municipality"]] = r["city"]
     cities = {c["id"]: c for c in cfg["city"]}
     by_city = defaultdict(list)
-    for r in open_csv(NORM / "ptt_entries.csv.gz"):
+    for r in iter_csv(NORM / "ptt_entries.csv.gz"):
         c = cities.get(city_of.get(r["municipality_1914"], ""))
         if c and r["place_confidence"] in ("hoch", "mittel") and prepare_ptt(r):
             by_city[c["id"]].append(r)

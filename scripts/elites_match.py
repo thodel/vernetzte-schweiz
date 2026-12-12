@@ -41,7 +41,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import NORM, ROOT, open_csv, write_csv  # noqa: E402
+from common import NORM, ROOT, iter_csv, open_csv, write_csv  # noqa: E402
 from link_ptt_ab import RANK, compare_forenames, forename_tokens, nkey  # noqa: E402
 from migration import WIDOW, sex  # noqa: E402
 
@@ -100,7 +100,7 @@ def main() -> None:
             groups[m["es_id"]].append((m["group"], int(m["start"] or 0), int(m["end"] or 0)))
     linked_qids = {a["qid"] for a in open_csv(ROOT / "links" / "authority.csv")}
 
-    ents = [e for e in open_csv(NORM / "entities.csv.gz") if e["kind"] == "person"]
+    ents = [e for e in iter_csv(NORM / "entities.csv.gz") if e["kind"] == "person"]
     n_surname = Counter(nkey(e["surname"]) for e in ents)
     by_sk: dict[str, list] = defaultdict(list)
     for e in ents:

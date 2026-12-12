@@ -23,7 +23,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import NORM, ROOT, open_csv, write_csv  # noqa: E402
+from common import NORM, ROOT, iter_csv, open_csv, write_csv  # noqa: E402
 
 REVIEWS = {1: ROOT / "data" / "review" / "elites_kandidaten.csv", 2: ROOT / "data" / "review" / "elites_kandidaten_2.csv"}
 SEEDS = {1: 30, 2: 31}
@@ -38,7 +38,7 @@ def draw(nr: int = 1) -> None:
     groups: dict[str, list] = defaultdict(list)
     for m in open_csv(NORM / "elites_suisses_mitglied.csv.gz"):
         groups[m["es_id"]].append(f"{m['role'] + ' ' if m['role'] else ''}{m['group']} {m['start']}–{m['end']}".strip())
-    ents = {e["entity_id"]: e for e in open_csv(NORM / "entities.csv.gz") if e["entity_id"] in {c["entity_id"] for c in cands}}
+    ents = {e["entity_id"]: e for e in iter_csv(NORM / "entities.csv.gz") if e["entity_id"] in {c["entity_id"] for c in cands}}
     rnd = random.Random(SEEDS[nr])
     out = []
     for tier in TIERS:

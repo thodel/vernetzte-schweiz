@@ -7,6 +7,7 @@ import gzip
 import io
 import tomllib
 import urllib.request
+from collections.abc import Iterable, Iterator
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -38,7 +39,7 @@ def read_csv(text: str) -> list[dict]:
     return list(csv.DictReader(io.StringIO(text)))
 
 
-def write_csv(path: Path, fields: list[str], rows: list[dict]) -> None:
+def write_csv(path: Path, fields: list[str], rows: Iterable[dict]) -> None:
     """Schreibt CSV; endet der Pfad auf .gz, reproduzierbar gepackt (ohne Zeitstempel)."""
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.suffix == ".gz":
@@ -73,10 +74,17 @@ def write_parts(folder: Path, fields: list[str], rows: list[dict], key: str) -> 
         write_csv(folder / f"{name}.csv.gz", fields, part)
 
 
-def open_csv(path: Path) -> list[dict]:
-    """Liest eine CSV-Datei aus data/, gepackt oder nicht; ein Ordner zählt als eine Tabelle in Teilen (write_parts)."""
+def iter_csv(path: Path) -> Iterator[dict]:
+    """Wie open_csv, aber zeilenweise: für die grossen Tabellen (Millionen Zeilen), die nur einmal durchlaufen werden."""
     if path.is_dir():
-        return [r for p in sorted(path.glob("*.csv.gz")) for r in open_csv(p)]
+        for p in sorted(path.glob("*.csv.gz")):
+            yield from iter_csv(p)
+        return
     opener = gzip.open if path.suffix == ".gz" else open
     with opener(path, "rt", encoding="utf-8", newline="") as f:
-        return list(csv.DictReader(f))
+        yield from csv.DictReader(f)
+
+
+def open_csv(path: Path) -> list[dict]:
+    """Liest eine CSV-Datei aus data/, gepackt oder nicht; ein Ordner zählt als eine Tabelle in Teilen (write_parts)."""
+    return list(iter_csv(path))

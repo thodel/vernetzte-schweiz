@@ -29,17 +29,18 @@ Ausgabe:
 
 from __future__ import annotations
 
-import csv
+import gc
 import hashlib
 import json
 import re
 import sys
 from collections import Counter, defaultdict
+from collections.abc import Iterator
 from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import NORM, config, open_csv, write_csv  # noqa: E402
+from common import NORM, config, iter_csv, open_csv, write_csv  # noqa: E402
 from link_ptt_ab import (  # noqa: E402
     LINKS, NAME_PARTICLES, WIDOW, compare_forenames, firm_key, forename_tokens, house, initial, nkey,
     load_renumbering, num, numbering, prepare_ptt, skey, stems,
@@ -118,8 +119,7 @@ def resolve_derselbe(rows: list[dict]) -> None:
             prev[r["refcode"]] = r
 
 
-def ptt_records(cfg: dict) -> list[dict]:
-    out = []
+def ptt_records(cfg: dict) -> Iterator[dict]:
     rows = open_csv(NORM / "ptt_entries.csv.gz")
     resolve_derselbe(rows)
     for r in rows:
@@ -127,7 +127,7 @@ def ptt_records(cfg: dict) -> list[dict]:
             continue
         if not prepare_ptt(r):
             continue
-        out.append({
+        yield {
             "id": r["id"], "source": "ptt", "year": int(r["year"]), "muni": r["municipality_1914"],
             "bfs": r["bfs_today"], "canton": r["canton"], "sk": r["_sk"], "firm": r["_firm"],
             "fn": tuple(r["_fn"]), "ak": r["_ak"],
@@ -141,19 +141,17 @@ def ptt_records(cfg: dict) -> list[dict]:
             "surname": r["surname"] or r["name1"], "forename": r["forename"] or r["name2"],
             "occupation": r["occupation"] or r["supplement"],
             "address": r["street"], "same_as": r.get("_same_as", ""),
-        })
-    return out
+        }
 
 
-def ab_records(cfg: dict) -> list[dict]:
+def ab_records(cfg: dict) -> Iterator[dict]:
     labels = {c["id"]: c["label"] for c in cfg["city"]}
-    out = []
-    for r in open_csv(NORM / "ab_entries"):
+    for r in iter_csv(NORM / "ab_entries"):
         firm = r["entry_type"] == "firma" or bool(FIRM.search(f"{r['surname']} {r['forename']}"))
         sk = firm_key(r["surname"]) if firm else nkey(r["surname"])
         if not sk or len(sk) < 2:
             continue
-        out.append({
+        yield {
             "id": r["id"], "source": "ab", "year": int(r["volume"]), "muni": r.get("municipality") or labels[r["city"]],
             "bfs": "", "canton": "", "sk": sk, "firm": firm,
             "fn": tuple(forename_tokens(r["forename"])) if not firm else (), "ak": nkey(r["alliance_name"]),
@@ -164,8 +162,7 @@ def ab_records(cfg: dict) -> list[dict]:
             "name": r["text"][:120], "surname": r["surname"], "forename": r["forename"],
             "occupation": r["occupation"], "address": " ".join(x for x in (r["street"], r["building_no"]) if x),
             "same_as": "",
-        })
-    return out
+        }
 
 
 # ── Kanten ────────────────────────────────────────────────────────────────
@@ -340,20 +337,37 @@ def _contradicts(x: tuple, y: tuple) -> bool:
     return compare_forenames(list(x), list(y)) == "widerspruch"
 
 
+def shared_keys(r: dict) -> list[tuple]:
+    """Merkmale, von denen zwei Einträge verschiedener Bände mindestens eines teilen müssen, damit `edge` einen Beleg
+    findet. Ein Vorname allein genügt dort nie. Wer `edge` ändert, muss diese Liste mitführen (tests/test_cluster.py)."""
+    return [(f, r[f]) for f in ("phone", "st", "ak", "line", "full") if r[f]] + [("occ", o) for o in r["occ"]]
+
+
 def block_edges(block: list[int], recs: list[dict]) -> list[tuple[int, int, int, list[str]]]:
+    """Kanten eines Namensblocks. Innerhalb eines Bandes wird jedes Paar geprüft, zwischen Bänden nur, wer ein Merkmal
+    teilt: bei «Meier» in Zürich (41 850 Einträge) sonst 230 Millionen Paare."""
     out = []
     block = sorted(block, key=lambda i: recs[i]["year"])
-    for x, i in enumerate(block):
+    by_key, by_slot = defaultdict(list), defaultdict(list)  # → Stellen im Block; hinten die mit dem nächsten Jahr
+    for x in range(len(block) - 1, -1, -1):
+        i = block[x]
         a = recs[i]
-        for j in block[x + 1:]:
-            b = recs[j]
-            if b["year"] - a["year"] > MAX_GAP:
-                break
-            if a["source"] != b["source"]:
-                continue  # Telefonbuch ↔ Adressbuch kommt aus M2
-            e = edge(a, b)
+        mates = by_slot[a["slot"]]
+        near = set(mates)
+        keys = [(a["source"], *k) for k in shared_keys(a)]  # Telefonbuch ↔ Adressbuch kommt aus M2
+        for k in keys:
+            for y in reversed(by_key[k]):
+                if recs[block[y]]["year"] - a["year"] > MAX_GAP:
+                    break
+                near.add(y)
+        for y in near:
+            j = block[y]
+            e = edge(a, recs[j])
             if e:
                 out.append((e[0], i, j, e[1]))
+        mates.append(x)
+        for k in keys:
+            by_key[k].append(x)
     return out
 
 
@@ -385,63 +399,154 @@ def summarise(eid: str, rs: list[dict]) -> dict:
     }
 
 
-def main() -> None:
-    cfg = config()
-    load_renumbering(cfg)
-    recs = ptt_records(cfg) + ab_records(cfg)
-    pos = {r["id"]: i for i, r in enumerate(recs)}
-    blocks = defaultdict(list)
-    for i, r in enumerate(recs):
-        blocks[(r["muni"], r["sk"], r["firm"])].append(i)
-    edges = []
-    for block in blocks.values():
+# Ein Eintrag im Speicher: Tupel in dieser Reihenfolge. Als Dict (so wollen ihn edge, distinct, summarise) gibt es ihn
+# nur, solange seine Gruppe gebündelt wird; 4 Millionen Dicts passten nicht mehr in 24 GB (12.12.2026).
+FIELDS = ("id", "source", "year", "muni", "bfs", "canton", "sk", "firm", "fn", "ak", "widow", "st", "no", "bld", "sys",
+          "line", "full", "succ", "occ", "phone", "fnk", "slot", "name", "surname", "forename", "occupation", "address",
+          "same_as")
+ID, SOURCE, YEAR, MUNI, SK, FIRM_, SAME_AS = (FIELDS.index(f) for f in
+                                              ("id", "source", "year", "muni", "sk", "firm", "same_as"))
+UNIQUE = {"id", "line", "full", "same_as"}  # fast jeder Wert einmalig, zusammenlegen lohnt nicht
+EDGE_OUTCOMES = ("vereinigt", "witwe", "gleichzeitig", "nachfolger", "allianzname", "schon", "vorname")
+
+
+def load_records(cfg: dict) -> list[tuple]:
+    """Alle Einträge als Tupel; gleiche Werte (Namen, Strassen, Berufe …) teilen sich ein Objekt."""
+    pool: dict = {}
+    share = [f not in UNIQUE for f in FIELDS]
+    out = []
+    for records in (ptt_records(cfg), ab_records(cfg)):
+        for r in records:
+            if not r["firm"]:
+                r["name"] = ""  # braucht nur der Steckbrief der Firmen
+            out.append(tuple(pool.setdefault(v, v) if ok and isinstance(v, (str, tuple, frozenset)) else v
+                             for v, ok in zip((r[f] for f in FIELDS), share)))
+    return out
+
+
+def block_groups(n: int, links: list[tuple[int, int]]) -> list[int]:
+    """Je Block die Nummer seiner Gruppe: Blöcke, zwischen denen ein Beleg steht, gehören zusammen."""
+    parent = list(range(n))
+
+    def find(i: int) -> int:
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+    for a, b in links:
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[max(ra, rb)] = min(ra, rb)
+    return [find(i) for i in range(n)]
+
+
+def cluster_group(blocks: list[list[int]], recs: list[dict], extra: list[tuple[int, int, int, str]],
+                  outcome: Counter) -> tuple[list[list[int]], list[tuple]]:
+    """Bündelt eine Gruppe von Blöcken für sich → (Bündel, angenommene Kanten). Über die Gruppe hinaus führt keine
+    Kante; das Ergebnis ist dasselbe, als würden alle Kanten des Bestands auf einmal nach Stärke verarbeitet."""
+    edges: list[tuple] = []
+    for block in blocks:
         if len(block) > 1:
             edges += block_edges(block, recs)
-    for i, r in enumerate(recs):
-        j = pos.get(r["same_as"])
-        if j is not None:
-            edges.append((9, j, i, ["derselbe"]))
-    m2 = 0
-    for l in open_csv(LINKS / "ptt_ab.csv.gz"):
-        if l["tier"] in ("sicher", "wahrscheinlich") and "firma-person" not in l["evidence"]:
-            i, j = pos.get(l["ptt_id"]), pos.get(l["ab_id"])
-            if i is not None and j is not None and recs[i]["firm"] == recs[j]["firm"]:
-                edges.append((8 if l["tier"] == "sicher" else 5, i, j, ["m2:" + l["tier"]] + l["evidence"].split("+")))
-                m2 += 1
+    edges += extra
     edges.sort(key=lambda e: (-e[0], recs[e[1]]["id"], recs[e[2]]["id"]))
     cl = Clusters(recs)
-    outcome, kept = Counter(), []
+    kept = []
     for s, i, j, ev in edges:
         why = cl.union(i, j)
         outcome[why or "vereinigt"] += 1
         if not why:
-            kept.append({"a": recs[i]["id"], "b": recs[j]["id"],
-                         "kind": f"{recs[i]['source']}-{recs[j]['source']}", "strength": s, "evidence": "+".join(ev)})
+            kept.append((recs[i]["id"], recs[j]["id"], f"{recs[i]['source']}-{recs[j]['source']}", s,
+                         ev if isinstance(ev, str) else "+".join(ev)))
     groups = defaultdict(list)
     for i in range(len(recs)):
         groups[cl.find(i)].append(i)
-    members, summaries = [], []
-    for idxs in groups.values():
-        rs = [recs[i] for i in idxs]
-        eid = entity_id([r["id"] for r in rs])
-        summaries.append(summarise(eid, rs))
-        members += [{"record_id": r["id"], "entity_id": eid, "source": r["source"], "year": r["year"],
-                     "municipality": r["muni"]} for r in rs]
-    members.sort(key=lambda r: r["record_id"])
-    summaries.sort(key=lambda r: (r["municipality"], r["surname"], r["forename"], r["entity_id"]))
-    kept.sort(key=lambda r: (r["a"], r["b"]))
-    write_csv(LINKS / "entities.csv.gz", ENTITY_FIELDS, members)
-    write_csv(LINKS / "entity_edges.csv.gz", EDGE_FIELDS, kept)
-    write_csv(NORM / "entities.csv.gz", SUMMARY_FIELDS, summaries)
-    size = Counter(len(v) for v in groups.values())
-    multi = [s for s in summaries if int(s["n_ptt"]) + int(s["n_ab"]) > 1]
+    return list(groups.values()), kept
+
+
+def main() -> None:
+    gc.disable()  # keine Zyklen; die Läufe der Speicherbereinigung über Millionen Objekte kosten nur Zeit
+    cfg = config()
+    load_renumbering(cfg)
+    recs = load_records(cfg)
+    print(f"{len(recs)} Einträge gelesen", flush=True)
+    blocks: dict[tuple, list[int]] = defaultdict(list)
+    for i, r in enumerate(recs):
+        blocks[(r[MUNI], r[SK], r[FIRM_])].append(i)
+    block_list = list(blocks.values())
+    del blocks
+    block_of = [0] * len(recs)
+    for b, block in enumerate(block_list):
+        for i in block:
+            block_of[i] = b
+    # Belege, die nicht aus einem Block kommen: «Derselbe»-Zeilen und die Paare aus M2
+    pos = {r[ID]: i for i, r in enumerate(recs)}
+    extra = []
+    for i, r in enumerate(recs):
+        j = pos.get(r[SAME_AS])
+        if j is not None:
+            extra.append((9, j, i, "derselbe"))
+    m2, evidence = 0, {}
+    for l in iter_csv(LINKS / "ptt_ab.csv.gz"):
+        if l["tier"] in ("sicher", "wahrscheinlich") and "firma-person" not in l["evidence"]:
+            i, j = pos.get(l["ptt_id"]), pos.get(l["ab_id"])
+            if i is not None and j is not None and recs[i][FIRM_] == recs[j][FIRM_]:
+                ev = f"m2:{l['tier']}+{l['evidence']}"
+                extra.append((8 if l["tier"] == "sicher" else 5, i, j, evidence.setdefault(ev, ev)))
+                m2 += 1
+    del pos
+    group_of = block_groups(len(block_list), [(block_of[i], block_of[j]) for _, i, j, _ in extra])
+    group_blocks, group_extra = defaultdict(list), defaultdict(list)
+    for b, g in enumerate(group_of):
+        group_blocks[g].append(b)
+    for e in extra:
+        group_extra[group_of[block_of[e[1]]]].append(e)
+    del extra, block_of, group_of
+    print(f"{len(block_list)} Namensblöcke in {len(group_blocks)} Gruppen", flush=True)
+
+    outcome, size = Counter(), Counter()
+    kept, summaries = [], []
+    entity = [""] * len(recs)
+    done = 0
+    for g, bs in group_blocks.items():
+        idxs = sorted(i for b in bs for i in block_list[b])
+        local = {i: k for k, i in enumerate(idxs)}
+        rows = [dict(zip(FIELDS, recs[i])) for i in idxs]
+        found, edges = cluster_group([[local[i] for i in block_list[b]] for b in bs], rows,
+                                     [(s, local[i], local[j], ev) for s, i, j, ev in group_extra.pop(g, ())], outcome)
+        kept += [(*e[:4], evidence.setdefault(e[4], e[4])) for e in edges]
+        for members in found:
+            rs = [rows[k] for k in members]
+            eid = entity_id([r["id"] for r in rs])
+            size[len(rs)] += 1
+            summary = summarise(eid, rs)
+            summaries.append(tuple(summary[f] for f in SUMMARY_FIELDS))
+            for k in members:
+                entity[idxs[k]] = eid
+        if (done + len(idxs)) // 500_000 > done // 500_000:
+            print(f"{done + len(idxs)} Einträge gebündelt", flush=True)
+        done += len(idxs)
+    order = sorted(range(len(recs)), key=lambda i: recs[i][ID])
+    write_csv(LINKS / "entities.csv.gz", ENTITY_FIELDS,
+              ({"record_id": recs[i][ID], "entity_id": entity[i], "source": recs[i][SOURCE], "year": recs[i][YEAR],
+                "municipality": recs[i][MUNI]} for i in order))
+    n_records = len(recs)
+    order = recs = entity = None  # Platz für die Ausgabe
+    kept.sort(key=lambda e: (e[0], e[1]))
+    write_csv(LINKS / "entity_edges.csv.gz", EDGE_FIELDS, (dict(zip(EDGE_FIELDS, e)) for e in kept))
+    del kept
+    col = {f: k for k, f in enumerate(SUMMARY_FIELDS)}
+    summaries.sort(key=lambda t: (t[col["municipality"]], t[col["surname"]], t[col["forename"]], t[col["entity_id"]]))
+    write_csv(NORM / "entities.csv.gz", SUMMARY_FIELDS, (dict(zip(SUMMARY_FIELDS, t)) for t in summaries))
+    n_ptt, n_ab, first, last, kind = (col[f] for f in ("n_ptt", "n_ab", "first_year", "last_year", "kind"))
+    multi = [t for t in summaries if t[n_ptt] + t[n_ab] > 1]
     stats = {
-        "records": len(recs), "entities": len(summaries), "entities_multi": len(multi),
-        "records_in_multi": sum(int(s["n_ptt"]) + int(s["n_ab"]) for s in multi),
-        "with_ptt_and_ab": sum(1 for s in summaries if int(s["n_ptt"]) and int(s["n_ab"])),
-        "span_10y": sum(1 for s in summaries if int(s["last_year"]) - int(s["first_year"]) >= 10),
-        "edges": dict(outcome), "m2_edges": m2,
-        "by_kind": dict(Counter(s["kind"] for s in summaries)),
+        "records": n_records, "entities": len(summaries), "entities_multi": len(multi),
+        "records_in_multi": sum(t[n_ptt] + t[n_ab] for t in multi),
+        "with_ptt_and_ab": sum(1 for t in summaries if t[n_ptt] and t[n_ab]),
+        "span_10y": sum(1 for t in summaries if t[last] - t[first] >= 10),
+        "edges": {k: outcome[k] for k in EDGE_OUTCOMES if outcome[k]}, "m2_edges": m2,
+        "by_kind": dict(Counter(t[kind] for t in summaries)),
         "largest": max(size),
     }
     (NORM / "cluster_stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

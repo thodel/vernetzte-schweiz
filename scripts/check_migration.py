@@ -34,7 +34,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import NORM, ROOT, config, open_csv  # noqa: E402
+from common import NORM, ROOT, config, iter_csv, open_csv  # noqa: E402
 
 LINKS = ROOT / "links"
 STAMP = NORM / "migration_inputs.json"
@@ -62,7 +62,7 @@ def digest(path: Path) -> str:
 def volumes() -> dict[str, dict[str, int]]:
     """Einträge je Gemeinde und Jahr, wie migration.py coverage() sie zählt."""
     c: dict[str, Counter] = defaultdict(Counter)
-    for r in open_csv(LINKS / "entities.csv.gz"):
+    for r in iter_csv(LINKS / "entities.csv.gz"):
         c[r["municipality"]][r["year"]] += 1
     return {m: dict(sorted(v.items())) for m, v in sorted(c.items())}
 
@@ -110,7 +110,7 @@ def compare(old: dict, new: dict) -> list[str]:
 
 def dangling() -> list[str]:
     """Einheiten in links/migration.csv, die es in den Einheiten nicht mehr gibt."""
-    ids = {r["entity_id"] for r in open_csv(NORM / "entities.csv.gz")}
+    ids = {r["entity_id"] for r in iter_csv(NORM / "entities.csv.gz")}
     return sorted({e for r in open_csv(LINKS / "migration.csv") for e in (r["from_entity"], r["to_entity"])} - ids)
 
 

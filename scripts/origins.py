@@ -27,7 +27,7 @@ from collections import Counter, defaultdict
 from functools import cache
 from typing import NamedTuple
 
-from common import NORM, ROOT, open_csv, write_csv
+from common import NORM, ROOT, iter_csv, open_csv, write_csv
 
 REF = ROOT / "data" / "ref"
 FOREIGN_REF = REF / "places_foreign.csv"
@@ -208,7 +208,7 @@ def classify(o: str) -> Origin:
 def build_ref(gn_dir: str) -> None:
     """data/ref/places_foreign.csv: GeoNames-Orte (P, A) mit einem Namen, der als Heimatort vorkommt
     und nicht schon als Schweizer Ort aufgeht. Koordinaten vom grössten Ort dieses Namens."""
-    wanted = {key(swiss_only(x["origin"]).name) for x in open_csv(NORM / "ab_entries")
+    wanted = {key(swiss_only(x["origin"]).name) for x in iter_csv(NORM / "ab_entries")
               if x["origin"] and swiss_only(x["origin"]).cls in ("offen", "Ausland")}
     wanted.discard("")
     wanted -= NOT_FOREIGN
@@ -236,7 +236,7 @@ def build_ref(gn_dir: str) -> None:
 def report() -> None:
     res: Counter = Counter()
     by: dict[str, Counter] = defaultdict(Counter)
-    for x in open_csv(NORM / "ab_entries"):
+    for x in iter_csv(NORM / "ab_entries"):
         if x["origin"] and x["entry_type"] == "person":
             o = classify(x["origin"])
             res[o.cls] += 1

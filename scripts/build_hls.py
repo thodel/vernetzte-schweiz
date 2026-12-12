@@ -26,7 +26,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from build_pages import OUT, dump, fnv  # noqa: E402
-from common import NORM, open_csv  # noqa: E402
+from common import NORM, iter_csv, open_csv  # noqa: E402
 
 TIER_ORDER = {"normdaten": 0, "wahrscheinlich": 1, "möglich": 2, "schwach": 3, "anderswo": 4}
 
@@ -36,9 +36,9 @@ def main() -> None:
     cands: dict[str, list] = defaultdict(list)
     for c in open_csv(NORM / "hls_candidates.csv.gz"):
         cands[c["hls_id"]].append(c)
-    ents = {s["entity_id"]: s for s in open_csv(NORM / "entities.csv.gz")}
+    ents = {s["entity_id"]: s for s in iter_csv(NORM / "entities.csv.gz")}
     canton: dict[str, str] = {}
-    for r in open_csv(NORM / "ptt_entries.csv.gz"):
+    for r in iter_csv(NORM / "ptt_entries.csv.gz"):
         if r["municipality_1914"] and r["canton"]:
             canton.setdefault(r["municipality_1914"], r["canton"])
     for s in ents.values():

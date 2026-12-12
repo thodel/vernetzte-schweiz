@@ -40,7 +40,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import NORM, ROOT, open_csv, write_csv  # noqa: E402
+from common import NORM, ROOT, iter_csv, write_csv  # noqa: E402
 from link_ptt_ab import RANK, compare_forenames, forename_tokens, nkey, skey, stems  # noqa: E402
 from migration import FEMALE_NAMES, FEMALE_OCC, GEB, MALE_NAMES, NOT_PERSON  # noqa: E402
 from occupations_fine import fine  # noqa: E402
@@ -96,14 +96,14 @@ def record(src: str, rid: str, muni: str, year: int, surname: str, alliance: str
 
 def load() -> list[dict]:
     recs = []
-    for r in open_csv(NORM / "ab_entries"):
+    for r in iter_csv(NORM / "ab_entries"):
         maiden = r["maiden_name"] or ((GEB.search(r["text"]) or [None, ""])[1])
         rec = record("ab", r["id"], r["municipality"] or r["city"], int(r["volume"][:4]), r["surname"], r["alliance_name"],
                      maiden, r["forename"], f"{r['civil_status']} {r['forename']} {r['text'][:120]}", r["occupation"], "",
                      skey(r["street"]) + " " + (r["building_no"] or "") if r["street"] else "", r["text"][:140])
         if rec:
             recs.append(rec)
-    for r in open_csv(NORM / "ptt_entries.csv.gz"):
+    for r in iter_csv(NORM / "ptt_entries.csv.gz"):
         if r["entity_type"] != "person" or r["place_confidence"] not in ("hoch", "mittel"):
             continue
         marks = f"{r['name1']} {r['name2']} {r['supplement']}"
@@ -268,7 +268,7 @@ def main() -> None:
                      "von_text": " ‖ ".join(a["texts"]), "nach_text": " ‖ ".join(b["texts"])})
     # Einheiten (M3) der beiden Spuren, für die Seite einer Einheit
     need = {i for r in rows for i in (sp[r["von_spur"]]["ids"] | sp[r["nach_spur"]]["ids"])}
-    rec_ent = {m["record_id"]: m["entity_id"] for m in open_csv(ROOT / "links" / "entities.csv.gz") if m["record_id"] in need}
+    rec_ent = {m["record_id"]: m["entity_id"] for m in iter_csv(ROOT / "links" / "entities.csv.gz") if m["record_id"] in need}
     for r in rows:
         for side in ("von", "nach"):
             ents = sorted({rec_ent[i] for i in sp[r[f"{side}_spur"]]["ids"] if i in rec_ent})

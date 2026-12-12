@@ -42,7 +42,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import NORM, ROOT, open_csv, write_csv  # noqa: E402
+from common import NORM, ROOT, iter_csv, open_csv, write_csv  # noqa: E402
 from link_ptt_ab import LINKS, compare_forenames, forename_tokens, nkey, stems  # noqa: E402
 
 REF = ROOT / "data" / "ref" / "wikidata_persons.csv.gz"
@@ -173,9 +173,9 @@ def entity_profiles() -> dict[str, dict]:
     """Je Personen-Einheit: Familienname, Vornamen, Gemeinde (BFS), Jahre, Berufe."""
     import cluster  # noqa: PLC0415 — teuer, nur für den Abgleich
     recs = {r["id"]: r for r in cluster.ptt_records(cluster.config())}
-    summ = {s["entity_id"]: s for s in open_csv(NORM / "entities.csv.gz")}
+    summ = {s["entity_id"]: s for s in iter_csv(NORM / "entities.csv.gz")}
     prof: dict[str, dict] = {}
-    for m in open_csv(LINKS / "entities.csv.gz"):
+    for m in iter_csv(LINKS / "entities.csv.gz"):
         s = summ[m["entity_id"]]
         if s["kind"] != "person":
             continue
@@ -249,7 +249,7 @@ def match(p: dict, idx: dict) -> tuple[dict, str, list[str]] | None:
 
 def link() -> None:
     members = defaultdict(list)
-    for m in open_csv(LINKS / "entities.csv.gz"):
+    for m in iter_csv(LINKS / "entities.csv.gz"):
         members[m["record_id"]].append(m["entity_id"])
     rows, stats = [], Counter()
     # 1. Normdaten der Städte übernehmen

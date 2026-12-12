@@ -29,7 +29,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import NORM, ROOT, open_csv, write_csv  # noqa: E402
+from common import NORM, ROOT, iter_csv, write_csv  # noqa: E402
 from link_ptt_ab import nkey  # noqa: E402
 
 EOS_REPO = "thodel/eos_persons"
@@ -152,15 +152,15 @@ def main() -> None:
 
     # Einträge in Basel mit Strasse
     recs = []
-    for r in open_csv(NORM / "ab_entries"):
+    for r in iter_csv(NORM / "ab_entries"):
         if r["city"] == "basel" and r["street"]:
             recs.append(("ab", r["id"], int(r["volume"][:4]), r["street"], r["building_no"], r["text"]))
-    for r in open_csv(NORM / "ptt_entries.csv.gz"):
+    for r in iter_csv(NORM / "ptt_entries.csv.gz"):
         if r["municipality_1914"] == "Basel" and r["street_name"]:
             recs.append(("ptt", r["id"], int(r["year"]), r["street_name"], r["house_no"],
                          f"{r['name1']} {r['name2']} {r['supplement']}"))
-    rec_ent = {m["record_id"]: m["entity_id"] for m in open_csv(ROOT / "links" / "entities.csv.gz")}
-    ent_sk = {e["entity_id"]: nkey(e["surname"]) for e in open_csv(NORM / "entities.csv.gz") if e["municipality"] == "Basel"}
+    rec_ent = {m["record_id"]: m["entity_id"] for m in iter_csv(ROOT / "links" / "entities.csv.gz")}
+    ent_sk = {e["entity_id"]: nkey(e["surname"]) for e in iter_csv(NORM / "entities.csv.gz") if e["municipality"] == "Basel"}
 
     stats, check = Counter(), Counter()
     hits: dict[tuple[str, str], dict] = {}

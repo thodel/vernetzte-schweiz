@@ -1,10 +1,11 @@
+import random
 import sys
 import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
-from cluster import Clusters, distinct, edge, firm_name_key, line_key, street  # noqa: E402
+from cluster import MAX_GAP, Clusters, block_edges, distinct, edge, firm_name_key, line_key, street  # noqa: E402
 from link_ptt_ab import forename_tokens  # noqa: E402
 
 
@@ -50,6 +51,32 @@ class EdgeTest(unittest.TestCase):
         b = rec("b", 1904, "J.", full="stegmann j wirt weierboden", line="stegmann j")
         self.assertIsNotNone(edge(a, b))
         self.assertIsNone(edge(a, {**b, "year": 1909}))
+
+
+class BlockTest(unittest.TestCase):
+    def test_same_edges_as_all_pairs(self):
+        """Der Vorfilter (shared_keys) darf keine Kante verlieren: gleich viel wie der Vergleich aller Paare."""
+        rnd = random.Random(1914)
+        found = 0
+        for firm in (False, True):
+            for n in range(60):
+                recs = []
+                for k in range(40):
+                    source, year = rnd.choice(("ptt", "ab")), rnd.randint(1890, 1902)
+                    r = rec(f"{n}-{k}", year, rnd.choice(("", "J.", "Johann", "Hans", "Karl", "K.")),
+                            rnd.choice(("", "12", "14")) if source == "ptt" else "", rnd.choice(("", "Kirchgasse", "Markt")),
+                            rnd.choice(("", "1", "2")), rnd.choice(("", "", "frei")), firm=firm,
+                            fnk=rnd.choice(("muler", "&co muler")) if firm else "", slot=(source, str(year)),
+                            line=rnd.choice(("", "muler j")), full=rnd.choice(("", "muler j wirt")),
+                            occ=rnd.choice(((), ("wirt",), ("schre", "wirt"))))
+                    recs.append({**r, "source": source, "sys": "", "bld": frozenset()})
+                order = sorted(range(len(recs)), key=lambda i: recs[i]["year"])
+                every = [(i, j, edge(recs[i], recs[j])) for x, i in enumerate(order) for j in order[x + 1:]
+                         if recs[j]["year"] - recs[i]["year"] <= MAX_GAP and recs[i]["source"] == recs[j]["source"]]
+                every = sorted((e[0], i, j, e[1]) for i, j, e in every if e)
+                self.assertEqual(sorted(block_edges(list(range(len(recs))), recs)), every)
+                found += len(every)
+        self.assertGreater(found, 5000)
 
 
 class ConflictTest(unittest.TestCase):

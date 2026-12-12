@@ -36,7 +36,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import NORM, ROOT, open_csv, write_csv  # noqa: E402
+from common import NORM, ROOT, iter_csv, open_csv, write_csv  # noqa: E402
 from link_ptt_ab import RANK, compare_forenames, forename_tokens, nkey, skey, stems  # noqa: E402
 from occupations import CLASSES, LABELS, classify  # noqa: E402
 from occupations_fine import WEAK, clean, compare, fine  # noqa: E402
@@ -143,7 +143,7 @@ def coords() -> tuple[dict[str, tuple[float, float]], dict[str, Counter]]:
     die Strassen je Gemeinde (Telefon- und Adressbuch) für die Prüfung der Ortszuweisung."""
     g: dict[str, list] = defaultdict(lambda: [0.0, 0.0, 0])
     streets: dict[str, Counter] = defaultdict(Counter)
-    for r in open_csv(NORM / "ptt_entries.csv.gz"):
+    for r in iter_csv(NORM / "ptt_entries.csv.gz"):
         LINES[r["refcode"]].append((int(r["seq"]), r["id"]))
         if r["alliance_name"]:
             ALLIANCE[r["id"]] = r["alliance_name"]
@@ -159,7 +159,7 @@ def coords() -> tuple[dict[str, tuple[float, float]], dict[str, Counter]]:
             x[0] += float(r["lat"]); x[1] += float(r["lon"]); x[2] += 1
             if r["street_name"]:
                 streets[m][street_of(r["street_name"])] += 1
-    for r in open_csv(NORM / "ab_entries"):
+    for r in iter_csv(NORM / "ab_entries"):
         if r["alliance_name"]:
             ALLIANCE[r["id"]] = r["alliance_name"]
         if c := civil_of(f"{r['civil_status']} {r['forename']}") or ("verheiratet" if r["maiden_name"] else ""):
@@ -287,7 +287,7 @@ def coverage() -> tuple[dict[str, dict[int, int]], dict[str, str]]:
     je Eintrag die Einheit."""
     c: dict[str, Counter] = defaultdict(Counter)
     ent: dict[str, str] = {}
-    for r in open_csv(LINKS / "entities.csv.gz"):
+    for r in iter_csv(LINKS / "entities.csv.gz"):
         c[r["municipality"]][int(r["year"])] += 1
         ent[r["record_id"]] = r["entity_id"]
     return c, ent
@@ -644,7 +644,7 @@ def site() -> None:
         for r in open_csv(NORM / "elites_suisses.csv.gz"):
             es[r["qid"]].append(r["es_id"])
     geo, _ = coords()
-    canton = {r["municipality"]: r["canton"] for r in open_csv(NORM / "entities.csv.gz")}
+    canton = {r["municipality"]: r["canton"] for r in iter_csv(NORM / "entities.csv.gz")}
     names = sorted({m for r in rows for m in (r["from_muni"], r["to_muni"]) if m in geo})
     idx = {m: i for i, m in enumerate(names)}
     ckey = {k: i for i, (k, _, _) in enumerate(CLASSES)}

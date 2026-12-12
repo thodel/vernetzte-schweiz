@@ -29,7 +29,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import NORM, ROOT, open_csv, write_csv  # noqa: E402
+from common import NORM, ROOT, iter_csv, open_csv, write_csv  # noqa: E402
 
 REVIEW = {1: ROOT / "data" / "review" / "m10_wanderungen.csv", 2: ROOT / "data" / "review" / "m10_wanderungen_2.csv",
           3: ROOT / "data" / "review" / "m10_wanderungen_3.csv", 4: ROOT / "data" / "review" / "m10_wanderungen_4.csv",
@@ -41,15 +41,15 @@ N = 40
 
 def texts(ids: set[str]) -> dict[str, list[tuple[int, str]]]:
     """Je Einheit ihre Einträge als (Jahr, gedruckter Text)."""
-    rec_ent = {r["record_id"]: r["entity_id"] for r in open_csv(ROOT / "links" / "entities.csv.gz") if r["entity_id"] in ids}
+    rec_ent = {r["record_id"]: r["entity_id"] for r in iter_csv(ROOT / "links" / "entities.csv.gz") if r["entity_id"] in ids}
     out: dict[str, list] = defaultdict(list)
-    for r in open_csv(NORM / "ptt_entries.csv.gz"):
+    for r in iter_csv(NORM / "ptt_entries.csv.gz"):
         e = rec_ent.get(r["id"])
         if e:
             parts = [f"{r['name1']}, {r['name2']}".strip(", "), r["supplement"], r["street"], f"Nr {r['phone']}" if r["phone"] else "",
                      f"[{r['place_name']}]"]
             out[e].append((int(r["year"]), f"{r['year']} TB " + " | ".join(p for p in parts if p)))
-    for r in open_csv(NORM / "ab_entries"):
+    for r in iter_csv(NORM / "ab_entries"):
         e = rec_ent.get(r["id"])
         if e:
             out[e].append((int(r["volume"][:4]), f"{r['volume'][:4]} AB {r['city']}: {r['text']}"))

@@ -47,7 +47,7 @@ import sys
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(__file__))
-from common import CACHE, NORM, ROOT, open_csv  # noqa: E402
+from common import CACHE, NORM, ROOT, iter_csv, open_csv  # noqa: E402
 from migration import NOT_PERSON, WIDOW, sex  # noqa: E402
 from fuzzy import fkey  # noqa: E402
 from ptt_reihen import STAND  # noqa: E402
@@ -79,7 +79,7 @@ def km(a, b) -> float:
 def centroids() -> dict[str, tuple[float, float]]:
     """Mittelpunkt je Gemeinde 1914 aus den verorteten Telefonbuch-Einträgen 1911–1914 (wie M6/M10)."""
     g = defaultdict(lambda: [0.0, 0.0, 0])
-    for r in open_csv(NORM / "ptt_entries.csv.gz"):
+    for r in iter_csv(NORM / "ptt_entries.csv.gz"):
         if r["lat"] and r["hist_code_1914"] and r["place_confidence"] in SURE:
             x = g[r["hist_code_1914"]]
             x[0] += float(r["lat"]); x[1] += float(r["lon"]); x[2] += 1

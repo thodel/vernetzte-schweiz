@@ -31,7 +31,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from build_pages import OUT, dump, fnv, fold  # noqa: E402
-from common import NORM, ROOT, open_csv  # noqa: E402
+from common import NORM, ROOT, iter_csv, open_csv  # noqa: E402
 
 FIELDS = {"n": ("name1",), "v": ("name2",), "b": ("supplement",), "s": ("street",), "o": ("municipality_1914", "locality"),
           "t": ("phone",)}
@@ -46,7 +46,7 @@ def words(text: str, field: str) -> set[str]:
 
 
 def main() -> None:
-    member = {m["record_id"]: m["entity_id"] for m in open_csv(ROOT / "links" / "entities.csv.gz")}
+    member = {m["record_id"]: m["entity_id"] for m in iter_csv(ROOT / "links" / "entities.csv.gz")}
     rows = open_csv(NORM / "ptt_entries.csv.gz")
     rows.sort(key=lambda r: (int(r["year"]), r["refcode"], int(r["seq"] or 0)))
     cells: dict[tuple[str, int], list] = defaultdict(list)
