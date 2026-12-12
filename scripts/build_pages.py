@@ -151,9 +151,9 @@ def main() -> None:
         records[eid].append(rec)
 
     # Adressbücher
-    ab_text = {}
+    ab_text = {}  # nur der Text: mit ganzen Zeilen (4,2 Mio. Einträge) reichte der Speicher des Pages-Laufs nicht mehr (12.12.2026)
     for r in open_csv(NORM / "ab_entries"):
-        ab_text[r["id"]] = r
+        ab_text[r["id"]] = r["text"]
         eid = member.get(r["id"])
         if not eid:
             continue
@@ -173,7 +173,7 @@ def main() -> None:
     for l in open_csv(ROOT / "links" / "ptt_ab.csv.gz"):
         eid = member.get(l["ptt_id"])
         if eid and member.get(l["ab_id"]) != eid and l["ab_id"] in ab_text:
-            maybe[eid].append({"id": l["ab_id"], "y": int(l["ab_volume"]), "tier": l["tier"], "t": ab_text[l["ab_id"]]["text"]})
+            maybe[eid].append({"id": l["ab_id"], "y": int(l["ab_volume"]), "tier": l["tier"], "t": ab_text[l["ab_id"]]})
 
     # M9: wahrscheinliche HLS-Einträge aus der umgekehrten Prüfung (docs/hls_abdeckung.md)
     hls_hint: dict[str, list] = defaultdict(list)
