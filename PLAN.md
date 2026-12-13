@@ -259,6 +259,10 @@ Verknüpfung und Bau laufen durch.
   Strassen- und Häuserverzeichnis Lausanne 1907: Einträge 4 245 067 → 4 266 776, Einheiten 1 137 692 → 1 149 246; Wanderungen
   1 536 → 1 544 (stark 268, mittel 1 002, schwach 274). `cluster.py` braucht 4,4 GB und 13 Minuten statt Stunden (Ausgabe
   bytegleich geprüft). Nach `hls` die `wanderungen` nochmals rechnen: sie lesen `hls_candidates.csv.gz`.
+- ✔ 13.12.2026 **Zürich 1899** (adressbuecher-zuerich 7f4e281; Wochenlauf 1877–1899, qwen3.8, Stichprobe am Seitenbild
+  18/20; Abgleich gegen die Nachbarbände ohne Rubriknamen): Einträge 4 266 776 → 4 336 974, Einheiten 1 149 246 → 1 158 515;
+  Zürich mit Telefonbuch verknüpft 49 503 → 49 521; Wanderungen 1 544 → 1 552 (stark 270, mittel 1 005, schwach 277). Zuzüge
+  Zürich 1899 13 %; 1900 jetzt mit Vorband 1899 (18 % statt 25 %). Damit sind die Bände 1877–1899 ohne 1894 übernommen.
 - offen: Lausanne 1907 (Häuserverzeichnis) messen; Firmen sind dort zu grosszügig verbunden (docs/verknuepfung.md).
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).
 
