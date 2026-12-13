@@ -261,8 +261,21 @@ im günstigen Fall.
 
 **Häuserverzeichnisse (seit 12.12.2026).** Neu sind die Hauseigentümer von Bern 1883 und 1900 und das Strassen- und
 Häuserverzeichnis von Lausanne 1907. Bern: verknüpfte Einträge 27 065 → 27 885, Paare 101 744 → 108 631; Lausanne
-12 589 → 12 771 und 27 474 → 32 404. Bern ist noch nicht gemessen; ein Blick auf 11 zufällige Paare ohne Seitenbild
-(Seed 20261212) fand in `sicher` 6 von 6 plausibel.
+12 589 → 12 771 und 27 474 → 32 404. 
+Bern, Hauseigentümer 1883 und 1900 (Stichprobe 3, Nr. 641–700, gezogen am 13.12.2026 nach dem Stand 55c0a10, je Stufe
+Seed `20261213-bern-eigentuemer-<Stufe>`, nur Telefonbuch-Einträge aus keiner früheren Stichprobe; am Text beurteilt):
+
+| Stufe | n | richtig | falsch | unklar | Präzision |
+|---|---|---|---|---|---|
+| sicher | 20 | 19 | 0 | 1 | 95–100 % |
+| wahrscheinlich | 20 | 15 | 0 | 5 | 75–100 % |
+| möglich | 20 | 10 | 3 | 7 | 50–85 % |
+
+`sicher` und `wahrscheinlich` stützen sich fast immer auf dasselbe Haus oder dieselbe Firma. In `möglich` sind zweimal
+die Frau statt des Mannes verbunden («Stämpfli-Studer, E., Frau» ↔ der Buchdrucker, Nr. 683; «Marcuard-de Montet, Mme» ↔
+Oberstleutnant Friedr. Marcuard, Nr. 690) und einmal zwei Krebs mit verschiedenen Vornamen (Nr. 700). Viele unklare Paare
+gehen auf die «Erbschaft» zurück: Das Verzeichnis nennt als Eigentümer oft die Erben eines Verstorbenen («Hasler, G.,
+Erbschaft»), das Telefonbuch einen Sohn oder die Witwe; ob das dieselbe Einheit ist, ist eine Frage der Definition.
 
 Lausanne 1907 ist gemessen (Stichprobe 3, Nr. 581–640, gezogen am 13.12.2026 nach dem Stand 137434f, je Stufe Seed
 `20261213-lausanne-rues-<Stufe>`, nur Telefonbuch-Einträge aus keiner früheren Stichprobe; beurteilt am Text wie
