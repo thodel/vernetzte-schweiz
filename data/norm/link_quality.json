@@ -295,6 +295,45 @@
     "high": 0.95,
     "bis_nr": 300
    }
+  ],
+  "3 (Lausanne, Häuserverzeichnis 1907, gezogen 13.12.2026 nach 137434f, Seed 20261213-lausanne-rues-möglich)": [
+   {
+    "city": "lausanne",
+    "tier": "möglich",
+    "n": 20,
+    "richtig": 14,
+    "falsch": 1,
+    "unklar": 5,
+    "low": 0.7,
+    "high": 0.95,
+    "bis_nr": 640
+   }
+  ],
+  "3 (Lausanne, Häuserverzeichnis 1907, gezogen 13.12.2026 nach 137434f, Seed 20261213-lausanne-rues-sicher)": [
+   {
+    "city": "lausanne",
+    "tier": "sicher",
+    "n": 20,
+    "richtig": 19,
+    "falsch": 1,
+    "unklar": 0,
+    "low": 0.95,
+    "high": 0.95,
+    "bis_nr": 600
+   }
+  ],
+  "3 (Lausanne, Häuserverzeichnis 1907, gezogen 13.12.2026 nach 137434f, Seed 20261213-lausanne-rues-wahrscheinlich)": [
+   {
+    "city": "lausanne",
+    "tier": "wahrscheinlich",
+    "n": 20,
+    "richtig": 16,
+    "falsch": 1,
+    "unklar": 3,
+    "low": 0.8,
+    "high": 0.95,
+    "bis_nr": 620
+   }
   ]
  },
  "recall_aarau_phone_sign": [

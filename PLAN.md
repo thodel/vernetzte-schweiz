@@ -263,7 +263,8 @@ Verknüpfung und Bau laufen durch.
   18/20; Abgleich gegen die Nachbarbände ohne Rubriknamen): Einträge 4 266 776 → 4 336 974, Einheiten 1 149 246 → 1 158 515;
   Zürich mit Telefonbuch verknüpft 49 503 → 49 521; Wanderungen 1 544 → 1 552 (stark 270, mittel 1 005, schwach 277). Zuzüge
   Zürich 1899 13 %; 1900 jetzt mit Vorband 1899 (18 % statt 25 %). Damit sind die Bände 1877–1899 ohne 1894 übernommen.
-- offen: Lausanne 1907 (Häuserverzeichnis) messen; Firmen sind dort zu grosszügig verbunden (docs/verknuepfung.md).
+- ✔ 13.12.2026 Lausanne 1907 (Häuserverzeichnis) gemessen: sicher 95 %, wahrscheinlich 80–95 %, möglich 70–95 % (n = 20 je Stufe).
+- offen: Hauseigentümer Bern 1883/1900 messen.
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).
 
 **M6 — Visualisierungen.** ✔ 10.11.2026: Karten «Wer bekam wann ein Telefon», «Berufe», «Namen» (`#/karten`), Berufssuche mit Karte und Quellenfilter in der Suche; [Aufbau und Messung](docs/karten.md). Umgesetzt sind die ersten drei Punkte; die weiteren Ideen bleiben offen. Nachgetragen: Regler für Jahre (ein Jahr oder Bereich) statt Zeiträumen, Quelle Telefon-/Adressbuch in «Berufe» und «Namen». Grundlage sind die Einheiten aus M3 (eine Person oder Firma

@@ -259,12 +259,27 @@ Lieutenant» 1905 ↔ «Studer-Steinhäuslin, Bernh., Sohn, Apotheker» 1875) od
 über 20 und mehr Jahre ohne gleiche Adresse. Wie in Zürich erreicht `möglich` die 80 % nur
 im günstigen Fall.
 
-**Neu seit 12.12.2026, noch nicht gemessen:** die Hauseigentümer von Bern 1883 und 1900 und das Strassen- und
+**Häuserverzeichnisse (seit 12.12.2026).** Neu sind die Hauseigentümer von Bern 1883 und 1900 und das Strassen- und
 Häuserverzeichnis von Lausanne 1907. Bern: verknüpfte Einträge 27 065 → 27 885, Paare 101 744 → 108 631; Lausanne
-12 589 → 12 771 und 27 474 → 32 404. Ein Blick auf 22 zufällige neue Paare ohne Seitenbild (Seed 20261212): Bern `sicher`
-6 von 6 plausibel; in Lausanne sind Firmen und Ladeninhaber zu grosszügig verbunden («Bonnard et Picot, architectes» ↔
-«Bonnard frères, négociants» als `sicher`, «Imprimerie A. Petter» ↔ «Imprimerie ouvrière» als `wahrscheinlich`). Die Anteile
-in der Tabelle gelten für Lausanne darum nur ohne dieses Verzeichnis.
+12 589 → 12 771 und 27 474 → 32 404. Bern ist noch nicht gemessen; ein Blick auf 11 zufällige Paare ohne Seitenbild
+(Seed 20261212) fand in `sicher` 6 von 6 plausibel.
+
+Lausanne 1907 ist gemessen (Stichprobe 3, Nr. 581–640, gezogen am 13.12.2026 nach dem Stand 137434f, je Stufe Seed
+`20261213-lausanne-rues-<Stufe>`, nur Telefonbuch-Einträge aus keiner früheren Stichprobe; beurteilt am Text wie
+Stichprobe 2, ohne Seitenbild):
+
+| Stufe | n | richtig | falsch | unklar | Präzision |
+|---|---|---|---|---|---|
+| sicher | 20 | 19 | 1 | 0 | 95 % |
+| wahrscheinlich | 20 | 16 | 1 | 3 | 80–95 % |
+| möglich | 20 | 14 | 1 | 5 | 70–95 % |
+
+Das Verzeichnis ist damit so gut verknüpft wie der übrige Lausanner Bestand; in `sicher` trägt fast immer dasselbe Haus.
+Die drei Fehler: «Bonnard et Picot, architectes» ↔ «Bonnard frères, négociants» (Nr. 591, nur über das Leitwort der
+Firma), der Fuhrmann G. Charton ↔ «Charton sœurs, blanchisseuses» im selben Haus (Nr. 616) und die Damenschneiderin
+«Scheidegger-Zaugg, Mme» ↔ Frédéric Scheidegger (Nr. 640, wieder die Frau statt des Mannes). Die unklaren Paare sind
+häufige Namen an anderer Adresse oder mit anderem Beruf. Bei der ersten Durchsicht vom 12.12. fiel zusätzlich «Imprimerie
+A. Petter» ↔ «Imprimerie ouvrière» auf; Firmen, die nur ein allgemeines Leitwort teilen, bleiben eine Fehlerquelle.
 
 **Lausanne.** Keine Stufe ist fehlerfrei. Die sechs Fehler:
 - dreimal die Ehefrau statt des Mannes (Nr. 470, 483, 515): zweimal die Folgezeile
