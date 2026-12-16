@@ -279,7 +279,9 @@ Verknüpfung und Bau laufen durch.
 - ✔ 16.12.2026 **Namensvettern getrennt:** zwei Zeilen der Einwohnerliste desselben Bandes sind zwei Personen, Verbindungen mit mehr Belegen
   gehen vor, rund 7 000 Angestellte und Teilhaber zählen nicht mehr als Firma ([einheiten.md](docs/einheiten.md)). Einheiten 1 224 101 → 1 236 925,
   Wanderungen 1 713 → 1 710; Zuzüge praktisch gleich.
-- Verlinkung von Lausanne, Bern und Zürich: [Plan](docs/plan_verlinkung.md), noch nicht begonnen.
+- ✔ 16.12.2026 **Lausanne verlinkt** (adressbuecher-lausanne 164f01c): 313 Personen am HLS-Artikel geprüft, 359 Einheiten mit Normdaten der Stadt;
+  2 519 Paare 1896–1907 verbunden, 2 793 Einheiten in beiden Bänden statt 480. Einheiten 1 236 925 → 1 234 496, Wanderungen 1 710 → 1 715.
+- Verlinkung von Bern und Zürich: [Plan](docs/plan_verlinkung.md), noch nicht begonnen.
 - offen: Bern 1902–1912, 1914 (Nachlese läuft); Umzüge 1915–1937 warten auf die
   Neulesung der Telefonbücher.
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).

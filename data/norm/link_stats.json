@@ -77,21 +77,21 @@
  },
  "lausanne": {
   "ptt_entries": 36775,
-  "ptt_linked": 12851,
-  "pairs": 32593,
+  "ptt_linked": 12899,
+  "pairs": 32726,
   "decisions": {
-   "wahrscheinlich": 8796,
-   "zu-schwach": 7177,
-   "kein-name": 19070,
-   "mehrdeutig": 5263,
-   "widerspruch": 6859,
-   "sicher": 2333,
-   "möglich": 4225
+   "wahrscheinlich": 8804,
+   "zu-schwach": 7168,
+   "kein-name": 18994,
+   "mehrdeutig": 5268,
+   "widerspruch": 6893,
+   "sicher": 2362,
+   "möglich": 4234
   },
   "by_tier": {
-   "wahrscheinlich": 19841,
-   "sicher": 5319,
-   "möglich": 7433
+   "wahrscheinlich": 19908,
+   "sicher": 5367,
+   "möglich": 7451
   }
  },
  "zuerich": {

@@ -52,7 +52,7 @@ liest den Ordner als eine Tabelle, sortiert nach `id`.
 
 ## data/norm/ab_pairs.csv — dieselbe Person in weit auseinanderliegenden Bänden
 
-Übernommen von Städten mit `pairs` in `config/sources.toml` (seit 16.12.2026 Baden: 1900 und 1910). `cluster.py` verbindet
+Übernommen von Städten mit `pairs` in `config/sources.toml` (seit 16.12.2026 Baden: 1900 und 1910, Lausanne: 1896 und 1907). `cluster.py` verbindet
 Einträge sonst nur über höchstens fünf Jahre; diese Paare zählen als Beleg, ein Widerspruch (Witwe, Allianzname, Vorname)
 verhindert die Bündelung weiterhin.
 

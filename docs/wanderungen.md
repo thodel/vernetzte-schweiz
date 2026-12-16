@@ -677,9 +677,9 @@ keine Quartiere. Gezählt wird nur die Gemeinde selbst (Baden 1910 umfasst den B
 | Stadt | Band | Vorband | Abstand | Personen | Zuzüge | davon Name neu | bleibt | witwe, haushalt |
 |---|---|---|---|---|---|---|---|---|
 | Baden | 1910 | 1900 | 10 Jahre | 1'940 | 1'507 (78 %) | 784 | 331 | 102 |
-| Lausanne | 1907 | 1896 | 11 Jahre | 22'596 | 15'509 (69 %) | 3'669 | 6'711 | 376 |
+| Lausanne | 1907 | 1896 | 11 Jahre | 22'596 | 15'471 (68 %) | 3'590 | 6'745 | 380 |
 
-Von den Personen des Vorbands finden sich wieder: Baden 30 % (331 von 1'114), Lausanne 37 % (6'711 von 18'148);
+Von den Personen des Vorbands finden sich wieder: Baden 30 % (331 von 1'114), Lausanne 37 % (6'745 von 18'148);
 zum Vergleich Zürich 1885→1900 44 % (über 15 Jahre), Bern 1883→1900 30 % (über 17 Jahre, vor den Bänden dazwischen).
 
 - **Initialen** siehe Bern; Lausanne 7 %, Baden 2 % der Zuzüge mit einem unverknüpften Eintrag gleichen Namens und

@@ -1,7 +1,7 @@
 # Plan: Bern, Zürich, Lausanne und Baden verlinken
 
 Stand 16.12.2026, gemessen an VS 182b2c5 (Bern noch ohne 1899) und an `web/normdaten.csv` der vier Stadt-Repos.
-Umgesetzt ist Baden (16.12.2026, unten); die anderen drei Städte sind noch offen. Grundlage ist der [Prüfbericht](normdaten_audit.md) vom 14.11.2026.
+Umgesetzt sind Baden und Lausanne (16.12.2026, unten); Bern und Zürich sind noch offen. Grundlage ist der [Prüfbericht](normdaten_audit.md) vom 14.11.2026.
 
 ## Ausgangslage
 
@@ -97,11 +97,24 @@ Nach jeder Stadt eine Kette in VS, nicht vier auf einmal.
 - **V1:** erst zum Teil. `82_normdaten.py` schliesst ein Handwerk aus, das dem Feld der Person widerspricht, und geprüfte Urteile gehen vor. Die Höchstzahl
   je Person und der Abgleich über die Einheit fehlen noch; Baden braucht sie nicht, Zürich schon.
 
+## Stand Lausanne (16.12.2026, adressbuecher-lausanne 164f01c)
+
+- **V2, V3:** Alle Einträge, deren Name zu einer Person im HLS passt, am Artikel gelesen (382 Zeilen): 329 bestätigt, 28 plausibel, 25 falsch (Vater,
+  Witwe, Namensvetter). Das ergibt 313 Personen an 554 Einträgen, in VS 359 Einheiten; vor allem der Allianzname trägt («Walras-Mailly, Léon»). Nicht am Seitenbild geprüft,
+  Urteile vom Modell. Offen: Charles Fauconnet in Nyon (HLS 031842) fehlt in der Personenliste von VS.
+- **V4:** 2 705 Paare 1896–1907 aus `data/csv/33_paare.csv`, 2 519 davon verbunden; 2 793 Einheiten in beiden Bänden statt 480. Stichprobe am Text:
+  40 zufällige Paare alle stimmig, 40 ohne gleich geschriebenen Allianznamen mit 2 bis 3 fraglichen. Von 22 zufälligen Einheiten
+  nach der Rechnung war eine fraglich. Die 186 nicht verbundenen Paare weichen nach 10 angesehenen Beispielen meist in der Lesung ab («Berdoz»/«Berdos»). Die Regel verlangt mehr als der Name: gleicher Allianzname,
+  ähnlicher Allianzname mit Beruf oder Strasse, gleicher Beruf (ohne Massenberufe) oder gleiches Haus.
+- **Wanderungen:** insgesamt 1 715 statt 1 710.
+- **Offen:** die weiteren Bände auf Scriptorium (V4 oben); Rechte und Aufbau sind noch zu prüfen.
+
 **Was die anderen Städte daraus brauchen: Allianznamen zuerst.** In Zeilen mit Strich («— Nathan, Charles E. L.» nach «Brown-Kronmeier») erbte das
-Modell den Allianznamen der Zeile darüber. In Baden waren 467 Einträge betroffen. Das gleiche Muster (Allianzname steht nicht in der eigenen Zeile)
-haben in den Einträgen, die VS übernimmt (bis 1914), Lausanne bei 863 von 1 437 Strichzeilen mit Allianzname und Zürich bei 7 977 von 199 775 (im ganzen
-Zürcher Repo mit den Bänden nach 1914: 18 703); Bern ist mit 33 von 24 228 kaum betroffen. In Lausanne kann «—» auch den ganzen Namen
-wiederholen; dort ist vor einer Korrektur am Seitenbild zu prüfen, wofür der Strich steht.
+Modell den Allianznamen der Zeile darüber. In Baden waren 467 Einträge betroffen. In Lausanne
+ist der Strich am Seitenbild geprüft: «— —» wiederholt den ganzen Doppelnamen, «—» nur den Familiennamen. Von den 863 Strichzeilen mit
+geerbtem Allianznamen waren dort 798 richtig, falsch nur die mit einfachem Strich. Das gleiche Muster (Allianzname steht nicht in der eigenen Zeile) haben in VS Zürich
+bei 7 977 von 199 775 Zeilen und Bern bei 33 von 24 228. Auch dort ist vor einer Korrektur am Seitenbild zu prüfen, wofür der Strich steht;
+die Zahl sagt nicht, wie viele falsch sind.
 
 ## Zu entscheiden
 

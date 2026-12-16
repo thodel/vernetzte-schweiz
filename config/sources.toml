@@ -231,9 +231,10 @@ files = [
 id = "lausanne"
 label = "Lausanne"
 repo = "thodel/adressbuecher-lausanne"
-commit = "725757906cc653e83c227a620fe142cc2323a3ab"
+commit = "164f01c1876b35dd188b403e45df9eb45dddbad2"
 site = "https://thodel.github.io/adressbuecher-lausanne/"
 authority = "data/csv/10_authority_links.csv"
+pairs = "data/csv/33_paare.csv"
 # Indicateur vaudois; gelesen mit qwen3.8 (ohne Nachkorrektur). 1907 dazu die übrigen Waadtländer
 # Gemeinden: jeder Eintrag trägt seine Gemeinde 1914 in `municipality`.
 files = [
