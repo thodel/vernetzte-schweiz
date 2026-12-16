@@ -360,7 +360,7 @@ Namenszeilen und der Neulesung von Band 2c: **423 Paare** (50, 252, 121). Stand 
 Neulesung von Band 2b 1913/14 ([neulesung_2b.md](neulesung_2b.md)): **430 Paare** (50, 258, 122). Stand 20.11.2026,
 mit Zürich 1901: 482 Paare; nach der Neulesung von Band 2a 1911–1914 ([neulesung_2a.md](neulesung_2a.md)):
 **480 Paare** (57, 298, 125); mit den Ortschaften aus `data/ref/place_aliases.csv` (Wengen, Ostermundigen,
-Wabern …): **484 Paare** (56, 303, 125); mit Zürich 1902: **493 Paare** (58, 309, 126); mit Zürich 1903, 1904, 1907, 1909 und 1910: **524 Paare** (59, 336, 129); mit Zürich 1911: **526 Paare** (59, 336, 131); nach der Neulesung der Bände 1 und 3 1911–1914 ([neulesung_13.md](neulesung_13.md)): **557 Paare** (61, 367, 129); mit Montreux bei Le Châtelard-Montreux: **563 Paare** (62, 370, 131); mit Zürich 1913: **571 Paare** (66, 376, 129); mit Bern 1861 und 1862: **568 Paare** (66, 376, 126); mit Bern 1863 und 1865: **569 Paare** (65, 378, 126); mit Bern 1866, 1868, 1870, 1871, 1873, 1875, 1877 und 1879: **577 Paare** (65, 386, 126). Stand 04.12.2026, mit Basel 1865–1910 und Zürich 1905, 1906, 1908 und 1912: **1 349 Paare** (204, 861, 284; vor den vier Zürcher Bänden 1 274: 186, 815, 273). Stand 06.12.2026, mit Zürich 1877 (adressbuecher-zuerich 31e65b8): **1 406 Paare** (229, 893, 284; davor 1 405: 230, 889, 286); mit Zürich 1878 und 1879 (5687200): **1 408 Paare** (233, 892, 283); Stand 08.12.2026, mit Zürich 1880–1883 (e1ed4e1): **1 416 Paare** (239, 895, 282); Stand 09.12.2026, mit Zürich 1884 und 1886–1891 (9b1c2ca): **1 452 Paare** (249, 919, 284); Stand 10.12.2026, mit Zürich 1892 und 1893 (0a395e9): **1 463 Paare** (247, 937, 279); Stand 12.12.2026, mit Zürich 1895–1898 (179b29b): **1 536 Paare** (266, 996, 274); mit den Häuserverzeichnissen von Bern 1883/1900 und Lausanne 1907: **1 544 Paare** (268, 1 002, 274); Stand 13.12.2026, mit Zürich 1899 (7f4e281): **1 552 Paare** (270, 1 005, 277); Stand 16.12.2026, mit zehn Berner Bänden 1881–1901 (ec25598), Zürich 1894 (f0d7006) und den Zürcher Telefonbüchern 1899–1904 und 1906: **1 709 Paare** (294, 1 119, 296). 300 Paare sind neu, 143 fallen weg; Bern steht neu bei 167 statt 86 Wegzügen und 110 statt 58 Ankünften. Durchsicht von 20 zufälligen neuen Paaren `stark` und `mittel` (Seed 20261216): 13 plausibel, 5 unklar (häufiger Name, allgemeiner Beruf), 2 wohl falsch («Ott, Joh. Georg», Auskunftsbureau → Metzger; «Sollberger, Anna Barb.» → «Anna Mar.»).
+Wabern …): **484 Paare** (56, 303, 125); mit Zürich 1902: **493 Paare** (58, 309, 126); mit Zürich 1903, 1904, 1907, 1909 und 1910: **524 Paare** (59, 336, 129); mit Zürich 1911: **526 Paare** (59, 336, 131); nach der Neulesung der Bände 1 und 3 1911–1914 ([neulesung_13.md](neulesung_13.md)): **557 Paare** (61, 367, 129); mit Montreux bei Le Châtelard-Montreux: **563 Paare** (62, 370, 131); mit Zürich 1913: **571 Paare** (66, 376, 129); mit Bern 1861 und 1862: **568 Paare** (66, 376, 126); mit Bern 1863 und 1865: **569 Paare** (65, 378, 126); mit Bern 1866, 1868, 1870, 1871, 1873, 1875, 1877 und 1879: **577 Paare** (65, 386, 126). Stand 04.12.2026, mit Basel 1865–1910 und Zürich 1905, 1906, 1908 und 1912: **1 349 Paare** (204, 861, 284; vor den vier Zürcher Bänden 1 274: 186, 815, 273). Stand 06.12.2026, mit Zürich 1877 (adressbuecher-zuerich 31e65b8): **1 406 Paare** (229, 893, 284; davor 1 405: 230, 889, 286); mit Zürich 1878 und 1879 (5687200): **1 408 Paare** (233, 892, 283); Stand 08.12.2026, mit Zürich 1880–1883 (e1ed4e1): **1 416 Paare** (239, 895, 282); Stand 09.12.2026, mit Zürich 1884 und 1886–1891 (9b1c2ca): **1 452 Paare** (249, 919, 284); Stand 10.12.2026, mit Zürich 1892 und 1893 (0a395e9): **1 463 Paare** (247, 937, 279); Stand 12.12.2026, mit Zürich 1895–1898 (179b29b): **1 536 Paare** (266, 996, 274); mit den Häuserverzeichnissen von Bern 1883/1900 und Lausanne 1907: **1 544 Paare** (268, 1 002, 274); Stand 13.12.2026, mit Zürich 1899 (7f4e281): **1 552 Paare** (270, 1 005, 277); Stand 16.12.2026, mit zehn Berner Bänden 1881–1901 (ec25598), Zürich 1894 (f0d7006) und den Zürcher Telefonbüchern 1899–1904 und 1906: **1 709 Paare** (294, 1 119, 296), mit Bern 1899 **1 711 Paare** (292, 1 122, 297): 11 Paare sind neu datiert, 10 sind neu, 8 fallen weg. 300 Paare sind neu, 143 fallen weg; Bern steht neu bei 167 statt 86 Wegzügen und 110 statt 58 Ankünften. Durchsicht von 20 zufälligen neuen Paaren `stark` und `mittel` (Seed 20261216): 13 plausibel, 5 unklar (häufiger Name, allgemeiner Beruf), 2 wohl falsch («Ott, Joh. Georg», Auskunftsbureau → Metzger; «Sollberger, Anna Barb.» → «Anna Mar.»).
 
 **Stichprobe 6** (`data/review/m10_wanderungen_6.csv`, Seed 15) prüft, was neu dazukommt:
 30 der 110 Paare aus «klar vorn» und 3 Paare mit seltenem Beruf.
@@ -412,7 +412,7 @@ Die Paarsuche oben sucht dieselbe Person an zwei Orten. Die Zuzüge fragen ander
 einem Band einer Stadt zum ersten Mal, und woher stammt er? Das geht nur, wo die Adressbücher den
 Heimatort nennen und mehrere Bände vorliegen, im Zeitfenster nur in **Aarau 1867–1913**
 (Gebäude- und Einwohnerlisten, bis 1899 rund 60 % der Personen mit Heimatort, 1901 24 %, 1913 35 %). **Zürich 1867–1914** hat
-mehrere Bände, aber keinen Heimatort: dort nur die Zuzüge selbst, ebenso in **Bern 1861–1901** (26 Bände) sowie
+mehrere Bände, aber keinen Heimatort: dort nur die Zuzüge selbst, ebenso in **Bern 1861–1901** (27 Bände) sowie
 **Baden und Lausanne** (je zwei Bände, 10 und 11 Jahre auseinander). **Basel 1862** kommt fertig gerechnet aus dem
 Basler Repo, mit dem Vorband 1850 vor dem Zeitfenster (unten); für die Bände 1865–1910 rechnet es noch keine Zuzüge. Die Seite zeigt alle sechs unter `#/wanderungen?v=zuzug`
 (Auswahl «Stadt»).
@@ -599,8 +599,8 @@ und 1850, die nicht eingelesen sind. Eine zweite Fassung der Regeln liefe ausein
 
 ### Bern 1861–1901 (ohne Heimatort)
 
-Seit 16.12.2026 mit 26 Bänden: 1861–1879 in Fraktur (Gemini), dazu 1881, 1883/84, 1886, 1888, 1891, 1893, 1895, 1897, 1900 und
-1901 sowie die Supplemente von 1894 und 1896, die vollständige Einwohnerverzeichnisse sind. 1899 ist zurückgestellt. Gerechnet wie
+Seit 16.12.2026 mit 27 Bänden: 1861–1879 in Fraktur (Gemini), dazu 1881, 1883/84, 1886, 1888, 1891, 1893, 1895, 1897, 1899, 1900 und
+1901 sowie die Supplemente von 1894 und 1896, die vollständige Einwohnerverzeichnisse sind. 1899 liegt mit 77 % voll korrekten Einträgen unter der Schwelle von 80 % und ist auf Entscheid übernommen (adressbuecher-bern#4). Gerechnet wie
 Zürich (Hausnummer je Strasse, keine Quartiere), mit einer Umnummerierung 1882 («Die Häuser-Nummerirung in Bern»):
 Bei verknüpften Paaren stimmt die Hausnummer 1879→1883 in 9 von 2'640 Fällen, zwischen den Bänden 1861–1879 in
 59–80 %. Der Band 1881 bestätigt die Grenze: 1879→1881 stimmen 66 % der Hausnummern, 1881→1883 1 % (50 von 4'652),
@@ -624,23 +624,26 @@ Der Heimatort steht bei rund 1 % der Einträge (1861 92 von 6'345); die Herkunft
 | 1877 | 1875 | 2 | 6'111 | 841 (14 %) | 221 | 4'926 | 344 | 85 % |
 | 1879 | 1877 | 2 | 5'868 | 1'239 (21 %) | 276 | 4'250 | 379 | 70 % |
 | 1881 | 1879 | 2 | 8'350 | 4'255 (51 %) | 1'272 | 3'587 | 508 | 61 % |
-| 1883 | 1881 | 2 | 7'485 | 1'597 (21 %) | 323 | 5'327 | 561 | 64 % |
+| 1883 | 1881 | 2 | 7'485 | 1'597 (21 %) | 323 | 5'328 | 560 | 64 % |
 | 1886 | 1883 | 3 | 7'836 | 2'745 (35 %) | 572 | 4'483 | 608 | 60 % |
 | 1888 | 1886 | 2 | 9'486 | 3'219 (34 %) | 644 | 5'411 | 856 | 69 % |
 | 1891 | 1888 | 3 | 10'815 | 3'180 (29 %) | 683 | 6'927 | 708 | 73 % |
 | 1893 | 1891 | 2 | 11'000 | 1'635 (15 %) | 322 | 8'823 | 542 | 82 % |
-| 1894 | 1893 | 1 | 11'398 | 1'323 (12 %) | 314 | 9'609 | 466 | 87 % |
+| 1894 | 1893 | 1 | 11'398 | 1'323 (12 %) | 314 | 9'610 | 465 | 87 % |
 | 1895 | 1894 | 1 | 11'151 | 1'204 (11 %) | 261 | 9'565 | 382 | 84 % |
-| 1896 | 1895 | 1 | 12'142 | 1'631 (13 %) | 301 | 9'996 | 515 | 90 % |
-| 1897 | 1896 | 1 | 12'888 | 2'974 (23 %) | 519 | 9'217 | 697 | 76 % |
-| 1900 | 1897 | 3 | 13'390 | 3'366 (25 %) | 794 | 9'256 | 768 | 72 % |
-| 1901 | 1900 | 1 | 14'016 | 2'530 (18 %) | 600 | 10'906 | 580 | 81 % |
+| 1896 | 1895 | 1 | 12'142 | 1'632 (13 %) | 301 | 9'995 | 515 | 90 % |
+| 1897 | 1896 | 1 | 12'888 | 2'973 (23 %) | 519 | 9'218 | 697 | 76 % |
+| 1899 | 1897 | 2 | 11'987 | 1'483 (12 %) | 371 | 10'021 | 483 | 78 % |
+| 1900 | 1899 | 1 | 13'390 | 2'504 (19 %) | 643 | 10'312 | 574 | 86 % |
+| 1901 | 1900 | 1 | 14'016 | 2'570 (18 %) | 604 | 10'880 | 566 | 81 % |
 
 «bleibt» schliesst Personen ein, die im Vorband fehlen und zwei Bände zurück stehen; das letzte Verhältnis ist darum
 leicht zu hoch.
 
 - **1881** nennt 8'350 Personen, 1879 5'868: Ein grosser Teil der Zuzüge 1881 (51 %) kommt vom grösseren Umfang, nicht aus
   Zuwanderung. In den Bänden 1893–1896 liegt der Anteil bei 11–15 %, 1897 bei 23 %.
+- **1899** nennt mit 11'987 weniger Personen als 1897 (12'888) und 1900 (13'390) und hat bekannte Lesefehler
+  (adressbuecher-bern#4). Ein Teil der Zuzüge 1900 (19 %) sind darum wohl Personen, die 1899 fehlen.
 - **Der Anteil springt** bis 1879 zwischen 13 und 31 %, auch bei gleichem Abstand (1871 14 %, 1873 13 %, 1875 31 %).
   1873→1875 stimmt auch die Hausnummer bei verknüpften Paaren am seltensten (61 %, sonst 73–85 %): Unterschiede
   in Lesung und Satz der einzelnen Bände tragen vermutlich bei. Einzelne Jahre sind darum keine Zeitreihe der

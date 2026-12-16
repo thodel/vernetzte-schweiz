@@ -263,7 +263,7 @@ im günstigen Fall.
 Häuserverzeichnis von Lausanne 1907. Bern: verknüpfte Einträge 27 065 → 27 885, Paare 101 744 → 108 631; Lausanne
 12 589 → 12 771 und 27 474 → 32 404.
 
-**Zehn Berner Bände 1881–1901 (seit 16.12.2026).** Verknüpfte Einträge 27 885 → 33 465 von 54 818, Paare 108 631 → 394 629. Die Stichproben für Bern sind davor gezogen; die neuen Bände sind noch nicht eigens gemessen.
+**Zehn Berner Bände 1881–1901 (seit 16.12.2026).** Verknüpfte Einträge 27 885 → 33 465 von 54 818, Paare 108 631 → 394 629. Die Stichproben für Bern sind davor gezogen; die neuen Bände sind noch nicht eigens gemessen. Mit 1899 (selber Tag) 33 668 verknüpfte Einträge und 438 337 Paare.
 
 Bern, Hauseigentümer 1883 und 1900 (Stichprobe 3, Nr. 641–700, gezogen am 13.12.2026 nach dem Stand 55c0a10, je Stufe
 Seed `20261213-bern-eigentuemer-<Stufe>`, nur Telefonbuch-Einträge aus keiner früheren Stichprobe; am Text beurteilt):

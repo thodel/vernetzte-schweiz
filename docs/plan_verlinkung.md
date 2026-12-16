@@ -1,0 +1,85 @@
+# Plan: Bern, Zürich, Lausanne und Baden verlinken
+
+Stand 16.12.2026, gemessen an VS 182b2c5 (Bern noch ohne 1899) und an `web/normdaten.csv` der vier Stadt-Repos.
+Der Plan ist ein Vorschlag; umgesetzt ist davon nichts. Grundlage ist der [Prüfbericht](normdaten_audit.md) vom 14.11.2026.
+
+## Ausgangslage
+
+Aarau und Basel geben ihre Normdaten (Wikidata, HLS, GND) an Vernetzte Schweiz (VS) weiter. Die vier anderen Städte
+zeigen Kandidaten nur auf der eigenen Seite, «ungeprüft». VS liest sie nicht.
+
+| | Bern | Zürich | Lausanne | Baden |
+|---|---:|---:|---:|---:|
+| Einheiten (Personen und Firmen) in VS | 119 638 | 528 004 | 76 115 | 8 268 |
+| davon in mindestens zwei Bänden | 48 054 | 262 760 | 471 | 73 |
+| davon mit Telefonbuch | 3 274 | 14 026 | 2 769 | 274 |
+| Einheiten mit Normdaten in VS | 77 | 262 | 49 | 1 |
+| Einheiten mit Kandidaten der Stadt | 1 238 | 2 178 | 262 | 25 |
+| davon «wahrscheinlich» und in VS ohne Normdaten | 465 | 998 | 169 | 23 |
+
+Zürich: nur Bände bis 1914. Weitere 7 204 Kandidatenzeilen liegen nach 1914, ausserhalb des Zeitfensters von VS.
+
+Drei Befunde bestimmen die Reihenfolge:
+
+1. **Die Kandidaten sind da, aber ungeprüft.** In der Stichprobe waren von den «wahrscheinlichen» in diesen vier Städten
+   18 von 23 richtig, 2 falsch, 3 unklar. «Möglich» war 26 von 37 richtig, in Zürich nur 4 von 11. Beide Werte stammen
+   von den damaligen wenigen Bänden und gelten für den heutigen Bestand nicht ohne neue Messung.
+2. **Häufige Namen überwuchern Zürich.** «Johann Jakob Müller» (HLS 016327) hängt an 582 Einträgen, Hans Müller an 196.
+   Eine Person kann je Band nur wenige Einträge haben; diese Grenze fehlt in `82_normdaten.py`.
+3. **Lausanne und Baden sind über die Zeit nicht verbunden.** `cluster.py` verbindet höchstens 5 Jahre (`MAX_GAP`),
+   zwischen den Bänden liegen 11 (1896, 1907) und 10 Jahre (1900, 1910). Die Stadt-Repos kennen die Paare schon:
+   Lausanne 9 308 (2 995 sicher), Baden 605 (106 sicher).
+
+## Schritte
+
+**V1 — Kandidaten schärfen** (`82_normdaten.py`, gleich in allen vier Repos)
+- Höchstzahl je Person, Band und Verzeichnis; darüber fällt die Person in diesem Band weg.
+- Allianzname als Beleg: «Morel-Marcel» passt zur Ehefrau Marcel im HLS bzw. in Wikidata (P26), ein anderer Name schliesst aus.
+- «Möglich» nicht mehr allein über ein Berufsstichwort («Kaufmann» → Wirtschaft).
+- Über die Einheit statt über den Eintrag abgleichen: Beruf, Adresse und Lebensdaten müssen zu allen Jahren passen. Wer
+  nach dem Tod noch eingetragen ist, ist es nicht (ausser Witwe und Firma).
+- *Fertig, wenn:* keine Person an mehr Einträgen je Band hängt als erlaubt; die 60 geprüften Fälle des Prüfberichts aus diesen
+  vier Städten als Test laufen und kein richtiger «wahrscheinlicher» verloren geht.
+
+**V2 — Am HLS-Artikel prüfen** (Verfahren von Basel, `32_hls_check.csv`)
+- Alle «wahrscheinlichen» mit HLS-Nummer am Artikel prüfen: bestätigt, zweifelhaft, falsch, ungeprüft; mit Begründung.
+- Je Person einmal prüfen, nicht je Eintrag. Obergrenze ist die Zahl der «wahrscheinlichen» Personen vor V1:
+  Bern 250, Zürich 815 (mit den Bänden nach 1914), Lausanne 173, Baden 24.
+- *Fertig, wenn:* je Stadt 40 Zuordnungen am Artikel und am Seitenbild nachgeprüft sind (Baden alle) und mindestens 90 % stimmen.
+
+**V3 — In VS übernehmen**
+- Geprüfte Zuordnungen in `data/csv/10_authority_links.csv` der Stadt (heute mit Absicht leer); `ingest_ab.py` liest die Datei schon.
+- Widersprüche (heute 5 Einheiten) und Einheiten mit mehreren Personen (38) von Hand.
+- Dann `authority.py`, HLS-Abdeckung und Elites suisses neu rechnen.
+- *Fertig, wenn:* Stadtseite und VS für denselben Eintrag dieselbe Person nennen.
+
+**V4 — Lausanne und Baden über die Zeit verbinden**
+- Die «sicheren» Paare aus `web/baende.csv` als zusätzliche Kanten in `cluster.py`, trotz der Lücke von 10 bzw. 11 Jahren;
+  «wahrscheinlich» erst nach einer Stichprobe.
+- Die Einträge der Lausanner Gemeinden 1907 bleiben getrennt: Für sie gibt es keinen zweiten Band.
+- *Fertig, wenn:* von 40 neuen Verbindungen je Stadt mindestens 90 % stimmen. Mehr Jahrgänge
+  helfen stärker als jede Regel.
+- Lausanne: Auf Scriptorium liegen 1895, 1898, 1899, 1901–1905, 1908–1911 und 1914 (Recherche 16.12.2026). Mit ihnen wäre
+  zwischen 1895 und 1914 keine Lücke grösser als 3 Jahre, und die heutige Regel würde genügen. Vor dem Lesen zu prüfen: Aufbau je Band, Rechte.
+- Baden: Vor 1914 ist kein weiterer Band gefunden; hier bleibt nur der Weg über die Paare.
+
+**V5 — Amtsträger und Elites suisses**
+- Behördenverzeichnisse der Bände als eigene Liste wie in Basel (Regierungsrat, Stadtrat, Professoren): wenige Personen, fast
+  alle mit HLS-Artikel, darum die besten Anker. Vorher prüfen, welche Bände diese Seiten überhaupt gelesen haben.
+- Elites-suisses-Kandidaten (Zürich 346, Lausanne 244, Bern 118, Baden 5 Einheiten) an V2 anschliessen.
+
+## Reihenfolge
+
+| | Stadt | Warum |
+|---|---|---|
+| 1 | Baden | 24 Personen, alles von Hand prüfbar; erprobt V1 bis V4 im Kleinen |
+| 2 | Lausanne | 173 Personen; seltene Allianznamen geben gute Belege; braucht V4 am nötigsten |
+| 3 | Bern | 250 Personen; erst wenn 1902–1912 und 1914 übernommen sind, sonst wird zweimal gerechnet |
+| 4 | Zürich | am meisten Personen und am meisten Namensvettern; braucht V1 am dringendsten |
+
+Nach jeder Stadt eine Kette in VS, nicht vier auf einmal.
+
+## Zu entscheiden
+
+- **Schwelle:** Was erscheint in VS? Vorschlag: «bestätigt» und geprüfte «wahrscheinliche»; «möglich» bleibt nur auf der Stadtseite.
+- **Zürich nach 1914:** Vorschlag: mitprüfen, weil es dieselben Personen sind, aber nur auf der Stadtseite zeigen.

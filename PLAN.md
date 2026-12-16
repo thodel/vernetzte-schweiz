@@ -271,7 +271,11 @@ Verknüpfung und Bau laufen durch.
   1 158 515 → 1 221 564; mit Telefonbuch verknüpft Bern 27 885 → 33 465, Zürich 49 521 → 102 200; Wanderungen 1 552 → 1 709
   (stark 294, mittel 1 119, schwach 296). Zuzüge Zürich 1894 24 %, 1895 32 % (jetzt mit Vorband 1894); Bern 1900 jetzt mit Vorband
   1897 (25 % statt 75 %). Damit liegt Zürich 1877–1914 lückenlos vor. Umzüge 1938–1950 neu gerechnet ([migration_1950.md](docs/migration_1950.md)).
-- offen: Bern 1899 (Stichprobe 62 von 80, zurückgestellt) und 1902–1912, 1914 (Nachlese läuft); Umzüge 1915–1937 warten auf die
+- ✔ 16.12.2026 **Bern 1899** (adressbuecher-bern 7d0313e, Stichprobe 62 von 80 = 77 %, auf Entscheid übernommen, Nachbesserung in
+  adressbuecher-bern#4): Einträge 4 676 010 → 4 695 502, Einheiten 1 221 564 → 1 224 187; mit Telefonbuch verknüpft 33 465 →
+  33 668; Wanderungen 1 709 → 1 711. Zuzüge Bern 1900 jetzt mit Vorband 1899 (19 % statt 25 %).
+- Verlinkung der vier Städte Bern, Zürich, Lausanne und Baden mit Normdaten: [Plan](docs/plan_verlinkung.md), noch nicht begonnen.
+- offen: Bern 1902–1912, 1914 (Nachlese läuft); Umzüge 1915–1937 warten auf die
   Neulesung der Telefonbücher.
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).
 
