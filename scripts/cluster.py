@@ -14,6 +14,8 @@ Kanten (Belege, dass zwei Einträge dieselbe Einheit meinen):
   und benachbarter Bände: dieselben Regeln ohne Telefonnummer.
 - **Telefonbuch ↔ Adressbuch**: die Paare aus M2 (`links/ptt_ab/`) der Stufen `sicher`
   und `wahrscheinlich`. `möglich` bleibt ein Paar und bündelt nicht.
+- **Paare der Stadt** (`data/norm/ab_pairs.csv`, sources.toml: `pairs`): dieselbe Person in Bänden, die weiter als fünf
+  Jahre auseinanderliegen (Baden 1900 und 1910), im Repo der Stadt bestimmt und durchgesehen.
 
 Die Kanten werden nach Stärke verarbeitet. Zwei Bündel werden nur vereinigt, wenn nichts
 widerspricht (`conflict`): zwei unvereinbare Vornamen, verschiedene Allianznamen, Witwe und
@@ -48,6 +50,7 @@ from link_ptt_ab import (  # noqa: E402
 from parse_ptt import FIRM  # noqa: E402
 
 PHONE_GAP = 3        # gleiche Nummer allein verbindet nur über so viele Jahre
+PAIR_SCORE = {"sicher": 8, "wahrscheinlich": 5}  # Paare der Stadt, gewichtet wie die Paare aus M2
 MAX_GAP = 5          # Jahre zwischen zwei direkt verbundenen Einträgen
 # Bindewörter fallen weg; Rechtsformen bleiben, vereinheitlicht: «Preiswerk Söhne» und
 # «Preiswerk & Co.» sind zwei Firmen
@@ -494,6 +497,12 @@ def main() -> None:
                 ev = f"m2:{l['tier']}+{l['evidence']}"
                 extra.append((8 if l["tier"] == "sicher" else 5, i, j, evidence.setdefault(ev, ev)))
                 m2 += 1
+    city_pairs = 0
+    for p in open_csv(NORM / "ab_pairs.csv"):
+        i, j = pos[p["id_a"]], pos[p["id_b"]]
+        if recs[i][FIRM_] == recs[j][FIRM_]:
+            extra.append((PAIR_SCORE[p["tier"]], i, j, evidence.setdefault(ev := f"stadt:{p['evidence']}", ev)))
+            city_pairs += 1
     del pos
     group_of = block_groups(len(block_list), [(block_of[i], block_of[j]) for _, i, j, _ in extra])
     group_blocks, group_extra = defaultdict(list), defaultdict(list)
@@ -546,6 +555,7 @@ def main() -> None:
         "with_ptt_and_ab": sum(1 for t in summaries if t[n_ptt] and t[n_ab]),
         "span_10y": sum(1 for t in summaries if t[last] - t[first] >= 10),
         "edges": {k: outcome[k] for k in EDGE_OUTCOMES if outcome[k]}, "m2_edges": m2,
+        "city_pairs": city_pairs,
         "by_kind": dict(Counter(t[kind] for t in summaries)),
         "largest": max(size),
     }

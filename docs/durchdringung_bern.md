@@ -243,17 +243,7 @@ ist die Zuordnung der gelesenen Angabe, nicht die Lesung selbst.
 ## Ergebnis
 
 <!-- TABELLEN:START -->
-{
- "stand": {
-  "ptt_eintraege": 802671,
-  "ptt_be_fenster": 68934
- },
- "gemeinden": {
-  "n": 405,
-  "ausgeschlossen": [
-   [
-    "Niederried bei Kallnach",
-    "Erwerbstätige über 60 % der BevölkeStand der Daten: `data/norm/ptt_entries.csv.gz` mit 802 671 Einträgen, davon 68 934 im Kanton Bern 1909–1914.
+Stand der Daten: `data/norm/ptt_entries.csv.gz` mit 802 671 Einträgen, davon 68 934 im Kanton Bern 1909–1914.
 
 **Gemeinden um 1910: Grössenklasse**
 

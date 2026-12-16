@@ -13,6 +13,9 @@ Für dieses Dokument wurde nichts verändert und nichts neu gerechnet. Ausnahme:
 - In Bern und Zürich liefert `82_normdaten.py` wegen eines Fehlers keinen einzigen reinen Wikidata-Kandidaten.
 - Gar keine Normdaten haben Bern früh (1795–1848, alle Bände), Zürich 1859 und das kommende `adressbuecher-basel-frueh`.
 
+**Nachtrag 16.12.2026:** Baden ist seit adressbuecher-baden 37e7b94 geprüft und nicht mehr leer (56 sichtbare Zeilen in `10_authority_links.csv`, 30 Personen,
+36 Einheiten in VS); die Aussagen zu Baden unten beschreiben den Stand davor. Siehe [plan_verlinkung.md](plan_verlinkung.md).
+
 ## 1. Woher die Normdaten kommen
 
 | Repo | Dateien | Skript | Prüfung |

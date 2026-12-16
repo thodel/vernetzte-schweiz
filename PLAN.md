@@ -274,7 +274,9 @@ Verknüpfung und Bau laufen durch.
 - ✔ 16.12.2026 **Bern 1899** (adressbuecher-bern 7d0313e, Stichprobe 62 von 80 = 77 %, auf Entscheid übernommen, Nachbesserung in
   adressbuecher-bern#4): Einträge 4 676 010 → 4 695 502, Einheiten 1 221 564 → 1 224 187; mit Telefonbuch verknüpft 33 465 →
   33 668; Wanderungen 1 709 → 1 711. Zuzüge Bern 1900 jetzt mit Vorband 1899 (19 % statt 25 %).
-- Verlinkung der vier Städte Bern, Zürich, Lausanne und Baden mit Normdaten: [Plan](docs/plan_verlinkung.md), noch nicht begonnen.
+- ✔ 16.12.2026 **Baden verlinkt** (adressbuecher-baden 37e7b94): 30 Personen geprüft, 29 davon am HLS-Artikel, 36 Einheiten mit Normdaten der Stadt; 132 Paare
+  1900–1910 verbunden, 180 Einheiten in beiden Bänden statt 73; Wanderungen 1 711 → 1 713. Zuzüge Baden 1910 unverändert 78 %.
+- Verlinkung von Lausanne, Bern und Zürich: [Plan](docs/plan_verlinkung.md), noch nicht begonnen.
 - offen: Bern 1902–1912, 1914 (Nachlese läuft); Umzüge 1915–1937 warten auf die
   Neulesung der Telefonbücher.
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).

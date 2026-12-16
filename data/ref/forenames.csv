@@ -441,11 +441,11 @@ Thekla,627,7,0,0
 Casimir,449,184,0,0
 Berth,632,0,0,0
 Antoine,467,163,0,21
-Michel,507,117,1,381
 René,451,173,0,0
 Wilhne,623,0,0,0
 Wm,508,115,0,0
 Marcel,505,117,0,40
+Michel,505,117,1,381
 Valent,621,0,0,0
 Benjamin,534,85,0,1
 Guido,501,116,2,0
@@ -523,10 +523,10 @@ Kasimir,435,14,0,1
 Sebastian,406,43,0,0
 Flora,440,6,1,6
 Beda,421,24,0,0
-Nathan,364,78,0,48
 Siegf,442,0,0,0
 Ag,441,0,0,0
 Nanette,441,0,0,0
+Nathan,363,78,0,48
 Otilie,439,0,0,0
 Rosette,430,8,0,0
 Paolo,386,48,6,0
@@ -863,11 +863,11 @@ Virg,145,0,0,0
 Walp,145,0,0,0
 Goth,144,0,0,0
 Siegr,144,0,0,0
-Wendel,144,0,0,1
 Willh,144,0,0,0
 Adel,143,0,0,0
 Camill,143,0,0,0
 Fred,143,0,0,0
+Wendel,143,0,0,1
 Cecile,133,9,0,0
 Hieronimus,142,0,0,0
 Camillo,137,4,0,0
@@ -6299,7 +6299,6 @@ Stanislav,2,0,0,0
 Steege,2,0,0,0
 Stegm,2,0,0,0
 Steinhauermstrs,2,0,0,0
-Stockli,2,0,0,0
 Sts,2,0,0,0
 Suf,2,0,0,0
 Sulpiz,2,0,0,0

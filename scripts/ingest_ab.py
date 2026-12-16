@@ -19,6 +19,7 @@ AUTH_FIELDS = [
     "id", "city", "volume", "qid", "label", "birth", "death", "hls_id", "gnd",
     "tier", "hls_check", "evidence", "score",
 ]
+PAIR_FIELDS = ["id_a", "id_b", "tier", "evidence"]
 VISIBLE_TIERS = {"wahrscheinlich", "möglich", "sicher"}
 
 
@@ -99,6 +100,7 @@ def main() -> None:
     cfg = config()
     entries: dict[str, dict] = {}
     authority: list[dict] = []
+    pairs: list[dict] = []
     stats: Counter = Counter()
     for c in cfg["city"]:
         cid, repo, commit = c["id"], c["repo"], c["commit"]
@@ -133,8 +135,17 @@ def main() -> None:
                 continue
             authority.append({**r, "id": f"{cid}:{r['entry_id']}", "city": cid})
             stats[(cid, "normdaten sichtbar")] += 1
+        if c.get("pairs"):
+            found = [{"id_a": f"{cid}:{r['entry_id']}", "id_b": f"{cid}:{r['other_id']}", "tier": r["tier"],
+                      "evidence": r["evidence"]} for r in read_csv(fetch(repo, commit, c["pairs"]))]
+            lost = [p for p in found if p["id_a"] not in entries or p["id_b"] not in entries]
+            if lost:
+                raise SystemExit(f"{cid}: Paare ohne Eintrag: {lost[:3]}")
+            pairs += found
+            stats[(cid, "paare über Bände")] = len(found)
     missing = [a["id"] for a in authority if a["id"] not in entries]
     write_parts(NORM / "ab_entries", ENTRY_FIELDS, sorted(entries.values(), key=lambda e: e["id"]), "city")
+    write_csv(NORM / "ab_pairs.csv", PAIR_FIELDS, sorted(pairs, key=lambda p: (p["id_a"], p["id_b"])))
     write_csv(NORM / "ab_authority.csv", AUTH_FIELDS, sorted(authority, key=lambda a: (a["id"], a["qid"])))
     for k in sorted(stats):
         print(f"{k[0]:8} {k[1]:26} {stats[k]:>7}")

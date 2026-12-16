@@ -50,6 +50,18 @@ liest den Ordner als eine Tabelle, sortiert nach `id`.
 |---|---|
 | Zürich | **Zusätzliche Spalte `district`** (ab [adressbuecher-zuerich@3c1a6a7](https://github.com/thodel/adressbuecher-zuerich/commit/3c1a6a7)): 1859 `Grosse Stadt` / `Kleine Stadt` (g/k an der Hausnummer), 1875 und 1885 die alte Gemeinde hinter der Hausnummer (`Riesbach`, `Aussersihl` …; seit 1893 Teil der Stadt), 1900 `Kreis I`–`Kreis V`, 1914 `Kreis 1`–`Kreis 8`; leer ausserhalb der Stadt (dann steht die Gemeinde in `municipality`). **`building_no` 1914:** das Lesemodell hatte in 12 015 Einträgen den Kreis als Hausnummer gelesen («6 Habsburgstrasse 26» → `6`); seit 3c1a6a7 steht die gedruckte Nummer. Die Hausnummern 1859 und die der Ausgemeinden 1875/1885 sind alte Nummern und nicht mit den heutigen vergleichbar. |
 
+## data/norm/ab_pairs.csv — dieselbe Person in weit auseinanderliegenden Bänden
+
+Übernommen von Städten mit `pairs` in `config/sources.toml` (seit 16.12.2026 Baden: 1900 und 1910). `cluster.py` verbindet
+Einträge sonst nur über höchstens fünf Jahre; diese Paare zählen als Beleg, ein Widerspruch (Witwe, Allianzname, Vorname)
+verhindert die Bündelung weiterhin.
+
+| Spalte | Inhalt |
+|---|---|
+| `id_a`, `id_b` | Adressbuch-Einträge, der frühere zuerst |
+| `tier` | `sicher` oder `wahrscheinlich` |
+| `evidence` | Belege der Stadt (`vorname+3;beruf`, `person geprüft` …) |
+
 ## data/norm/ab_authority.csv — Normdaten der Adressbuch-Einträge
 
 Übernommen aus `10_authority_links.csv` der Städte. **Sichtbar ist alles bis «möglich»**:

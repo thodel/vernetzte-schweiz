@@ -1,11 +1,12 @@
 import random
 import sys
 import unittest
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
-from cluster import MAX_GAP, Clusters, block_edges, distinct, edge, firm_name_key, line_key, street  # noqa: E402
+from cluster import MAX_GAP, PAIR_SCORE, Clusters, block_edges, cluster_group, distinct, edge, firm_name_key, line_key, street  # noqa: E402
 from link_ptt_ab import forename_tokens  # noqa: E402
 
 
@@ -51,6 +52,25 @@ class EdgeTest(unittest.TestCase):
         b = rec("b", 1904, "J.", full="stegmann j wirt weierboden", line="stegmann j")
         self.assertIsNotNone(edge(a, b))
         self.assertIsNone(edge(a, {**b, "year": 1909}))
+
+
+class CityPairTest(unittest.TestCase):
+    """Paare der Stadt (Baden 1900 ↔ 1910) verbinden über MAX_GAP hinaus, heben aber keinen Widerspruch auf."""
+
+    def groups(self, a, b):
+        recs = [{**r, "source": "ab", "slot": ("ab", str(r["year"])), "sys": "", "bld": frozenset()} for r in (a, b)]
+        self.assertEqual(block_edges([0, 1], recs), [])  # zehn Jahre: ohne Paar keine Kante
+        found, _ = cluster_group([[0, 1]], recs, [(PAIR_SCORE["wahrscheinlich"], 0, 1, "stadt:beruf")], Counter())
+        return len(found)
+
+    def test_ten_years(self):
+        self.assertEqual(self.groups(rec("a", 1900, "Paul", occ=("ingen",)), rec("b", 1910, "Paul", ak="diemer", occ=("ingen",))), 1)
+
+    def test_contradiction_stays(self):
+        self.assertEqual(self.groups(rec("a", 1900, "Gottlieb", occ=("schne",)),
+                                     rec("b", 1910, "Gottlieb", widow=True, occ=("schne",))), 2)
+        self.assertEqual(self.groups(rec("a", 1900, "Otto", ak="frei", occ=("wirt",)),
+                                     rec("b", 1910, "Otto", ak="muler", occ=("wirt",))), 2)
 
 
 class BlockTest(unittest.TestCase):

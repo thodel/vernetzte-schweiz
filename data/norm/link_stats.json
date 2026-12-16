@@ -39,21 +39,21 @@
  },
  "baden": {
   "ptt_entries": 3912,
-  "ptt_linked": 2025,
-  "pairs": 5091,
+  "ptt_linked": 2032,
+  "pairs": 5108,
   "decisions": {
    "kein-name": 2146,
    "sicher": 906,
-   "widerspruch": 526,
-   "möglich": 635,
-   "wahrscheinlich": 1274,
-   "zu-schwach": 835,
-   "mehrdeutig": 652
+   "widerspruch": 522,
+   "möglich": 638,
+   "wahrscheinlich": 1278,
+   "zu-schwach": 833,
+   "mehrdeutig": 651
   },
   "by_tier": {
-   "sicher": 1678,
-   "möglich": 1026,
-   "wahrscheinlich": 2387
+   "sicher": 1684,
+   "möglich": 1033,
+   "wahrscheinlich": 2391
   }
  },
  "bern": {

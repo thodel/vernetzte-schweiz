@@ -1,7 +1,7 @@
 # Plan: Bern, Zürich, Lausanne und Baden verlinken
 
 Stand 16.12.2026, gemessen an VS 182b2c5 (Bern noch ohne 1899) und an `web/normdaten.csv` der vier Stadt-Repos.
-Der Plan ist ein Vorschlag; umgesetzt ist davon nichts. Grundlage ist der [Prüfbericht](normdaten_audit.md) vom 14.11.2026.
+Umgesetzt ist Baden (16.12.2026, unten); die anderen drei Städte sind noch offen. Grundlage ist der [Prüfbericht](normdaten_audit.md) vom 14.11.2026.
 
 ## Ausgangslage
 
@@ -78,6 +78,30 @@ Drei Befunde bestimmen die Reihenfolge:
 | 4 | Zürich | am meisten Personen und am meisten Namensvettern; braucht V1 am dringendsten |
 
 Nach jeder Stadt eine Kette in VS, nicht vier auf einmal.
+
+## Stand Baden (16.12.2026, adressbuecher-baden 37e7b94)
+
+- **V2, V3:** 30 Personen mit 56 Einträgen geprüft, 29 am HLS-Artikel, Bartholomäus Fricker ohne Artikel; 27 bestätigt, 3 nur plausibel
+  (Robert Moser, Carl Täuber, Heinrich Güttinger). Drei Kandidaten waren falsch: August Mühlebach (Sattlermeister, nicht der Agronom),
+  Emil Frey (der Vater, nicht der Pianist), Johann Adolf Herzog (ein Tapezierer; der Seminardirektor steht eine Zeile darüber).
+  Acht Personen hatte das Verfahren übersehen, darunter Charles E. L. Brown. In VS tragen 36 Einheiten diese Normdaten.
+- **V4:** 141 Paare 1900–1910 aus `data/csv/33_paare.csv`, 132 davon verbunden; 180 Einheiten in beiden Bänden statt 73. Alle 94 ursprünglichen Paare der
+  Stufe «wahrscheinlich» sind am Text durchgesehen: eines falsch (ausgeschlossen), eines unsicher. Nicht am Seitenbild geprüft.
+  Neun Paare sind nicht verbunden: bei dreien gilt ein Eintrag als Firma («Funk, Fritz, in Firma Brown Boveri & Cie.», «Hartmann … Electricitätswerk»,
+  «Labhard-Diebold … Bank-Kassier»), bei dreien weicht die Lesung ab (Bussliger/Busslinger, Bartholomä/Bartholomäus, Nepp/Hepp), und bei dreien
+  (Kaufmann, 2 × Keller) ist ein Eintrag schon mit Namensvettern zusammengelegt, die dem anderen widersprechen.
+- **Bekannter Mangel, nicht durch die Paare entstanden:** `cluster.py` verbindet im selben Band zwei Einträge mit gleichem Vornamen, wenn beide
+  keine Hausnummer haben, auch bei verschiedenem Beruf und verschiedener Strasse («Keller, Joseph» Bahnwärter, Maler und Weinhändler 1900). In Baden
+  haben 350 Einheiten mehrere Einwohnerzeilen desselben Bandes (vorher 371; nicht alle sind falsch), darunter 19 der 180 in beiden Bänden und die
+  von Hans Müller (Bierbrauer). Die Regel gilt für alle Städte; ändern heisst alles neu rechnen.
+- **V1:** erst zum Teil. `82_normdaten.py` schliesst ein Handwerk aus, das dem Feld der Person widerspricht, und geprüfte Urteile gehen vor. Die Höchstzahl
+  je Person und der Abgleich über die Einheit fehlen noch; Baden braucht sie nicht, Zürich schon.
+
+**Was die anderen Städte daraus brauchen: Allianznamen zuerst.** In Zeilen mit Strich («— Nathan, Charles E. L.» nach «Brown-Kronmeier») erbte das
+Modell den Allianznamen der Zeile darüber. In Baden waren 467 Einträge betroffen. Das gleiche Muster (Allianzname steht nicht in der eigenen Zeile)
+haben in den Einträgen, die VS übernimmt (bis 1914), Lausanne bei 863 von 1 437 Strichzeilen mit Allianzname und Zürich bei 7 977 von 199 775 (im ganzen
+Zürcher Repo mit den Bänden nach 1914: 18 703); Bern ist mit 33 von 24 228 kaum betroffen. In Lausanne kann «—» auch den ganzen Namen
+wiederholen; dort ist vor einer Korrektur am Seitenbild zu prüfen, wofür der Strich steht.
 
 ## Zu entscheiden
 
