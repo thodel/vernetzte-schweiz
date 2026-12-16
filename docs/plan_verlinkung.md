@@ -90,10 +90,10 @@ Nach jeder Stadt eine Kette in VS, nicht vier auf einmal.
   Neun Paare sind nicht verbunden: bei dreien gilt ein Eintrag als Firma («Funk, Fritz, in Firma Brown Boveri & Cie.», «Hartmann … Electricitätswerk»,
   «Labhard-Diebold … Bank-Kassier»), bei dreien weicht die Lesung ab (Bussliger/Busslinger, Bartholomä/Bartholomäus, Nepp/Hepp), und bei dreien
   (Kaufmann, 2 × Keller) ist ein Eintrag schon mit Namensvettern zusammengelegt, die dem anderen widersprechen.
-- **Bekannter Mangel, nicht durch die Paare entstanden:** `cluster.py` verbindet im selben Band zwei Einträge mit gleichem Vornamen, wenn beide
-  keine Hausnummer haben, auch bei verschiedenem Beruf und verschiedener Strasse («Keller, Joseph» Bahnwärter, Maler und Weinhändler 1900). In Baden
-  haben 350 Einheiten mehrere Einwohnerzeilen desselben Bandes (vorher 371; nicht alle sind falsch), darunter 19 der 180 in beiden Bänden und die
-  von Hans Müller (Bierbrauer). Die Regel gilt für alle Städte; ändern heisst alles neu rechnen.
+- **Behoben am 16.12.2026 abends** ([einheiten.md](einheiten.md), Widersprüche): `cluster.py` verband im selben Band zwei Einträge mit gleichem Vornamen, wenn beide
+  keine Hausnummer haben, auch bei verschiedenem Beruf und verschiedener Strasse («Keller, Joseph» Bahnwärter, Maler und Weinhändler 1900). Betroffen
+  waren alle Städte, auch Einträge mit Hausnummer. In Baden haben jetzt 17 statt 350 Einheiten mehrere Einwohnerzeilen desselben Bandes, und 138 der 141 Paare
+  sind verbunden: Auch «Funk, Fritz, in Firma Brown Boveri» gilt jetzt als Person. Offen sind die drei mit abweichender Lesung.
 - **V1:** erst zum Teil. `82_normdaten.py` schliesst ein Handwerk aus, das dem Feld der Person widerspricht, und geprüfte Urteile gehen vor. Die Höchstzahl
   je Person und der Abgleich über die Einheit fehlen noch; Baden braucht sie nicht, Zürich schon.
 

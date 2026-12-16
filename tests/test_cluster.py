@@ -115,5 +115,44 @@ class ConflictTest(unittest.TestCase):
         self.assertFalse(distinct(a, rec("c", 1905, "J.", "12", "Kohlenberg", "11")))
 
 
+def line(id_, fn, st="", no="", occ=(), ak="", kind="einwohner", year=1900):
+    return {**rec(id_, year, fn, st=st, no=no, occ=occ, ak=ak, slot=("ab", str(year))), "source": "ab", "kind": kind,
+            "sys": "", "bld": frozenset()}
+
+
+class TwoLinesTest(unittest.TestCase):
+    def test_namesakes_in_one_list(self):
+        # Baden 1900: drei Joseph Keller ohne Hausnummer
+        a = line("a", "Joseph", "Kappelerhof", occ=("bahnw",))
+        for b in (line("b", "Joseph", "Thalackerstrasse", occ=("maler",)), line("c", "Josef", "Zürcherstrasse", occ=("weinh",)),
+                  line("d", "Joseph"), line("e", "Joseph", "Kappelerhof", occ=("maler",))):
+            self.assertIsNone(edge(a, b))
+            self.assertTrue(distinct(a, b))
+        # mit Hausnummer dasselbe: Zürich 1897, Apotheker und Zimmerer
+        self.assertTrue(distinct(line("a", "Friedr.", "Bleicherweg", "1", ("apoth",)), line("b", "Friedr.", "Albisstr.", "90", ("zimme",))))
+
+    def test_same_person_twice(self):
+        a = line("a", "Gustav", "Bahnhofstrasse", "831", ("samen",), "ernst")
+        self.assertFalse(distinct(a, line("b", "Gustav", "Zollikon", "", ("samen",), "ernst")))  # Geschäft und Wohnung
+        self.assertIsNotNone(edge(line("a", "Leopold", "Halde", occ=("schne",)), line("b", "Leopold", "Mittlere Halde", occ=("schne",))))
+
+    def test_other_list_without_number(self):
+        a = line("a", "Franz Joseph")
+        self.assertIsNotNone(edge(a, line("b", "Franz Jos.", kind="berufe")))
+        self.assertIsNone(edge(a, line("b", "Joseph Alois", kind="berufe")))
+        recs = [line("a", "Joseph"), line("b", "Josef", "Markt"), line("c", "Joseph", kind="berufe")]
+        self.assertEqual(block_edges([0, 1, 2], recs), [])  # zwei Namensvettern: offen, wer gemeint ist
+        self.assertEqual(len(block_edges([0, 2], recs)), 1)
+
+    def test_offices_in_villages(self):
+        self.assertIsNotNone(edge(line("a", "Constant", occ=("insti",), kind="gemeinden"), line("b", "Constant", occ=("telep",), kind="gemeinden")))
+
+    def test_more_evidence_first(self):
+        recs = [line("a1", "Jakob", "Halden", "271", ("postp",), year=1896), line("a2", "Jakob", "Halden", "241", ("armen",), year=1896),
+                line("b", "Jakob", "Halden", "241", ("armen",), year=1899)]
+        found, _ = cluster_group([[0, 1, 2]], recs, [], Counter())
+        self.assertIn([1, 2], [sorted(g) for g in found])
+
+
 if __name__ == "__main__":
     unittest.main()

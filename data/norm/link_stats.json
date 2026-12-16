@@ -8,9 +8,9 @@
    "sicher": 7308,
    "kein-name": 17403,
    "widerspruch": 5906,
-   "mehrdeutig": 7706,
+   "mehrdeutig": 7716,
    "wahrscheinlich": 5809,
-   "zu-schwach": 8199
+   "zu-schwach": 8189
   },
   "by_tier": {
    "möglich": 6758,
@@ -40,77 +40,77 @@
  "baden": {
   "ptt_entries": 3912,
   "ptt_linked": 2032,
-  "pairs": 5108,
+  "pairs": 5101,
   "decisions": {
    "kein-name": 2146,
    "sicher": 906,
    "widerspruch": 522,
    "möglich": 638,
    "wahrscheinlich": 1278,
-   "zu-schwach": 833,
-   "mehrdeutig": 651
+   "zu-schwach": 831,
+   "mehrdeutig": 653
   },
   "by_tier": {
    "sicher": 1684,
-   "möglich": 1033,
+   "möglich": 1026,
    "wahrscheinlich": 2391
   }
  },
  "bern": {
   "ptt_entries": 54818,
-  "ptt_linked": 33668,
-  "pairs": 438337,
+  "ptt_linked": 33700,
+  "pairs": 437042,
   "decisions": {
-   "kein-name": 554104,
-   "wahrscheinlich": 90967,
-   "mehrdeutig": 257532,
-   "möglich": 73677,
-   "zu-schwach": 285970,
-   "widerspruch": 147364,
-   "sicher": 70472
+   "kein-name": 554146,
+   "wahrscheinlich": 91375,
+   "mehrdeutig": 256753,
+   "möglich": 74098,
+   "zu-schwach": 286017,
+   "widerspruch": 147341,
+   "sicher": 70356
   },
   "by_tier": {
-   "wahrscheinlich": 161423,
-   "möglich": 118566,
-   "sicher": 158348
+   "wahrscheinlich": 161126,
+   "möglich": 118987,
+   "sicher": 156929
   }
  },
  "lausanne": {
   "ptt_entries": 36775,
-  "ptt_linked": 12847,
-  "pairs": 32552,
+  "ptt_linked": 12851,
+  "pairs": 32593,
   "decisions": {
-   "wahrscheinlich": 8792,
-   "zu-schwach": 7188,
+   "wahrscheinlich": 8796,
+   "zu-schwach": 7177,
    "kein-name": 19070,
-   "mehrdeutig": 5256,
+   "mehrdeutig": 5263,
    "widerspruch": 6859,
    "sicher": 2333,
    "möglich": 4225
   },
   "by_tier": {
-   "wahrscheinlich": 19806,
+   "wahrscheinlich": 19841,
    "sicher": 5319,
-   "möglich": 7427
+   "möglich": 7433
   }
  },
  "zuerich": {
   "ptt_entries": 129423,
-  "ptt_linked": 102200,
-  "pairs": 2756712,
+  "ptt_linked": 102195,
+  "pairs": 2754253,
   "decisions": {
-   "kein-name": 1268278,
-   "wahrscheinlich": 625652,
-   "zu-schwach": 734106,
-   "möglich": 260879,
-   "mehrdeutig": 912447,
-   "widerspruch": 580226,
-   "sicher": 609115
+   "kein-name": 1268348,
+   "wahrscheinlich": 625548,
+   "zu-schwach": 733307,
+   "möglich": 260758,
+   "mehrdeutig": 913290,
+   "widerspruch": 580408,
+   "sicher": 609044
   },
   "by_tier": {
-   "wahrscheinlich": 1091321,
-   "möglich": 434616,
-   "sicher": 1230775
+   "wahrscheinlich": 1090002,
+   "möglich": 434031,
+   "sicher": 1230220
   }
  }
 }

@@ -5,9 +5,11 @@ Liest jede Stadt aus `config/sources.toml` am gepinnten Commit (siehe docs/daten
 
 from __future__ import annotations
 
+import re
 from collections import Counter
 
 from common import NORM, config, fetch, in_window, read_csv, write_csv, write_parts
+from parse_ptt import FIRM
 
 ENTRY_FIELDS = [
     "id", "city", "volume", "kind", "page", "entry_type",
@@ -33,6 +35,32 @@ def visible(row: dict) -> bool:
     return not (row.get("hls_check") or "").strip().lower().startswith("falsch")
 
 
+# Wer bei einer Firma arbeitet oder in einer steht, ist eine Person: «Kanzlist beim Wasserwerk», «Funk, Fritz, in Firma
+# Brown Boveri & Cie.». Die Repos der Städte zählen solche Zeilen zum Teil als Firma, weil das Firmenwort im Text steht.
+IN_FIRM = re.compile(r"(?:\b(?:in|im|i\.)\s?(?:d\.|der)?\s*(?:Firma|Fa\b)|\b(?:bei|beim)\s)")
+EMPLOYEE = re.compile(
+    r"(?:[A-Za-zäöüé]*-?(?:arbeiter|arb\.|angestellter?|angest\.|beamter|verkäufer(?:in)?)|[CK]ommis|Buchhalter(?:in)?|[CK]assier|"
+    r"(?:Bank|Haupt)-?[ck]assier|(?:Maschinen|Werk)meister|Kanzlist(?:in)?|Dire[kc]t(?:or|ord?\.)|Verwalter|Werkführer|Ausläufer|Abwart|Portier|Magaziner|"
+    r"Magazinier|Pro[kc]urist|Sekretär(?:in)?|Kontrolleur|Techniker(?:in)?|Ingenieur|Ladentochter|Bahnwärter|Landwirt|Mechaniker|"
+    r"Maschinist|Heizer|empl\.|employée?|commis|caissier|comptable|directeur|mécanicien|chauffeur)(?![A-Za-zäöüé])", re.I)
+FIRM_NAME = re.compile(r"&|\+|\b(?:Cie|Co|Comp|Gebr|Gebrüder|Geschwister|Söhne|Sohn|Erben|Hoirie|[Ff]rères|Nachf|Nachfolger|Filiale|"
+                       r"vorm|A\.-?G|S\.A)\b")
+
+
+def is_person(r: dict, city: str) -> bool:
+    """Als Firma gezählte Zeile, die eine Person meint: Vorname, im Namen kein Firmenwort, und der Beruf nennt eine Stelle oder
+    «in Firma». Basler Firmenzeilen nennen den Inhaber («E. Adolf Würth») und bleiben Firmen."""
+    text, job = r.get("text") or "", (r.get("occupation_raw") or "").strip()
+    name = f"{r.get('surname') or r.get('surname_inherited') or ''} {r.get('forename') or ''}"
+    if not re.match(r"[A-ZÄÖÜÉ][a-zäöüéè]+", r.get("forename") or "") or name[0].isdigit() or FIRM.search(name):
+        return False
+    if city == "basel" and re.search(r"\bE\. ", text):
+        return False
+    m = IN_FIRM.search(text)
+    start = m.start() if m else text.find(job[:12]) if job and EMPLOYEE.match(job) else -1
+    return start > 0 and not FIRM_NAME.search(text[:start])
+
+
 def entry(city: str, kind: str, r: dict, label: str = "", street_field: str = "street_raw") -> dict:
     occupation = (r.get("occupation_raw") or "").strip()
     if not occupation and kind == "berufe":
@@ -43,7 +71,7 @@ def entry(city: str, kind: str, r: dict, label: str = "", street_field: str = "s
         "volume": r["volume"],
         "kind": kind,
         "page": r.get("page", ""),
-        "entry_type": r.get("entry_type", ""),
+        "entry_type": "person" if r.get("entry_type") == "firma" and is_person(r, city) else r.get("entry_type", ""),
         "surname": (r.get("surname") or r.get("surname_inherited") or "").strip(),
         "alliance_name": r.get("alliance_name", ""),
         "maiden_name": r.get("maiden_name", ""),

@@ -17,10 +17,10 @@ Kanten (Belege, dass zwei Einträge dieselbe Einheit meinen):
 - **Paare der Stadt** (`data/norm/ab_pairs.csv`, sources.toml: `pairs`): dieselbe Person in Bänden, die weiter als fünf
   Jahre auseinanderliegen (Baden 1900 und 1910), im Repo der Stadt bestimmt und durchgesehen.
 
-Die Kanten werden nach Stärke verarbeitet. Zwei Bündel werden nur vereinigt, wenn nichts
+Die Kanten werden nach Stärke und Zahl der Belege verarbeitet. Zwei Bündel werden nur vereinigt, wenn nichts
 widerspricht (`conflict`): zwei unvereinbare Vornamen, verschiedene Allianznamen, Witwe und
 Nicht-Witwe, oder zwei gleichzeitige Einträge, die nicht dieselbe Einheit sein können
-(Vater und Sohn im selben Jahrgang). So verkettet «J.» nicht Johann und Jakob.
+(Vater und Sohn im selben Jahrgang; zwei Zeilen derselben Einwohnerliste, `two_lines`). So verkettet «J.» nicht Johann und Jakob.
 
 Ausgabe:
 - links/entities.csv.gz — je Eintrag die Einheit (record_id → entity_id)
@@ -45,7 +45,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from common import NORM, config, iter_csv, open_csv, write_csv  # noqa: E402
 from link_ptt_ab import (  # noqa: E402
     LINKS, NAME_PARTICLES, WIDOW, compare_forenames, firm_key, forename_tokens, house, initial, nkey,
-    load_renumbering, num, numbering, prepare_ptt, skey, stems,
+    load_renumbering, num, numbering, prepare_ptt, skey, stems, token_match,
 )
 from parse_ptt import FIRM  # noqa: E402
 
@@ -143,7 +143,7 @@ def ptt_records(cfg: dict) -> Iterator[dict]:
             "name": (r["name1"] + (", " + r["name2"] if r["name2"] else "")).strip(),
             "surname": r["surname"] or r["name1"], "forename": r["forename"] or r["name2"],
             "occupation": r["occupation"] or r["supplement"],
-            "address": r["street"], "same_as": r.get("_same_as", ""),
+            "address": r["street"], "same_as": r.get("_same_as", ""), "kind": "",
         }
 
 
@@ -175,6 +175,32 @@ def same_house_no(a: dict, b: dict) -> bool:
     if a["sys"] != b["sys"]:
         return bool(a["bld"] & b["bld"])
     return bool(a["no"] and a["no"] == b["no"])
+
+
+def in_order(a: tuple, b: tuple) -> bool:
+    """Vornamen Stelle für Stelle vereinbar: «Jos.» und «Jos. Anton» ja, «Franz Joseph» und «Joseph Alois» nein."""
+    return bool(a and b) and all(token_match(x, y) for x, y in zip(a, b))
+
+
+def streets_differ(a: dict, b: dict) -> bool:
+    """Zwei verschiedene Strassen; «Halde» und «Mittlere Halde» oder zwei Schreibweisen gelten nicht als verschieden."""
+    x, y = a["st"], b["st"]
+    return bool(x and y) and x not in y and y not in x and x[:5] != y[:5]
+
+
+def two_lines(a: dict, b: dict) -> bool:
+    """Zwei Zeilen der Einwohnerliste desselben Bandes, die zwei Personen meinen. Die Liste nennt jede Person einmal;
+    zwei Zeilen mit passendem Vornamen sind Namensvettern, ausser Strasse (und Haus oder Beruf) stimmen überein oder
+    der Allianzname mit Strasse oder Beruf (Geschäft und Wohnung)."""
+    if a["slot"] != b["slot"] or not a.get("kind") == b.get("kind") == "einwohner":
+        return False
+    occ = bool(a["occ"] & b["occ"])
+    street = bool(a["st"] and b["st"]) and not streets_differ(a, b)
+    if a["ak"] and a["ak"] == b["ak"] and (street or occ):
+        return False
+    if not street:
+        return True
+    return not same_house_no(a, b) and bool(a["occ"] and b["occ"]) and not occ
 
 
 def edge(a: dict, b: dict) -> tuple[int, list[str]] | None:
@@ -224,8 +250,10 @@ def edge(a: dict, b: dict) -> tuple[int, list[str]] | None:
         # derselbe Jahrgang/Band: zweite Nummer derselben Person, oder dieselbe Person in
         # Einwohner-, Berufs- und Gebäudeverzeichnis
         if a["source"] == "ab":
+            if two_lines(a, b):
+                return None
             ok = (fn and (number or (fn != "initiale" and (street or occ or alliance)))) or \
-                 (fn in ("gleich", "abkürzung") and not a["no"] and not b["no"])
+                 (fn in ("gleich", "abkürzung") and not a["no"] and not b["no"] and _unnumbered(a, b, ev))
         else:
             ok = (phone and (fn or alliance or number or not (a["fn"] and b["fn"]))) or \
                  (fn in ("gleich", "abkürzung") and number)
@@ -252,6 +280,18 @@ def edge(a: dict, b: dict) -> tuple[int, list[str]] | None:
     return None
 
 
+def _unnumbered(a: dict, b: dict, ev: list[str]) -> bool:
+    """Ohne Hausnummer und ohne gemeinsame Strasse, Beruf oder Allianznamen: nur, wenn nichts dagegen spricht. In den
+    Listen der Gemeinden (Waadt 1907) steht eine Person unter mehreren Ämtern und Gewerben, dort darf der Beruf abweichen.
+    Ob es im Band Namensvettern gibt, prüft `block_edges`."""
+    if not in_order(a["fn"], b["fn"]) or streets_differ(a, b):
+        return False
+    if a.get("kind") == b.get("kind") != "gemeinden" and a["occ"] and b["occ"]:
+        return False
+    ev.append("ohne-nummer")
+    return True
+
+
 def distinct(a: dict, b: dict) -> bool:
     """Zwei Einträge desselben Bandes (Telefonbuch: derselben Ausgabe) sind sicher zwei
     Einheiten: Eine Einheit darf mehrfach stehen (zweite Nummer, Geschäft und Wohnung,
@@ -265,7 +305,7 @@ def distinct(a: dict, b: dict) -> bool:
     if (a["ak"] and b["ak"] and a["ak"] != b["ak"]) or a["widow"] != b["widow"] or a["succ"] != b["succ"]:
         return True
     fn = compare_forenames(list(a["fn"]), list(b["fn"]))
-    if fn == "widerspruch":
+    if fn == "widerspruch" or two_lines(a, b):
         return True
     if fn in ("gleich", "abkürzung") or (a["phone"] and a["phone"] == b["phone"]):
         return False
@@ -346,6 +386,14 @@ def shared_keys(r: dict) -> list[tuple]:
     return [(f, r[f]) for f in ("phone", "st", "ak", "line", "full") if r[f]] + [("occ", o) for o in r["occ"]]
 
 
+def namesakes(a: dict, b: dict, block: list[int], recs: list[dict]) -> bool:
+    """Passt zu einem der beiden Einträge mehr als eine Zeile der Einwohnerliste des Bandes? Dann ist offen, wer gemeint ist."""
+    if a.get("kind") == b.get("kind"):
+        return False
+    slot = [recs[i] for i in block if recs[i]["slot"] == a["slot"] and recs[i].get("kind") == "einwohner"]
+    return any(sum(in_order(x["fn"], r["fn"]) for r in slot) > 1 for x in (a, b))
+
+
 def block_edges(block: list[int], recs: list[dict]) -> list[tuple[int, int, int, list[str]]]:
     """Kanten eines Namensblocks. Innerhalb eines Bandes wird jedes Paar geprüft, zwischen Bänden nur, wer ein Merkmal
     teilt: bei «Meier» in Zürich (41 850 Einträge) sonst 230 Millionen Paare."""
@@ -366,7 +414,7 @@ def block_edges(block: list[int], recs: list[dict]) -> list[tuple[int, int, int,
         for y in near:
             j = block[y]
             e = edge(a, recs[j])
-            if e:
+            if e and not ("ohne-nummer" in e[1] and namesakes(a, recs[j], block, recs)):
                 out.append((e[0], i, j, e[1]))
         mates.append(x)
         for k in keys:
@@ -406,7 +454,7 @@ def summarise(eid: str, rs: list[dict]) -> dict:
 # nur, solange seine Gruppe gebündelt wird; 4 Millionen Dicts passten nicht mehr in 24 GB (12.12.2026).
 FIELDS = ("id", "source", "year", "muni", "bfs", "canton", "sk", "firm", "fn", "ak", "widow", "st", "no", "bld", "sys",
           "line", "full", "succ", "occ", "phone", "fnk", "slot", "name", "surname", "forename", "occupation", "address",
-          "same_as")
+          "same_as", "kind")
 ID, SOURCE, YEAR, MUNI, SK, FIRM_, SAME_AS = (FIELDS.index(f) for f in
                                               ("id", "source", "year", "muni", "sk", "firm", "same_as"))
 UNIQUE = {"id", "line", "full", "same_as"}  # fast jeder Wert einmalig, zusammenlegen lohnt nicht
@@ -443,6 +491,12 @@ def block_groups(n: int, links: list[tuple[int, int]]) -> list[int]:
     return [find(i) for i in range(n)]
 
 
+def evidence_count(ev: str | list[str]) -> int:
+    """Zahl der Belege: Bei gleicher Stärke geht «Vorname, Strasse, Hausnummer, Beruf» vor «Vorname, Strasse», damit kein
+    Namensvetter den Platz der richtigen Zeile einnimmt."""
+    return ev.count("+") + 1 if isinstance(ev, str) else len(ev)
+
+
 def cluster_group(blocks: list[list[int]], recs: list[dict], extra: list[tuple[int, int, int, str]],
                   outcome: Counter) -> tuple[list[list[int]], list[tuple]]:
     """Bündelt eine Gruppe von Blöcken für sich → (Bündel, angenommene Kanten). Über die Gruppe hinaus führt keine
@@ -452,7 +506,7 @@ def cluster_group(blocks: list[list[int]], recs: list[dict], extra: list[tuple[i
         if len(block) > 1:
             edges += block_edges(block, recs)
     edges += extra
-    edges.sort(key=lambda e: (-e[0], recs[e[1]]["id"], recs[e[2]]["id"]))
+    edges.sort(key=lambda e: (-e[0], -evidence_count(e[3]), recs[e[1]]["id"], recs[e[2]]["id"]))
     cl = Clusters(recs)
     kept = []
     for s, i, j, ev in edges:

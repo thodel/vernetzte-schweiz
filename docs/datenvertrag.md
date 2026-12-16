@@ -33,7 +33,7 @@ liest den Ordner als eine Tabelle, sortiert nach `id`.
 | `city`, `volume` | Stadt-Id aus `sources.toml`, Band (Jahr) |
 | `kind` | `einwohner`, `berufe`, `bewohner` (Bewohner unter einem Gebäude), `eigentuemer` (Hauseigentümer aus den Häuserverzeichnissen; Bern 1883, 1900), `behoerden` (Amtsträger; Basel, aus `30_authority_candidates.csv`, Id `<cand_id>-<Band>`) |
 | `page` | PDF-Seite im Band |
-| `entry_type` | `person` / `firma` |
+| `entry_type` | `person` / `firma`, wie im Repo der Stadt; Angestellte und Teilhaber («Kanzlist beim Wasserwerk», «in Firma …»), die dort als Firma stehen, zählen hier als Person (`is_person` in `ingest_ab.py`) |
 | `surname`, `alliance_name`, `maiden_name`, `forename`, `title`, `civil_status` | wie in der Quelle; `surname` mit geerbtem Familiennamen gefüllt, wo die Quelle ihn nur über den Gedankenstrich hat |
 | `occupation` | `occupation_raw`; im Berufsregister die Rubrik (`heading`), wenn `occupation_raw` leer ist |
 | `origin` | Heimatort wie gedruckt |
