@@ -155,13 +155,17 @@ files = [
 id = "bern"
 label = "Bern"
 repo = "thodel/adressbuecher-bern"
-commit = "8c9ee4190ae6835d7dd04629a88dfc90eeed692d"
+commit = "ec2559809c89f7fee40ac27a39c330ab10e25d90"
 site = "https://thodel.github.io/adressbuecher-bern/"
 authority = "data/csv/10_authority_links.csv"
 # Eine Datei je Band seit 3d4382e. 1883–84, 1900 gelesen mit qwen3.8 (Stichprobe 83–84 % voll korrekt);
 # 1861, 1862 (Fraktur) mit Gemini, seit d8fadda (Stichprobe je 16 von 20); seit f38b2c7 auch 1863 (18/20) und 1865
 # (17/20); seit f3711e7 1866, 1868, 1870, 1871, 1873, 1875, 1877, 1879 (16–19 von 20); seit d393c25 1867 (66 von 80).
-# 1864 seit 69bd7da (63 von 80, nach der tz-Korrektur 67 von 80). Seit 4e11d4d tz-Ligatur und Z-Rubriken der Fraktur-Bände berichtigt. Die Antiqua-Bände 1881–1914 kommen nach und nach (Wochenlauf, scripts/weekly/ im Berner Repo).
+# 1864 seit 69bd7da (63 von 80, nach der tz-Korrektur 67 von 80). Seit 4e11d4d tz-Ligatur und Z-Rubriken der Fraktur-Bände berichtigt. Seit 15.12.2026 die
+# Antiqua-Bände 1881, 1886, 1888, 1891, 1893, 1895, 1897, 1901 und die Supplemente 1893s und 1896s (Stichproben 64–74 von 80),
+# dazu 1883–84 und 1900 mit den Korrekturen aus scripts/antiqua.py dort; 1899 zurückgestellt (77 %), 1902–1914 folgen.
+# Die Supplemente sind vollständige Einwohnerverzeichnisse, abgeschlossen im Juni 1894 und im November 1896 (Titelblatt).
+volume_years = { "1893s" = "1894", "1896s" = "1896" }
 files = [
   { path = "data/csv/04_entries_1861.csv", kind = "einwohner" },
   { path = "data/csv/04_berufe_1861.csv",  kind = "berufe" },
@@ -195,6 +199,24 @@ files = [
   { path = "data/csv/04_berufe_1883.csv",  kind = "berufe" },
   { path = "data/csv/04_entries_1900.csv", kind = "einwohner" },
   { path = "data/csv/04_berufe_1900.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1881.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1881.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1886.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1886.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1888.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1888.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1891.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1891.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1893.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1893.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1893s.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1895.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1895.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1896s.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1897.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1897.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1901.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1901.csv",  kind = "berufe" },
   # Häuser- und Eigentümerverzeichnisse (seit 8c9ee41, adressbuecher-bern #3): ein Eintrag je Eigentümer und Haus
   { path = "data/csv/05_haeuser_1883.csv", kind = "eigentuemer" },
   { path = "data/csv/05_haeuser_1900.csv", kind = "eigentuemer" },
@@ -222,7 +244,7 @@ files = [
 id = "zuerich"
 label = "Zürich"
 repo = "thodel/adressbuecher-zuerich"
-commit = "7f4e28134234bb07b40eb952545a1a34d205d54c"
+commit = "f0d7006a3391cb4bc04d24d05501ed98f82ada27"
 site = "https://thodel.github.io/adressbuecher-zuerich/"
 authority = "data/csv/10_authority_links.csv"
 # Gelesen mit qwen3.8 (ohne Nachkorrektur; Stichprobe der Verknüpfung in data/review/m5_zuerich.csv).
@@ -243,7 +265,7 @@ authority = "data/csv/10_authority_links.csv"
 # Seit 0a395e9 auch 1892 und 1893 (Stichproben 17/20, 19/20; mit Abgleich gegen die Nachbarbände, c9dc7d5;
 # 1890/1891 dabei leicht geändert).
 # Seit 179b29b auch 1895–1898 (Stichproben 19/20, 19/20, 17/20, 16/20; Kreis I–V vor der Strasse; Abgleich gegen die
-# Nachbarbände ohne Rubriknamen). 1894 fehlt (Stichprobe 15/20); in 1898 fehlen die Berufsseiten 660 und 769–779.
+# Nachbarbände ohne Rubriknamen). 1894 seit 15.12.2026 (Stichprobe 71/80; Kreis oder alte Gemeinde); in 1898 fehlen die Berufsseiten 660 und 769–779.
 # Seit 7f4e281 auch 1899 (Stichprobe 18/20; Kreis und Abgleich wie 1895–1898); 1884 ein Eintrag ohne Gebiet.
 # Seit c2eabb4 je Band eine Datei (zusammen über 100 MB); 1900 hat kein Berufsregister.
 # Schema wie Aarau, dazu Spalte `district` (Kreis 1900/1914, alte Gemeinde 1867–1885, Grosse/Kleine Stadt 1859);
@@ -268,6 +290,8 @@ files = [
   { path = "data/csv/04_entries_1891.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1892.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1893.csv", kind = "einwohner" },
+  { path = "data/csv/04_entries_1894.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1894.csv",  kind = "berufe" },
   { path = "data/csv/04_entries_1895.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1896.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1897.csv", kind = "einwohner" },
@@ -335,7 +359,7 @@ files = [
 
 [ptt]
 repo = "DHBern/PTT_phonebook_data_tsv"
-commit = "e61623b073ce40d396cdae01a1526b7fd5f079cf"
+commit = "def4e742bac44ca00b512515a0e66d4c33c61ef7"
 local = "~/Repos/PTT_phonebook_data_tsv"
 batch_a = "tsv/a"
 batch_b = "tsv/b*.tsv"

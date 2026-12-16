@@ -8,7 +8,7 @@ die Einträge des Bandes verglichen. Einträge desselben Bandes, die dieselbe Pe
 (Einwohner-, Berufs-, Gebäudeverzeichnis), bilden eine Gruppe; verknüpft wird nur, wenn
 genau eine Gruppe am besten passt. Merkmale und Stufen: docs/verknuepfung.md.
 
-Ausgabe: links/ptt_ab.csv.gz (ein Paar je Zeile) und data/norm/link_stats.json.
+Ausgabe: links/ptt_ab/<Stadt>.csv.gz (ein Paar je Zeile) und data/norm/link_stats.json.
 """
 
 from __future__ import annotations
@@ -22,7 +22,7 @@ from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import NORM, ROOT, config, fetch, iter_csv, open_csv, read_csv, write_csv  # noqa: E402
+from common import NORM, ROOT, config, fetch, iter_csv, open_csv, read_csv, write_parts  # noqa: E402
 from parse_ptt import FIRM, street_key  # noqa: E402
 
 LINKS = ROOT / "links"
@@ -665,7 +665,7 @@ def main() -> None:
         }
         print(f"{c['id']}: {len(ptt)} Telefonbuch-Einträge, {len(linked)} verknüpft, {len(rows)} Paare", dict(stats))
     links.sort(key=lambda r: (r["city"], r["ptt_id"], r["ab_volume"], r["ab_id"]))
-    write_csv(LINKS / "ptt_ab.csv.gz", LINK_FIELDS, links)
+    write_parts(LINKS / "ptt_ab", LINK_FIELDS, links, "city")
     (NORM / "link_stats.json").write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 

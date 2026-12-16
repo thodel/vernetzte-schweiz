@@ -228,7 +228,7 @@ wie `adressbuecher-bern` sie ausweist; vergleichbar ohne diesen Unterschied ist 
 Adressbuch», die keinen Nenner aus BERNHIST braucht.
 
 **Verknüpfte Personen.** Die dritte Tabelle zählt Personen im Einwohnerverzeichnis 1883–84 und 1900, die über
-`links/ptt_ab.csv.gz` (Stufen `sicher` und `wahrscheinlich`) in einem Telefonbuch der Jahre 1884–1886 oder 1900–1901
+`links/ptt_ab/` (Stufen `sicher` und `wahrscheinlich`) in einem Telefonbuch der Jahre 1884–1886 oder 1900–1901
 stehen. Gruppen nach der Berufsangabe des Adressbuchs, mit derselben Regel.
 
 **Stichproben.** Je 60 Einträge (20 je Jahr), zufällig mit festem Startwert gezogen, beurteilt nach Art des
@@ -243,7 +243,17 @@ ist die Zuordnung der gelesenen Angabe, nicht die Lesung selbst.
 ## Ergebnis
 
 <!-- TABELLEN:START -->
-Stand der Daten: `data/norm/ptt_entries.csv.gz` mit 665 933 Einträgen, davon 68 934 im Kanton Bern 1909–1914.
+{
+ "stand": {
+  "ptt_eintraege": 802671,
+  "ptt_be_fenster": 68934
+ },
+ "gemeinden": {
+  "n": 405,
+  "ausgeschlossen": [
+   [
+    "Niederried bei Kallnach",
+    "Erwerbstätige über 60 % der BevölkeStand der Daten: `data/norm/ptt_entries.csv.gz` mit 802 671 Einträgen, davon 68 934 im Kanton Bern 1909–1914.
 
 **Gemeinden um 1910: Grössenklasse**
 
@@ -313,11 +323,11 @@ Ab 5000 Einwohnern ohne die Stadt Bern: 13 Einheiten, 2,7 Einträge je 100 Einwo
 | Gruppe | 1885: Buch | Nenner | Quote | 1900: Buch | Nenner | Quote | 1910: Buch | Nenner | Quote |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Einträge im Telefonbuch | 484 | 44 954 | 1,1 % | 2 322 | 64 227 | 3,6 % | 4 304 | 85 651 | 5,0 % |
-| Personen mit Eintrag je Einwohner | 151 | 44 954 | 0,34 % | 1 227 | 64 227 | 1,9 % | 2 268 | 85 651 | 2,6 % |
-| Personen mit Eintrag je Haushalt | 151 | 9 703 | 1,6 % | 1 227 | 13 863 | 8,9 % | 2 268 | 18 488 | 12,3 % |
+| Personen mit Eintrag je Einwohner | 151 | 44 954 | 0,34 % | 1 228 | 64 227 | 1,9 % | 2 269 | 85 651 | 2,6 % |
+| Personen mit Eintrag je Haushalt | 151 | 9 703 | 1,6 % | 1 228 | 13 863 | 8,9 % | 2 269 | 18 488 | 12,3 % |
 | Personen mit Wohnungsanschluss | 4 | 9 703 | 0,04 % | 159 | 13 863 | 1,1 % | 361 | 18 488 | 2,0 % |
 | Firmen | 76 | – | – | 400 | – | – | 768 | – | – |
-| Ämter und Anstalten | 45 | – | – | 348 | – | – | 405 | – | – |
+| Ämter und Anstalten | 45 | – | – | 347 | – | – | 404 | – | – |
 | Frauen | 3 | 24 718 | 0,01 % | 106 | 35 316 | 0,30 % | 265 | 47 099 | 0,56 % |
 | Witwen | 1 | 2 097 | 0,05 % | 35 | 2 721 | 1,3 % | 71 | 3 384 | 2,1 % |
 | Fräulein | 0 | – | – | 15 | – | – | 49 | – | – |
@@ -326,7 +336,7 @@ Ab 5000 Einwohnern ohne die Stadt Bern: 13 Einheiten, 2,7 Einträge je 100 Einwo
 | 2. Sektor | 57 | 9 396 | 0,61 % | 435 | 13 143 | 3,3 % | 782 | 17 277 | 4,5 % |
 | 3. Sektor | 132 | 9 407 | 1,4 % | 880 | 13 158 | 6,7 % | 1 664 | 17 297 | 9,6 % |
 | ohne Erwerb (Privatier, Rentier) | 1 | – | – | 22 | – | – | 33 | – | – |
-| Angabe ohne Sektor | 16 | – | – | 90 | – | – | 154 | – | – |
+| Angabe ohne Sektor | 16 | – | – | 91 | – | – | 155 | – | – |
 | keine Angabe (nur Name, «Wohnung») | 19 | – | – | 183 | – | – | 382 | – | – |
 | Ärzte (Angabe nennt «Arzt») | 11 | 84 | 13,1 % | 3 | 103 | 2,9 % | 31 | 116 | 26,7 % |
 | Ärzte (dazu Titel «Dr. med.») | 11 | 84 | 13,1 % | 58 | 103 | 56,2 % | 96 | 116 | 82,8 % |
@@ -340,8 +350,8 @@ Ab 5000 Einwohnern ohne die Stadt Bern: 13 Einheiten, 2,7 Einträge je 100 Einwo
 
 | Gruppe | Adressbuch 1883–84 | Quote | Telefon 1885 | Quote | Telefon je 100 im Adressbuch | Adressbuch 1900 | Quote | Telefon 1900 | Quote | Telefon je 100 im Adressbuch |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Personen je Einwohner | 7 969 | 18,0 % | 151 | 0,34 % | 1,9 | 14 184 | 22,1 % | 1 227 | 1,9 % | 8,7 |
-| Personen je Haushalt | 7 969 | 83,4 % | 151 | 1,6 % | 1,9 | 14 184 | 102,3 % | 1 227 | 8,9 % | 8,7 |
+| Personen je Einwohner | 7 969 | 18,0 % | 151 | 0,34 % | 1,9 | 14 184 | 22,1 % | 1 228 | 1,9 % | 8,7 |
+| Personen je Haushalt | 7 969 | 83,4 % | 151 | 1,6 % | 1,9 | 14 184 | 102,3 % | 1 228 | 8,9 % | 8,7 |
 | Firmen | 151 | – | 76 | – | 50,3 | 262 | – | 400 | – | 152,7 |
 | Frauen | 1 611 | 6,6 % | 3 | 0,01 % | 0,20 | 3 189 | 9,0 % | 106 | 0,30 % | 3,3 |
 | Witwen | 425 | 20,3 % | 1 | 0,05 % | 0,20 | 1 217 | 44,7 % | 35 | 1,3 % | 2,9 |
@@ -355,17 +365,17 @@ Ab 5000 Einwohnern ohne die Stadt Bern: 13 Einheiten, 2,7 Einträge je 100 Einwo
 
 | Gruppe | 1883–84: Personen | mit Telefon 1884–86 | Anteil | 1900: Personen | mit Telefon 1900–01 | Anteil |
 |---|---:|---:|---:|---:|---:|---:|
-| Personen im Einwohnerverzeichnis | 7 681 | 100 | 1,3 % | 13 987 | 907 | 6,5 % |
-| 1. Sektor | 118 | 0 | 0,00 % | 218 | 11 | 5,0 % |
-| 2. Sektor | 2 862 | 22 | 0,77 % | 4 897 | 272 | 5,6 % |
-| 3. Sektor | 3 259 | 57 | 1,7 % | 6 228 | 501 | 8,0 % |
-| ohne Erwerb (Privatier, Rentier) | 366 | 3 | 0,82 % | 785 | 36 | 4,6 % |
-| Angabe ohne Sektor | 208 | 7 | 3,4 % | 357 | 40 | 11,2 % |
-| keine Angabe | 868 | 11 | 1,3 % | 1 502 | 47 | 3,1 % |
-| Frauen | 1 600 | 10 | 0,62 % | 3 142 | 77 | 2,5 % |
-| Witwen | 426 | 8 | 1,9 % | 1 219 | 41 | 3,4 % |
+| Personen im Einwohnerverzeichnis | 7 662 | 100 | 1,3 % | 13 729 | 953 | 6,9 % |
+| 1. Sektor | 118 | 0 | 0,00 % | 221 | 12 | 5,4 % |
+| 2. Sektor | 2 872 | 23 | 0,80 % | 4 916 | 295 | 6,0 % |
+| 3. Sektor | 3 270 | 58 | 1,8 % | 6 248 | 528 | 8,5 % |
+| ohne Erwerb (Privatier, Rentier) | 363 | 1 | 0,28 % | 858 | 32 | 3,7 % |
+| Angabe ohne Sektor | 205 | 7 | 3,4 % | 320 | 38 | 11,9 % |
+| keine Angabe | 834 | 11 | 1,3 % | 1 166 | 48 | 4,1 % |
+| Frauen | 1 605 | 10 | 0,62 % | 3 164 | 80 | 2,5 % |
+| Witwen | 426 | 8 | 1,9 % | 1 219 | 42 | 3,4 % |
 | Ärzte (mit Titel «Dr. med.») | 50 | 8 | 16,0 % | 121 | 56 | 46,3 % |
-| Spezereihandlungen | 53 | 5 | 9,4 % | 134 | 33 | 24,6 % |
+| Spezereihandlungen | 53 | 5 | 9,4 % | 139 | 36 | 25,9 % |
 
 **Stichproben zur Zuordnung (Art des Eintrags, Frau/Witwe, Sektor)**
 

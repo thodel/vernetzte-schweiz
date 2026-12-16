@@ -54,7 +54,7 @@ Commits, Adapter für Aarau, Basel und PTT-Charge A nach `data/norm/`
 
 **M2 — Zentraler Verknüpfer Telefonbuch ↔ Adressbuch.** ✔ 10.11.2026.
 Regeln, Stufen und Messung: [docs/verknuepfung.md](docs/verknuepfung.md); Ergebnis
-`links/ptt_ab.csv.gz`.
+`links/ptt_ab/` (je Stadt eine Datei).
 
 - Geblockt wird nach Stadt, Band und Familienname (Firmen: Leitname, nie Allianzname).
   Belege: Vorname bzw. Abkürzung bzw. Initiale, Allianzname, Strasse, Hausnummer (Aarau:
@@ -265,6 +265,14 @@ Verknüpfung und Bau laufen durch.
   Zürich 1899 13 %; 1900 jetzt mit Vorband 1899 (18 % statt 25 %). Damit sind die Bände 1877–1899 ohne 1894 übernommen.
 - ✔ 13.12.2026 Lausanne 1907 (Häuserverzeichnis) gemessen: sicher 95 %, wahrscheinlich 80–95 %, möglich 70–95 % (n = 20 je Stufe).
 - ✔ 13.12.2026 Hauseigentümer Bern 1883/1900 gemessen: sicher 95–100 %, wahrscheinlich 75–100 %, möglich 50–85 % (n = 20 je Stufe); «Erbschaft» als Eigentümer bleibt unklar.
+- ✔ 16.12.2026 **Zehn Berner Bände, Zürich 1894, Telefonbücher def4e74** (adressbuecher-bern ec25598: 1881, 1886, 1888, 1891,
+  1893, Supplement 1894, 1895, Supplement 1896, 1897, 1901, qwen3.8, Stichproben 64–74 von 80; adressbuecher-zuerich f0d7006: 1894
+  71 von 80; Telefonbücher 665 933 → 802 671 Einträge, vor allem Zürich 1899–1904 und 1906): Einträge 4 336 974 → 4 676 010, Einheiten
+  1 158 515 → 1 221 564; mit Telefonbuch verknüpft Bern 27 885 → 33 465, Zürich 49 521 → 102 200; Wanderungen 1 552 → 1 709
+  (stark 294, mittel 1 119, schwach 296). Zuzüge Zürich 1894 24 %, 1895 32 % (jetzt mit Vorband 1894); Bern 1900 jetzt mit Vorband
+  1897 (25 % statt 75 %). Damit liegt Zürich 1877–1914 lückenlos vor. Umzüge 1938–1950 neu gerechnet ([migration_1950.md](docs/migration_1950.md)).
+- offen: Bern 1899 (Stichprobe 62 von 80, zurückgestellt) und 1902–1912, 1914 (Nachlese läuft); Umzüge 1915–1937 warten auf die
+  Neulesung der Telefonbücher.
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).
 
 **M6 — Visualisierungen.** ✔ 10.11.2026: Karten «Wer bekam wann ein Telefon», «Berufe», «Namen» (`#/karten`), Berufssuche mit Karte und Quellenfilter in der Suche; [Aufbau und Messung](docs/karten.md). Umgesetzt sind die ersten drei Punkte; die weiteren Ideen bleiben offen. Nachgetragen: Regler für Jahre (ein Jahr oder Bereich) statt Zeiträumen, Quelle Telefon-/Adressbuch in «Berufe» und «Namen». Grundlage sind die Einheiten aus M3 (eine Person oder Firma

@@ -98,10 +98,11 @@ Ein Teil davon sind Lesevarianten im Schlüssel. Wie viele, misst der Abgleich i
   die Tabellen der Neulesung (Ortsprüfung 97,8 %). Die Neulesung 1938–1950 ist schon tabelliert; dort kann Schritt 4
   zuerst gebaut werden.
 
-**Umzüge 1938–1950 aus der Neulesung: auf der Seite** (Stand 5.12.2026):
+**Umzüge 1938–1950 aus der Neulesung: auf der Seite** (Stand 15.12.2026; seit dem 5.12. mit den nachgelesenen Seiten aus
+`tables_redo96`, 16 Bände, 25 807 Einträge mehr, die Muster bleiben gleich):
 
 ```
-python scripts/ptt_orte_vlm.py   T      # T = ptt-vlm-1938-1950/tables (Forschungsspeicher)
+python scripts/ptt_orte_vlm.py   T      # T = ptt-vlm-1938-1950/tables, darüber tables_redo96 (Forschungsspeicher)
 python scripts/ptt_reihen.py vlm T
 python scripts/ptt_migration_b.py vlm   # → data/norm/ptt_migration_vlm_1938_1950.json; Liste nur .cache/migration_vlm.csv.gz
 python scripts/ptt_abdeckung.py site
@@ -111,12 +112,12 @@ python scripts/ptt_abdeckung.py site
   Registerbereiche «Vevey Ha-La»). `ptt_orte_vlm.py` bereinigt sie und löst sie mit dem Resolver der Vernetzten Schweiz
   auf; die Vorwahl trennt gleichnamige Orte («GOSSAU 051» ist Gossau ZH), ein Kantonszusatz oder eine Vorwahl, die dem
   Ergebnis widerspricht, macht den Ort offen («Muri BE» gab sonst Muri AG). Ein Ortsteil (`locality`) gilt nur bis 10 km
-  von seiner Überschrift. Sicher (hoch/mittel) sind 84–91 % der Einträge je Jahr.
-- **Reihen:** 4,44 Mio. Personeneinträge, 1 134 781 Reihen; von 3,34 Mio. Übergängen 95,8 % lückenlos, 3,1 % mit einem fehlenden Jahr,
-  1,1 % (36 740 Paare) mit Lücke ab zwei Jahren getrennt.
-- **Umzüge:** 6 058 belegte Umzüge (Stufe sicher und wahrscheinlich) bei 2,55 Mio. beobachtbaren Übergängen; 1939–1945
+  von seiner Überschrift. Sicher (hoch/mittel) sind 83–91 % der Einträge je Jahr.
+- **Reihen:** 4,45 Mio. Personeneinträge, 1 136 548 Reihen; von 3,35 Mio. Übergängen 96,0 % lückenlos, 3,0 % mit einem fehlenden Jahr,
+  1,1 % (36 717 Paare) mit Lücke ab zwei Jahren getrennt.
+- **Umzüge:** 6 069 Personen mit belegtem Umzug (Stufe sicher und wahrscheinlich) bei 2,56 Mio. beobachtbaren Übergängen; 1939–1945
   1,8 Promille, 1946–1950 2,9 Promille. Median 31 km, 55 % über eine Kantonsgrenze. Frauen 8,0 % der Beobachteten, 4,2 %
-  der Umziehenden; Dr. und Prof. 5,4 % und 9,6 %. Häufigste Wege: Basel→Riehen, Bern→Zürich, Zürich→Bern, Bern→Muri,
+  der Umziehenden; Dr. und Prof. 5,3 % und 9,6 %. Häufigste Wege: Basel→Riehen, Bern→Zürich, Zürich→Bern, Bern→Muri,
   Zürich→Küsnacht; Zürich, Bern und Basel verlieren an ihre Vororte.
 - **Stichprobe** (Text der beiden Zeilen, Seed 1950, vor den letzten Ortskorrekturen): 34 von 40 plausibel (85 %).
   Fehler: gleichnamige Orte (Wil SG/ZH, Reinach AG/BL), eine Organisation («Haschomer Hatzair»), ein häufiger Name mit

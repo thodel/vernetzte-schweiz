@@ -114,7 +114,11 @@ Zerlegung: `parse_ptt.py`).
 Handkorrekturen der Orte: `data/review/places_manual.csv` (`place_raw` → `hist_code` oder
 Ortschaft `name` + `canton`).
 
-## links/ptt_ab.csv.gz — Telefonbuch ↔ Adressbuch (M2)
+## links/ptt_ab/ — Telefonbuch ↔ Adressbuch (M2)
+
+Eine Datei je Stadt (`<Stadt>.csv.gz`), zusammen eine Tabelle. Bis 16.12.2026 war es die eine Datei
+`links/ptt_ab.csv.gz`; mit zehn neuen Berner Bänden und den Zürcher Telefonbüchern 1899–1906 wuchs sie auf 106 MB, über
+die Grenze von GitHub.
 
 Ein Paar je Zeile: dieser Telefonbuch-Eintrag ist in diesem Adressbuch-Band diese Person
 oder Firma. Steht die Person im Band mehrfach (Einwohner-, Berufs-, Gebäudeverzeichnis),

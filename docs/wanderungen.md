@@ -360,7 +360,7 @@ Namenszeilen und der Neulesung von Band 2c: **423 Paare** (50, 252, 121). Stand 
 Neulesung von Band 2b 1913/14 ([neulesung_2b.md](neulesung_2b.md)): **430 Paare** (50, 258, 122). Stand 20.11.2026,
 mit Zürich 1901: 482 Paare; nach der Neulesung von Band 2a 1911–1914 ([neulesung_2a.md](neulesung_2a.md)):
 **480 Paare** (57, 298, 125); mit den Ortschaften aus `data/ref/place_aliases.csv` (Wengen, Ostermundigen,
-Wabern …): **484 Paare** (56, 303, 125); mit Zürich 1902: **493 Paare** (58, 309, 126); mit Zürich 1903, 1904, 1907, 1909 und 1910: **524 Paare** (59, 336, 129); mit Zürich 1911: **526 Paare** (59, 336, 131); nach der Neulesung der Bände 1 und 3 1911–1914 ([neulesung_13.md](neulesung_13.md)): **557 Paare** (61, 367, 129); mit Montreux bei Le Châtelard-Montreux: **563 Paare** (62, 370, 131); mit Zürich 1913: **571 Paare** (66, 376, 129); mit Bern 1861 und 1862: **568 Paare** (66, 376, 126); mit Bern 1863 und 1865: **569 Paare** (65, 378, 126); mit Bern 1866, 1868, 1870, 1871, 1873, 1875, 1877 und 1879: **577 Paare** (65, 386, 126). Stand 04.12.2026, mit Basel 1865–1910 und Zürich 1905, 1906, 1908 und 1912: **1 349 Paare** (204, 861, 284; vor den vier Zürcher Bänden 1 274: 186, 815, 273). Stand 06.12.2026, mit Zürich 1877 (adressbuecher-zuerich 31e65b8): **1 406 Paare** (229, 893, 284; davor 1 405: 230, 889, 286); mit Zürich 1878 und 1879 (5687200): **1 408 Paare** (233, 892, 283); Stand 08.12.2026, mit Zürich 1880–1883 (e1ed4e1): **1 416 Paare** (239, 895, 282); Stand 09.12.2026, mit Zürich 1884 und 1886–1891 (9b1c2ca): **1 452 Paare** (249, 919, 284); Stand 10.12.2026, mit Zürich 1892 und 1893 (0a395e9): **1 463 Paare** (247, 937, 279); Stand 12.12.2026, mit Zürich 1895–1898 (179b29b): **1 536 Paare** (266, 996, 274); mit den Häuserverzeichnissen von Bern 1883/1900 und Lausanne 1907: **1 544 Paare** (268, 1 002, 274); Stand 13.12.2026, mit Zürich 1899 (7f4e281): **1 552 Paare** (270, 1 005, 277).
+Wabern …): **484 Paare** (56, 303, 125); mit Zürich 1902: **493 Paare** (58, 309, 126); mit Zürich 1903, 1904, 1907, 1909 und 1910: **524 Paare** (59, 336, 129); mit Zürich 1911: **526 Paare** (59, 336, 131); nach der Neulesung der Bände 1 und 3 1911–1914 ([neulesung_13.md](neulesung_13.md)): **557 Paare** (61, 367, 129); mit Montreux bei Le Châtelard-Montreux: **563 Paare** (62, 370, 131); mit Zürich 1913: **571 Paare** (66, 376, 129); mit Bern 1861 und 1862: **568 Paare** (66, 376, 126); mit Bern 1863 und 1865: **569 Paare** (65, 378, 126); mit Bern 1866, 1868, 1870, 1871, 1873, 1875, 1877 und 1879: **577 Paare** (65, 386, 126). Stand 04.12.2026, mit Basel 1865–1910 und Zürich 1905, 1906, 1908 und 1912: **1 349 Paare** (204, 861, 284; vor den vier Zürcher Bänden 1 274: 186, 815, 273). Stand 06.12.2026, mit Zürich 1877 (adressbuecher-zuerich 31e65b8): **1 406 Paare** (229, 893, 284; davor 1 405: 230, 889, 286); mit Zürich 1878 und 1879 (5687200): **1 408 Paare** (233, 892, 283); Stand 08.12.2026, mit Zürich 1880–1883 (e1ed4e1): **1 416 Paare** (239, 895, 282); Stand 09.12.2026, mit Zürich 1884 und 1886–1891 (9b1c2ca): **1 452 Paare** (249, 919, 284); Stand 10.12.2026, mit Zürich 1892 und 1893 (0a395e9): **1 463 Paare** (247, 937, 279); Stand 12.12.2026, mit Zürich 1895–1898 (179b29b): **1 536 Paare** (266, 996, 274); mit den Häuserverzeichnissen von Bern 1883/1900 und Lausanne 1907: **1 544 Paare** (268, 1 002, 274); Stand 13.12.2026, mit Zürich 1899 (7f4e281): **1 552 Paare** (270, 1 005, 277); Stand 16.12.2026, mit zehn Berner Bänden 1881–1901 (ec25598), Zürich 1894 (f0d7006) und den Zürcher Telefonbüchern 1899–1904 und 1906: **1 709 Paare** (294, 1 119, 296). 300 Paare sind neu, 143 fallen weg; Bern steht neu bei 167 statt 86 Wegzügen und 110 statt 58 Ankünften. Durchsicht von 20 zufälligen neuen Paaren `stark` und `mittel` (Seed 20261216): 13 plausibel, 5 unklar (häufiger Name, allgemeiner Beruf), 2 wohl falsch («Ott, Joh. Georg», Auskunftsbureau → Metzger; «Sollberger, Anna Barb.» → «Anna Mar.»).
 
 **Stichprobe 6** (`data/review/m10_wanderungen_6.csv`, Seed 15) prüft, was neu dazukommt:
 30 der 110 Paare aus «klar vorn» und 3 Paare mit seltenem Beruf.
@@ -412,7 +412,7 @@ Die Paarsuche oben sucht dieselbe Person an zwei Orten. Die Zuzüge fragen ander
 einem Band einer Stadt zum ersten Mal, und woher stammt er? Das geht nur, wo die Adressbücher den
 Heimatort nennen und mehrere Bände vorliegen, im Zeitfenster nur in **Aarau 1867–1913**
 (Gebäude- und Einwohnerlisten, bis 1899 rund 60 % der Personen mit Heimatort, 1901 24 %, 1913 35 %). **Zürich 1867–1914** hat
-mehrere Bände, aber keinen Heimatort: dort nur die Zuzüge selbst, ebenso in **Bern 1861–1900** (15 Bände) sowie
+mehrere Bände, aber keinen Heimatort: dort nur die Zuzüge selbst, ebenso in **Bern 1861–1901** (26 Bände) sowie
 **Baden und Lausanne** (je zwei Bände, 10 und 11 Jahre auseinander). **Basel 1862** kommt fertig gerechnet aus dem
 Basler Repo, mit dem Vorband 1850 vor dem Zeitfenster (unten); für die Bände 1865–1910 rechnet es noch keine Zuzüge. Die Seite zeigt alle sechs unter `#/wanderungen?v=zuzug`
 (Auswahl «Stadt»).
@@ -505,33 +505,56 @@ und ähnliche Familiennamen werden über eine Liste der Namen gesucht statt Eint
 | Band | Vorband | Personen | Zuzüge | davon Name neu | bleibt | Quartier im Vorband nicht erfasst |
 |---|---|---|---|---|---|---|
 | 1875 | 1867 | 15'088 | 4'252 (28 %) | 1'534 | 2'229 | 7'519 |
-| 1877 | 1875 | 17'709 | 8'506 (48 %) | 1'500 | 7'752 |  |
-| 1878 | 1877 | 20'015 | 3'699 (18 %) | 1'087 | 15'751 |  |
-| 1879 | 1878 | 21'504 | 3'472 (16 %) | 863 | 17'693 |  |
-| 1885 | 1879 | 26'500 | 13'683 (52 %) | 3'198 | 11'736 |  |
-| 1900 | 1885 | 59'266 | 44'131 (74 %) | 11'463 | 12'448 |  |
-| 1901 | 1900 | 62'528 | 10'898 (17 %) | 3'397 | 50'220 |  |
-| 1902 | 1901 | 55'288 | 4'428 (8 %) | 773 | 49'972 |  |
-| 1903 | 1902 | 47'401 | 3'802 (8 %) | 796 | 43'172 |  |
-| 1904 | 1903 | 46'682 | 4'560 (10 %) | 1'462 | 41'613 |  |
-| 1905 | 1904 | 48'045 | 5'690 (12 %) | 992 | 41'676 |  |
-| 1906 | 1905 | 47'236 | 4'377 (9 %) | 678 | 42'205 |  |
-| 1907 | 1906 | 50'774 | 6'894 (14 %) | 1'776 | 42'818 |  |
-| 1908 | 1907 | 51'790 | 5'249 (10 %) | 1'094 | 45'630 |  |
-| 1909 | 1908 | 53'283 | 5'833 (11 %) | 1'370 | 46'580 |  |
-| 1910 | 1909 | 57'381 | 7'497 (13 %) | 1'902 | 49'158 |  |
-| 1911 | 1910 | 59'503 | 6'504 (11 %) | 1'298 | 52'020 |  |
-| 1912 | 1911 | 61'086 | 5'958 (10 %) | 1'196 | 54'066 |  |
-| 1913 | 1912 | 61'001 | 6'158 (10 %) | 1'471 | 54'179 |  |
-| 1914 | 1913 | 62'521 | 6'365 (10 %) | 1'364 | 55'267 |  |
+| 1877 | 1875 | 17'710 | 8'507 (48 %) | 1'501 | 7'752 |  |
+| 1878 | 1877 | 20'015 | 3'697 (18 %) | 1'086 | 15'752 |  |
+| 1879 | 1878 | 21'505 | 3'465 (16 %) | 863 | 17'697 |  |
+| 1880 | 1879 | 22'731 | 3'808 (17 %) | 960 | 18'528 |  |
+| 1881 | 1880 | 23'741 | 4'186 (18 %) | 1'121 | 19'151 |  |
+| 1882 | 1881 | 25'309 | 4'258 (17 %) | 1'037 | 20'594 |  |
+| 1883 | 1882 | 26'302 | 4'807 (18 %) | 1'268 | 20'898 |  |
+| 1884 | 1883 | 26'499 | 5'619 (21 %) | 1'374 | 19'824 |  |
+| 1885 | 1884 | 26'504 | 4'033 (15 %) | 936 | 21'750 |  |
+| 1886 | 1885 | 28'150 | 4'863 (17 %) | 1'113 | 22'506 |  |
+| 1887 | 1886 | 30'449 | 5'014 (16 %) | 1'151 | 24'162 | 545 |
+| 1888 | 1887 | 31'155 | 4'543 (15 %) | 1'228 | 25'811 |  |
+| 1889 | 1888 | 33'017 | 4'505 (14 %) | 1'301 | 27'767 |  |
+| 1890 | 1889 | 34'659 | 5'086 (15 %) | 1'451 | 28'460 | 344 |
+| 1891 | 1890 | 31'803 | 4'336 (14 %) | 1'174 | 26'725 |  |
+| 1892 | 1891 | 35'852 | 7'183 (20 %) | 1'837 | 27'432 | 293 |
+| 1893 | 1892 | 37'812 | 6'745 (18 %) | 1'679 | 29'976 |  |
+| 1894 | 1893 | 43'869 | 10'389 (24 %) | 2'955 | 32'405 |  |
+| 1895 | 1894 | 51'608 | 16'508 (32 %) | 3'992 | 31'909 |  |
+| 1896 | 1895 | 55'404 | 9'001 (16 %) | 2'311 | 45'405 |  |
+| 1897 | 1896 | 57'912 | 9'368 (16 %) | 2'348 | 47'477 |  |
+| 1898 | 1897 | 56'514 | 8'368 (15 %) | 1'964 | 47'101 |  |
+| 1899 | 1898 | 58'225 | 7'600 (13 %) | 1'977 | 49'594 |  |
+| 1900 | 1899 | 59'267 | 10'584 (18 %) | 2'215 | 47'753 |  |
+| 1901 | 1900 | 62'528 | 8'590 (14 %) | 2'089 | 52'791 |  |
+| 1902 | 1901 | 55'289 | 4'429 (8 %) | 774 | 49'972 |  |
+| 1903 | 1902 | 47'402 | 3'803 (8 %) | 796 | 43'172 |  |
+| 1904 | 1903 | 46'682 | 4'559 (10 %) | 1'462 | 41'613 |  |
+| 1905 | 1904 | 48'046 | 5'691 (12 %) | 993 | 41'676 |  |
+| 1906 | 1905 | 47'236 | 4'378 (9 %) | 678 | 42'204 |  |
+| 1907 | 1906 | 50'774 | 6'895 (14 %) | 1'776 | 42'817 |  |
+| 1908 | 1907 | 51'790 | 5'250 (10 %) | 1'094 | 45'629 |  |
+| 1909 | 1908 | 53'283 | 5'832 (11 %) | 1'369 | 46'581 |  |
+| 1910 | 1909 | 57'381 | 7'499 (13 %) | 1'902 | 49'156 |  |
+| 1911 | 1910 | 59'504 | 6'505 (11 %) | 1'299 | 52'020 |  |
+| 1912 | 1911 | 61'086 | 5'958 (10 %) | 1'196 | 54'065 |  |
+| 1913 | 1912 | 61'001 | 6'158 (10 %) | 1'470 | 54'178 |  |
+| 1914 | 1913 | 62'521 | 6'366 (10 %) | 1'365 | 55'266 |  |
 
 - **1867 umfasst fast nur die Altstadt** (Quartier leer; Riesbach 111 Einträge gegen 1 571 im Jahr
   1875). Ein Quartier mit weniger als einem Viertel der Einträge im Vorband gilt als nicht erfasst;
   wer dort neu ist, hat den Status `gebiet` und zählt nicht als Zuzug.
-- **Bis 1900 liegen die Bände meist 6 bis 15 Jahre auseinander (1877–1879 jährlich, Stand 07.12.2026), ab 1901 liegt jeder Jahresband vor (Stand 04.12.2026, mit 1905, 1906, 1908 und 1912).** «Zuzug» heisst
+- **Seit 1877 liegt jeder Jahresband vor (Stand 16.12.2026, zuletzt 1894); davor liegen die Bände zwei und acht Jahre auseinander.** «Zuzug» heisst
   «neu seit dem Vorband» und schliesst Söhne ein, die einen eigenen Eintrag bekommen, ebenso Frauen, die neu
   unter eigenem Namen stehen. Mit den Jahresbänden liegt der Anteil bei 8 bis 17 %; solange 1905, 1906 und 1912
   fehlten, waren es 1907 nach 1904 26 % und 1913 nach 1911 18 %, jetzt 14 % und 10 %. Auch 1878 und 1879 liegen mit 18 und 16 % in dieser Grösse.
+- **1894** nennt Kreise und alte Gemeinden nebeneinander. Für die Frage, ob der Vorband ein Gebiet erfasst, zählt seit
+  16.12.2026 der Kreis, zu dem die Gemeinde gehört (`KREIS_1893`); sonst gälten alle fünf Kreise als neu erfasst. Der Anteil
+  der Zuzüge liegt 1894 bei 24 % und 1895 bei 32 %, also über den Jahren davor und danach (1893 18 %, 1896 16 %): In diesen Bänden
+  wechseln Gebietsnamen und Strassen, die Adresse verknüpft weniger.
 - **Nach der Eingemeindung 1893** wurden Strassen umbenannt: 1885→1900 trägt die Strasse bei 9 % der
   verknüpften Paare bei (1 083 von 11 674), zwischen den Jahresbänden ab 1901 bei 73–82 % (1913→1914:
   43 550 von 55 267). Vor 1900 hängt die Verknüpfung an Name, Vorname und Beruf.
@@ -574,36 +597,51 @@ und 1850, die nicht eingelesen sind. Eine zweite Fassung der Regeln liefe ausein
 - Alle 7'463 Einträge haben ein Gegenstück in den Adressbuch-Einträgen und eine Einheit. Stichprobe im Basler Repo
   (30 Paare, Seed 2711): 27 plausibel, 3 unklar.
 
-### Bern 1861–1900 (ohne Heimatort)
+### Bern 1861–1901 (ohne Heimatort)
 
-Seit 26.11.2026 mit allen gelesenen Bänden: 1861–1879 in Fraktur (Gemini, ohne 1864), 1883/84 und 1900. Gerechnet wie
+Seit 16.12.2026 mit 26 Bänden: 1861–1879 in Fraktur (Gemini), dazu 1881, 1883/84, 1886, 1888, 1891, 1893, 1895, 1897, 1900 und
+1901 sowie die Supplemente von 1894 und 1896, die vollständige Einwohnerverzeichnisse sind. 1899 ist zurückgestellt. Gerechnet wie
 Zürich (Hausnummer je Strasse, keine Quartiere), mit einer Umnummerierung 1882 («Die Häuser-Nummerirung in Bern»):
 Bei verknüpften Paaren stimmt die Hausnummer 1879→1883 in 9 von 2'640 Fällen, zwischen den Bänden 1861–1879 in
-59–80 %. Über diese Grenze zählt die Hausnummer nicht, für «haushalt» gilt die Strasse (1883: 377 statt 3, mit den
+59–80 %. Der Band 1881 bestätigt die Grenze: 1879→1881 stimmen 66 % der Hausnummern, 1881→1883 1 % (50 von 4'652),
+1883→1886 62 %. Über diese Grenze zählt die Hausnummer nicht, für «haushalt» gilt die Strasse (1883: 377 statt 3, mit den
 ausgeschriebenen Strassen 449).
 Der Heimatort steht bei rund 1 % der Einträge (1861 92 von 6'345); die Herkunft bleibt darum leer.
 
 | Band | Vorband | Abstand | Personen | Zuzüge | davon Name neu | bleibt | witwe, haushalt | bleibt / Personen Vorband |
 |---|---|---|---|---|---|---|---|---|
-| 1862 | 1861 | 1 | 3'926 | 996 (25 %) | 242 | 2'599 | 331 | 66 % |
-| 1863 | 1862 | 1 | 3'887 | 692 (18 %) | 151 | 2'968 | 227 | 76 % |
-| 1865 | 1863 | 2 | 4'051 | 1'069 (26 %) | 263 | 2'733 | 249 | 70 % |
-| 1866 | 1865 | 1 | 4'678 | 1'105 (24 %) | 277 | 3'283 | 290 | 81 % |
-| 1867 | 1866 | 1 | 4'871 | 1'180 (24 %) | 288 | 3'417 | 274 | 73 % |
-| 1868 | 1867 | 1 | 5'108 | 829 (16 %) | 162 | 3'923 | 356 | 81 % |
-| 1870 | 1868 | 2 | 5'804 | 1'658 (29 %) | 345 | 3'835 | 311 | 75 % |
-| 1871 | 1870 | 1 | 5'735 | 830 (14 %) | 177 | 4'634 | 271 | 80 % |
+| 1862 | 1861 | 1 | 3'926 | 997 (25 %) | 242 | 2'599 | 330 | 66 % |
+| 1863 | 1862 | 1 | 3'887 | 693 (18 %) | 151 | 2'967 | 227 | 76 % |
+| 1864 | 1863 | 1 | 4'059 | 735 (18 %) | 148 | 3'065 | 259 | 79 % |
+| 1865 | 1864 | 1 | 4'051 | 627 (15 %) | 172 | 3'171 | 253 | 78 % |
+| 1866 | 1865 | 1 | 4'678 | 1'097 (23 %) | 270 | 3'293 | 288 | 81 % |
+| 1867 | 1866 | 1 | 4'871 | 1'179 (24 %) | 288 | 3'419 | 273 | 73 % |
+| 1868 | 1867 | 1 | 5'108 | 832 (16 %) | 162 | 3'920 | 356 | 80 % |
+| 1870 | 1868 | 2 | 5'804 | 1'657 (29 %) | 345 | 3'836 | 311 | 75 % |
+| 1871 | 1870 | 1 | 5'736 | 829 (14 %) | 177 | 4'635 | 272 | 80 % |
 | 1873 | 1871 | 2 | 5'453 | 693 (13 %) | 129 | 4'449 | 311 | 78 % |
-| 1875 | 1873 | 2 | 5'804 | 1'794 (31 %) | 410 | 3'695 | 315 | 68 % |
-| 1877 | 1875 | 2 | 6'110 | 841 (14 %) | 221 | 4'925 | 344 | 85 % |
-| 1879 | 1877 | 2 | 5'867 | 1'237 (21 %) | 276 | 4'253 | 377 | 70 % |
-| 1883 | 1879 | 4 | 7'479 | 4'122 (55 %) | 1'125 | 2'679 | 678 | 46 % |
-| 1900 | 1883 | 17 | 13'405 | 10'054 (75 %) | 2'551 | 2'211 | 1'140 | 30 % |
+| 1875 | 1873 | 2 | 5'804 | 1'796 (31 %) | 409 | 3'693 | 315 | 68 % |
+| 1877 | 1875 | 2 | 6'111 | 841 (14 %) | 221 | 4'926 | 344 | 85 % |
+| 1879 | 1877 | 2 | 5'868 | 1'239 (21 %) | 276 | 4'250 | 379 | 70 % |
+| 1881 | 1879 | 2 | 8'350 | 4'255 (51 %) | 1'272 | 3'587 | 508 | 61 % |
+| 1883 | 1881 | 2 | 7'485 | 1'597 (21 %) | 323 | 5'327 | 561 | 64 % |
+| 1886 | 1883 | 3 | 7'836 | 2'745 (35 %) | 572 | 4'483 | 608 | 60 % |
+| 1888 | 1886 | 2 | 9'486 | 3'219 (34 %) | 644 | 5'411 | 856 | 69 % |
+| 1891 | 1888 | 3 | 10'815 | 3'180 (29 %) | 683 | 6'927 | 708 | 73 % |
+| 1893 | 1891 | 2 | 11'000 | 1'635 (15 %) | 322 | 8'823 | 542 | 82 % |
+| 1894 | 1893 | 1 | 11'398 | 1'323 (12 %) | 314 | 9'609 | 466 | 87 % |
+| 1895 | 1894 | 1 | 11'151 | 1'204 (11 %) | 261 | 9'565 | 382 | 84 % |
+| 1896 | 1895 | 1 | 12'142 | 1'631 (13 %) | 301 | 9'996 | 515 | 90 % |
+| 1897 | 1896 | 1 | 12'888 | 2'974 (23 %) | 519 | 9'217 | 697 | 76 % |
+| 1900 | 1897 | 3 | 13'390 | 3'366 (25 %) | 794 | 9'256 | 768 | 72 % |
+| 1901 | 1900 | 1 | 14'016 | 2'530 (18 %) | 600 | 10'906 | 580 | 81 % |
 
 «bleibt» schliesst Personen ein, die im Vorband fehlen und zwei Bände zurück stehen; das letzte Verhältnis ist darum
 leicht zu hoch.
 
-- **Der Anteil springt** zwischen 13 und 31 %, auch bei gleichem Abstand (1871 14 %, 1873 13 %, 1875 31 %).
+- **1881** nennt 8'350 Personen, 1879 5'868: Ein grosser Teil der Zuzüge 1881 (51 %) kommt vom grösseren Umfang, nicht aus
+  Zuwanderung. In den Bänden 1893–1896 liegt der Anteil bei 11–15 %, 1897 bei 23 %.
+- **Der Anteil springt** bis 1879 zwischen 13 und 31 %, auch bei gleichem Abstand (1871 14 %, 1873 13 %, 1875 31 %).
   1873→1875 stimmt auch die Hausnummer bei verknüpften Paaren am seltensten (61 %, sonst 73–85 %): Unterschiede
   in Lesung und Satz der einzelnen Bände tragen vermutlich bei. Einzelne Jahre sind darum keine Zeitreihe der
   Zuwanderung.
@@ -621,8 +659,8 @@ leicht zu hoch.
 - **Initialen.** Viele Berner Einträge nennen nur die Initiale oder eine Abkürzung des Vornamens; das gibt einen
   Punkt und verknüpft nur mit gleichem Beruf oder (seit 24.11.2026) gleicher Strasse. «Hügi, R., Heizer im
   Bahnhof» 1883 (Könizstrasse) und «Hügi, R., Lokomotivführer» 1900 (andere Strasse) bleiben getrennt, ebenso
-  «Richard, F., Priv.» 1870 (Junkerng.) und 1871 (Gerechtg.). Bei 10–21 % der Zuzüge 1862–1879, 21 % 1883 und 26 %
-  1900 steht im Vorband noch ein unverknüpfter Eintrag mit gleichem Familiennamen und passender Initiale
+  «Richard, F., Priv.» 1870 (Junkerng.) und 1871 (Gerechtg.). Bei 10–20 % der Zuzüge 1862–1879 und 15–27 % der Zuzüge
+  1881–1901 steht im Vorband noch ein unverknüpfter Eintrag mit gleichem Familiennamen und passender Initiale
   (Zürich 1885→1900: 22 %; Lausanne 7 %; Baden 2 %). Die Zuzüge sind darum eine Obergrenze, in Bern wie in Zürich.
 - Stichprobe 1875 (8 Zuzüge «Name schon in der Stadt», Seed 1126): 7 mit anderem Vornamen oder Beruf als jeder
   Eintrag gleichen Namens 1873, 1 wohl dieselbe Person ohne Vornamen («Petri, Papierneg.»).
@@ -639,7 +677,7 @@ keine Quartiere. Gezählt wird nur die Gemeinde selbst (Baden 1910 umfasst den B
 | Lausanne | 1907 | 1896 | 11 Jahre | 22'535 | 15'489 (69 %) | 3'664 | 6'670 | 376 |
 
 Von den Personen des Vorbands finden sich wieder: Baden 29 % (327 von 1'112), Lausanne 37 % (6'670 von 18'080);
-zum Vergleich Zürich 1885→1900 44 % (über 15 Jahre), Bern 1883→1900 29 % (über 17 Jahre).
+zum Vergleich Zürich 1885→1900 44 % (über 15 Jahre), Bern 1883→1900 30 % (über 17 Jahre, vor den Bänden dazwischen).
 
 - **Initialen** siehe Bern; Lausanne 7 %, Baden 2 % der Zuzüge mit einem unverknüpften Eintrag gleichen Namens und
   passender Initiale im Vorband.

@@ -1,7 +1,7 @@
 """Zuzüge: wer steht in einem Adressbuchband einer Stadt zum ersten Mal, und woher stammt er?
 
 Teil der Wanderungen (docs/wanderungen.md, Abschnitt «Zuzüge mit Heimatort»). Aarau 1867–1899 nennt
-den Heimatort über viele Bände; Zürich 1867–1914 und Bern 1861–1900 haben mehrere Bände, aber keinen Heimatort;
+den Heimatort über viele Bände; Zürich 1867–1914 und Bern 1861–1901 haben mehrere Bände, aber keinen Heimatort;
 Baden und Lausanne haben je zwei Bände ohne Heimatort. Basel 1862 rechnet das Basler Repo selbst; hier wird es nur
 übernommen (`imported`).
 
@@ -55,6 +55,12 @@ STREET_SUFFIX = re.compile(r"(gase|strase|str|weg|plaz|platz)$")
 # Ein Quartier gilt im Vorband als nicht erfasst, wenn es dort weniger als ein Viertel der Einträge hat
 # (Zürich 1867: Riesbach 111, 1875: 1 571). Neue dort sind kein Zuzug, sondern Status «gebiet».
 COVERAGE = 0.25
+# Seit der Eingemeindung 1893 nennt Zürich Kreise statt der alten Gemeinden, der Band 1894 beides nebeneinander. Treffen
+# Kreise auf alte Gemeinden, zählt für die Erfassung der Kreis, zu dem die Gemeinde gehört.
+KREIS_1893 = {"Zürich": "Kreis I", "Enge": "Kreis II", "Wollishofen": "Kreis II", "Leimbach": "Kreis II",
+              "Aussersihl": "Kreis III", "Industriequartier": "Kreis III", "Wiedikon": "Kreis III",
+              "Unterstrass": "Kreis IV", "Oberstrass": "Kreis IV", "Wipkingen": "Kreis IV",
+              "Fluntern": "Kreis V", "Hottingen": "Kreis V", "Hirslanden": "Kreis V", "Riesbach": "Kreis V"}
 LOOKBACK = 2  # eine Person darf in einem Band fehlen (Lesefehler, Lücke)
 FIELDS = ["record_id", "entity_id", "city", "volume", "district", "prev_volume", "status", "linked_from", "points", "evidence",
           "surname", "forename", "occupation", "occ_class", "origin", "origin_name", "origin_class", "origin_region",
@@ -360,6 +366,26 @@ def imported(entity: dict[str, str], known: set[str]) -> tuple[list[dict], dict[
     return out, stats
 
 
+def not_covered(city: str, now: Counter, before: Counter) -> set[str]:
+    """Quartiere des Bands, die der Vorband nicht oder kaum erfasst (COVERAGE)."""
+    now, before = Counter(now), Counter(before)
+    if before[""] and city in now:  # Zürich 1867: die Stadt selbst ohne Quartiernamen
+        before[city] += before.pop("")
+    names = set(now) | set(before)
+    kreis = KREIS_1893 if city == "Zürich" and names & set(KREIS_1893.values()) and names & set(KREIS_1893) else {}
+
+    def grouped(c: Counter) -> Counter:
+        out = Counter()
+        for d, k in c.items():
+            out[kreis.get(d, d)] += k
+        return out
+
+    n, b = grouped(now), grouped(before)
+    if not set(n) & set(b) - {""}:  # keine gleichen Quartiernamen in beiden Bänden
+        return set()
+    return {d for d in now if d and n[kreis.get(d, d)] >= 200 and b[kreis.get(d, d)] < COVERAGE * n[kreis.get(d, d)]}
+
+
 def find() -> None:
     load_houses(config())
     ab = open_csv(NORM / "ab_entries")
@@ -388,14 +414,8 @@ def find() -> None:
             prev = defaultdict(list)
             for a in R[vols[i - 1]] if i else []:
                 prev[a["sk"]].append(a)
-            uncovered = set()
-            if i:
-                now = Counter(b["district"] for b in R[v])
-                before = Counter(a["district"] for a in R[vols[i - 1]])
-                if before[""] and city in now:  # Zürich 1867: die Stadt selbst ohne Quartiernamen
-                    before[city] += before.pop("")
-                if set(now) & set(before) - {""}:  # gleiche Quartiernamen in beiden Bänden
-                    uncovered = {d for d, k in now.items() if d and k >= 200 and before[d] < COVERAGE * k}
+            uncovered = not_covered(city, Counter(b["district"] for b in R[v]),
+                                    Counter(a["district"] for a in R[vols[i - 1]])) if i else set()
             c, fo = Counter(), Counter()
             for b in R[v]:
                 s = status(b, prev, b["id"] in links) if i else "erster_band"

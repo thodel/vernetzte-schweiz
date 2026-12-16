@@ -64,6 +64,13 @@ def entry(city: str, kind: str, r: dict, label: str = "", street_field: str = "s
     }
 
 
+def set_year(row: dict, city: dict) -> dict:
+    """Band → Jahr, wo die Kennung des Quell-Repos keine Jahreszahl ist (sources.toml: volume_years, z. B. Bern «1893s» → 1894).
+    Die Eintragskennung bleibt, wie sie im Quell-Repo steht."""
+    year = city.get("volume_years", {}).get(row.get("volume", ""))
+    return {**row, "volume": year} if year else row
+
+
 def officeholders(city: str, rows: list[dict], cfg: dict) -> list[dict]:
     """Amtsträger aus den Behördenverzeichnissen (Basel): ein Eintrag je Kandidat und Band."""
     out = []
@@ -97,6 +104,7 @@ def main() -> None:
         cid, repo, commit = c["id"], c["repo"], c["commit"]
         for f in c["files"]:
             for r in read_csv(fetch(repo, commit, f["path"])):
+                r = set_year(r, c)
                 if not in_window(r.get("volume", ""), cfg):
                     stats[(cid, "ausserhalb Zeitfenster")] += 1
                     continue
@@ -117,6 +125,7 @@ def main() -> None:
                 entries.setdefault(e["id"], e)
                 stats[(cid, "amtsträger")] += 1
         for r in read_csv(fetch(repo, commit, c["authority"])):
+            r = set_year(r, c)
             if not in_window(r.get("volume", ""), cfg):
                 continue
             if not visible(r):

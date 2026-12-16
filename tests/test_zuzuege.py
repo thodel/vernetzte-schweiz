@@ -1,6 +1,7 @@
 """Zuzüge mit Heimatort: Auflösung des Heimatorts und Verknüpfung über die Bände (scripts/origins.py, zuzuege.py)."""
 import sys
 import unittest
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -52,6 +53,25 @@ def entry(vol, surname, forename, origin="", occ="", street="", no="", **kw):
     global_no = kw.pop("global_no", True)
     x.update(kw)
     return z.prepare(x, 1877 if global_no else 0, global_no)
+
+
+class Coverage(unittest.TestCase):
+    def test_parish_names_count_for_their_kreis(self):
+        """Zürich 1894 nennt Kreise und alte Gemeinden nebeneinander; der Vorband nur Gemeinden."""
+        before = Counter({"Zürich": 14000, "Enge": 2000, "Aussersihl": 6400, "Unterstrass": 1300, "Riesbach": 4000})
+        now = Counter({"Kreis I": 8800, "Zürich": 5900, "Kreis II": 2100, "Enge": 900, "Kreis III": 11000,
+                       "Kreis IV": 2800, "Kreis V": 8700})
+        self.assertEqual(z.not_covered("Zürich", now, before), set())
+
+    def test_kreis_missing_before_stays_uncovered(self):
+        before = Counter({"Zürich": 14000, "Enge": 2000, "Aussersihl": 6400, "Riesbach": 4000})
+        now = Counter({"Zürich": 5900, "Kreis I": 8800, "Kreis IV": 2800})
+        self.assertEqual(z.not_covered("Zürich", now, before), {"Kreis IV"})
+
+    def test_parish_barely_covered(self):
+        """1867 nennt Riesbach kaum, 1875 ganz."""
+        self.assertEqual(z.not_covered("Zürich", Counter({"Zürich": 9000, "Riesbach": 1571}),
+                                       Counter({"": 5500, "Riesbach": 111})), {"Riesbach"})
 
 
 class Linking(unittest.TestCase):

@@ -127,7 +127,7 @@ Strasse. Allgemeine Firmenwörter als Leitname («Schweizerische», «Café», �
 10/10, `möglich` 7/10. Vor der Regel zur Hausnummer an anderer Strasse waren 3 von 14
 `sicher` falsch, alle mit Beleg `zusatz`; danach 14/16. Seit 04.12.2026 liegt jeder Jahrgang 1900–1914 vor
 (neu 1905, 1906, 1908 und 1912, mit Gemini gelesen): 48 833 der 64 459 Telefonbuch-Einträge sind verknüpft (76 %, vorher
-47 794), die Paare stiegen von 582 388 auf 848 204. Mit 1877 (06.12.2026) sind es 48 837 verknüpfte Einträge und 848 821 Paare, mit 1878 und 1879 (07.12.2026) 48 853 und 851 730, mit 1880–1883 (08.12.2026) 49 001 und 878 331, mit 1884 und 1886–1891 (09.12.2026) 49 271 und 973 388, mit 1892 und 1893 (10.12.2026) 49 316 und 1 008 510, mit 1895–1898 (12.12.2026) 49 503 und 1 105 172, mit 1899 (13.12.2026) 49 521 und 1 134 965. Die Stichproben unten sind davor gezogen.
+47 794), die Paare stiegen von 582 388 auf 848 204. Mit 1877 (06.12.2026) sind es 48 837 verknüpfte Einträge und 848 821 Paare, mit 1878 und 1879 (07.12.2026) 48 853 und 851 730, mit 1880–1883 (08.12.2026) 49 001 und 878 331, mit 1884 und 1886–1891 (09.12.2026) 49 271 und 973 388, mit 1892 und 1893 (10.12.2026) 49 316 und 1 008 510, mit 1895–1898 (12.12.2026) 49 503 und 1 105 172, mit 1899 (13.12.2026) 49 521 und 1 134 965. Seit 16.12.2026 sind 1894 und die Zürcher Telefonbücher 1899–1904 und 1906 dabei: 102 200 der 129 423 Telefonbuch-Einträge sind verknüpft (79 %), 2 756 712 Paare. Die Stichproben unten sind davor gezogen.
 
 Basel hatte bis 27.11.2026 nur den Band 1862, die Telefonbücher beginnen 1881; die Stufe `sicher` kam
 dort nicht vor (sie verlangt höchstens 15 Jahre Abstand). Seit 28.11.2026 sind die Fraktur-Bände 1865, 1868,
@@ -261,7 +261,10 @@ im günstigen Fall.
 
 **Häuserverzeichnisse (seit 12.12.2026).** Neu sind die Hauseigentümer von Bern 1883 und 1900 und das Strassen- und
 Häuserverzeichnis von Lausanne 1907. Bern: verknüpfte Einträge 27 065 → 27 885, Paare 101 744 → 108 631; Lausanne
-12 589 → 12 771 und 27 474 → 32 404. 
+12 589 → 12 771 und 27 474 → 32 404.
+
+**Zehn Berner Bände 1881–1901 (seit 16.12.2026).** Verknüpfte Einträge 27 885 → 33 465 von 54 818, Paare 108 631 → 394 629. Die Stichproben für Bern sind davor gezogen; die neuen Bände sind noch nicht eigens gemessen.
+
 Bern, Hauseigentümer 1883 und 1900 (Stichprobe 3, Nr. 641–700, gezogen am 13.12.2026 nach dem Stand 55c0a10, je Stufe
 Seed `20261213-bern-eigentuemer-<Stufe>`, nur Telefonbuch-Einträge aus keiner früheren Stichprobe; am Text beurteilt):
 
@@ -344,6 +347,6 @@ Was fehlt, sind vor allem:
 
 ## Ergebnis
 
-`links/ptt_ab.csv.gz`: ein Paar je Zeile. Felder siehe [Datenvertrag](datenvertrag.md).
+`links/ptt_ab/<Stadt>.csv.gz` (bis 16.12.2026 eine Datei `links/ptt_ab.csv.gz`): ein Paar je Zeile. Felder siehe [Datenvertrag](datenvertrag.md).
 Kennzahlen je Stadt in `data/norm/link_stats.json`, Messung in
 `data/norm/link_quality.json`.

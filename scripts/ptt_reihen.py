@@ -46,7 +46,7 @@ YEARS = range(1911, 1938)
 OVERRIDE_UPTO = 1914     # bis hier ersetzen die Neulesungen (data/override/ptt) die Bände von Charge B
 MAX_SPAN = 7             # Jahre zwischen zwei Einträgen einer Reihe (bis 6 fehlende Jahre)
 SEEN_SHARE = 0.5         # Band liegt in einem Jahr vor, wenn er so viele Einträge hat wie … seines Medians (±3 Jahre)
-STAND = "5.12.2026"
+STAND = "15.12.2026"
 # Zweitzeilen und Einrichtungen, die der Zerleger als Familiennamen liest («Wohng. | Anshelmstr. 16»)
 NOT_NAME = {"wohng", "wohnung", "privatwohng", "wohnhaus", "appart", "app", "domic", "domicile", "domicilio", "privat",
             "bureau", "büro", "magasin", "magazine", "magazzeno", "atelier", "lager", "lagerhaus", "lagerplatz", "laden",

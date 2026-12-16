@@ -29,10 +29,12 @@ class Dateigroesse(unittest.TestCase):
         ]
         self.assertEqual(zu_gross, [], "über 90 MB, als .gz ablegen oder teilen")
 
-    def test_grosse_tabellen_gepackt(self):
-        p = ROOT / "links" / "ptt_ab.csv"
-        self.assertTrue(p.with_suffix(".csv.gz").exists(), p)
-        self.assertFalse(p.exists(), p)
+    def test_paare_je_stadt(self):
+        """Seit 16.12.2026 je Stadt: als eine Datei wären die Paare 106 MB gross."""
+        d = ROOT / "links" / "ptt_ab"
+        self.assertEqual({p.name.removesuffix(".csv.gz") for p in d.iterdir()}, {c["id"] for c in config()["city"]})
+        for p in ("ptt_ab.csv", "ptt_ab.csv.gz"):
+            self.assertFalse((ROOT / "links" / p).exists(), p)
 
     def test_adressbuecher_je_stadt(self):
         norm = ROOT / "data" / "norm"

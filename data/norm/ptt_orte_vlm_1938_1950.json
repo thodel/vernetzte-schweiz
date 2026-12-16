@@ -1,12 +1,12 @@
 {
- "stand": "5.12.2026",
- "zeilen": 6558860,
- "orte_gedruckt": 64621,
+ "stand": "15.12.2026",
+ "zeilen": 6584667,
+ "orte_gedruckt": 64754,
  "konfidenz_je_jahr": {
   "1938": {
    "keine": 37508,
-   "mittel": 63544,
-   "hoch": 244518,
+   "mittel": 63588,
+   "hoch": 244597,
    "unsicher": 18061
   },
   "1939": {
@@ -16,16 +16,16 @@
    "unsicher": 21493
   },
   "1940": {
-   "hoch": 265412,
+   "hoch": 265435,
    "keine": 36639,
    "mittel": 64723,
    "unsicher": 20748
   },
   "1941": {
-   "keine": 45239,
-   "mittel": 67011,
-   "hoch": 265047,
-   "unsicher": 20143
+   "keine": 46426,
+   "mittel": 67039,
+   "hoch": 270008,
+   "unsicher": 20425
   },
   "1942": {
    "keine": 41719,
@@ -35,32 +35,32 @@
   },
   "1943": {
    "keine": 38980,
-   "hoch": 311737,
+   "hoch": 311885,
    "mittel": 75919,
    "unsicher": 20673
   },
   "1944": {
-   "mittel": 76643,
-   "keine": 40751,
-   "hoch": 331394,
-   "unsicher": 22642
+   "mittel": 79504,
+   "keine": 41835,
+   "hoch": 337937,
+   "unsicher": 23804
   },
   "1945": {
-   "mittel": 84528,
-   "hoch": 359206,
-   "keine": 46160,
+   "mittel": 84545,
+   "hoch": 359671,
+   "keine": 46176,
    "unsicher": 23512
   },
   "1946": {
-   "keine": 30221,
-   "mittel": 93277,
-   "hoch": 411424,
-   "unsicher": 17399
+   "keine": 30228,
+   "mittel": 93318,
+   "hoch": 411719,
+   "unsicher": 17449
   },
   "1947": {
-   "keine": 33944,
-   "mittel": 100235,
-   "hoch": 445141,
+   "keine": 33964,
+   "mittel": 100285,
+   "hoch": 445718,
    "unsicher": 18172
   },
   "1948": {
@@ -70,15 +70,15 @@
    "unsicher": 22640
   },
   "1949": {
-   "mittel": 113005,
-   "keine": 52216,
-   "hoch": 482625,
+   "mittel": 113269,
+   "keine": 52453,
+   "hoch": 483581,
    "unsicher": 24316
   },
   "1950": {
-   "keine": 49932,
-   "mittel": 129662,
-   "hoch": 511753,
+   "keine": 50301,
+   "mittel": 129822,
+   "hoch": 515634,
    "unsicher": 22587
   }
  },
@@ -104,16 +104,16 @@
    3199
   ],
   [
+   "LAUFEN",
+   2817
+  ],
+  [
    "Hasle-Rüegsau",
    2740
   ],
   [
    "Rechtsanwalt",
    2720
-  ],
-  [
-   "LAUFEN",
-   2689
   ],
   [
    "GOSSAU",
@@ -141,7 +141,7 @@
   ],
   [
    "Indicatif interurbain",
-   2027
+   2153
   ],
   [
    "Brugg",
@@ -181,19 +181,19 @@
   ],
   [
    "Unterdorf",
-   1470
+   1482
   ],
   [
    "Grange-Canal",
-   1443
+   1455
+  ],
+  [
+   "Oberdorf",
+   1404
   ],
   [
    "Huber",
    1399
-  ],
-  [
-   "Oberdorf",
-   1398
   ],
   [
    "",
@@ -220,16 +220,20 @@
    1144
   ],
   [
+   "Chailly",
+   1111
+  ],
+  [
    "Indice alfabetico",
    1109
   ],
   [
-   "Chailly",
-   1105
-  ],
-  [
    "Kronbühl",
    1095
+  ],
+  [
+   "Crans-sur-Sierre",
+   1068
   ],
   [
    "RENS",
@@ -238,10 +242,6 @@
   [
    "Coiffeur",
    1047
-  ],
-  [
-   "Brunner",
-   1038
   ]
  ]
 }

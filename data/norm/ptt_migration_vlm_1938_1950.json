@@ -1,5 +1,5 @@
 {
- "stand": "5.12.2026",
+ "stand": "15.12.2026",
  "regeln": {
   "seen_share": 0.5,
   "near_km": 5,
@@ -11,35 +11,35 @@
   "orte": "Gemeinde 1914, Konfidenz hoch oder mittel (ptt_orte_b.py)"
  },
  "uebergaenge": {
-  "beobachtbar": 2547806,
-  "ort unsicher": 672863,
-  "gemeinde fehlt in einem der Jahre": 68965
+  "beobachtbar": 2559886,
+  "ort unsicher": 677319,
+  "gemeinde fehlt in einem der Jahre": 68424
  },
  "personen": {
-  "mit_beobachtbarem_uebergang": 595222,
-  "mit_umzug": 6058,
+  "mit_beobachtbarem_uebergang": 596024,
+  "mit_umzug": 6069,
   "anteil_prozent": 1.0
  },
  "stufen": {
-  "zuweisungsfehler": 66577,
-  "nachbarort": 1386,
-  "sicher": 4946,
-  "wahrscheinlich": 1157,
-  "hin_und_zurueck": 114
+  "zuweisungsfehler": 67350,
+  "nachbarort": 1390,
+  "sicher": 4965,
+  "wahrscheinlich": 1150,
+  "hin_und_zurueck": 113
  },
  "je_jahr": {
   "1939": {
-   "beobachtbar": 135100,
-   "umzuege": 188,
+   "beobachtbar": 135173,
+   "umzuege": 187,
    "rate_promille": 1.4,
-   "sicher": 143,
+   "sicher": 142,
    "wahrscheinlich": 45,
    "nachbarort": 48,
    "hin_und_zurueck": 3,
    "zuweisungsfehler": 3319
   },
   "1940": {
-   "beobachtbar": 153877,
+   "beobachtbar": 153878,
    "umzuege": 214,
    "rate_promille": 1.4,
    "sicher": 162,
@@ -49,77 +49,77 @@
    "zuweisungsfehler": 3712
   },
   "1941": {
-   "beobachtbar": 151251,
-   "umzuege": 225,
+   "beobachtbar": 153669,
+   "umzuege": 229,
    "rate_promille": 1.5,
-   "sicher": 168,
-   "wahrscheinlich": 57,
+   "sicher": 170,
+   "wahrscheinlich": 59,
    "nachbarort": 65,
    "hin_und_zurueck": 6,
-   "zuweisungsfehler": 4749
+   "zuweisungsfehler": 4819
   },
   "1942": {
-   "beobachtbar": 158342,
-   "umzuege": 312,
-   "rate_promille": 2.0,
+   "beobachtbar": 158642,
+   "umzuege": 304,
+   "rate_promille": 1.9,
    "sicher": 227,
-   "wahrscheinlich": 85,
+   "wahrscheinlich": 77,
    "nachbarort": 71,
-   "hin_und_zurueck": 17,
-   "zuweisungsfehler": 5082
+   "hin_und_zurueck": 16,
+   "zuweisungsfehler": 5187
   },
   "1943": {
-   "beobachtbar": 177493,
-   "umzuege": 279,
+   "beobachtbar": 177622,
+   "umzuege": 280,
    "rate_promille": 1.6,
-   "sicher": 213,
+   "sicher": 214,
    "wahrscheinlich": 66,
    "nachbarort": 69,
    "hin_und_zurueck": 11,
-   "zuweisungsfehler": 4916
+   "zuweisungsfehler": 4917
   },
   "1944": {
-   "beobachtbar": 178369,
-   "umzuege": 397,
+   "beobachtbar": 182530,
+   "umzuege": 408,
    "rate_promille": 2.2,
-   "sicher": 302,
-   "wahrscheinlich": 95,
+   "sicher": 311,
+   "wahrscheinlich": 97,
    "nachbarort": 71,
    "hin_und_zurueck": 13,
-   "zuweisungsfehler": 4671
+   "zuweisungsfehler": 4836
   },
   "1945": {
-   "beobachtbar": 200777,
-   "umzuege": 448,
+   "beobachtbar": 201944,
+   "umzuege": 451,
    "rate_promille": 2.2,
-   "sicher": 350,
-   "wahrscheinlich": 98,
-   "nachbarort": 110,
-   "hin_und_zurueck": 8,
-   "zuweisungsfehler": 5000
+   "sicher": 354,
+   "wahrscheinlich": 97,
+   "nachbarort": 112,
+   "hin_und_zurueck": 7,
+   "zuweisungsfehler": 5287
   },
   "1946": {
-   "beobachtbar": 230532,
-   "umzuege": 607,
+   "beobachtbar": 230902,
+   "umzuege": 610,
    "rate_promille": 2.6,
-   "sicher": 497,
-   "wahrscheinlich": 110,
-   "nachbarort": 164,
+   "sicher": 501,
+   "wahrscheinlich": 109,
+   "nachbarort": 165,
    "hin_und_zurueck": 21,
-   "zuweisungsfehler": 5894
+   "zuweisungsfehler": 5940
   },
   "1947": {
-   "beobachtbar": 265214,
+   "beobachtbar": 265674,
    "umzuege": 715,
    "rate_promille": 2.7,
    "sicher": 589,
    "wahrscheinlich": 126,
    "nachbarort": 127,
    "hin_und_zurueck": 8,
-   "zuweisungsfehler": 6628
+   "zuweisungsfehler": 6685
   },
   "1948": {
-   "beobachtbar": 282672,
+   "beobachtbar": 282758,
    "umzuege": 940,
    "rate_promille": 3.3,
    "sicher": 773,
@@ -129,55 +129,55 @@
    "zuweisungsfehler": 7785
   },
   "1949": {
-   "beobachtbar": 307817,
+   "beobachtbar": 308601,
    "umzuege": 578,
    "rate_promille": 1.9,
    "sicher": 488,
    "wahrscheinlich": 90,
    "nachbarort": 121,
-   "hin_und_zurueck": 7,
-   "zuweisungsfehler": 7106
+   "hin_und_zurueck": 8,
+   "zuweisungsfehler": 7112
   },
   "1950": {
-   "beobachtbar": 306362,
-   "umzuege": 1200,
+   "beobachtbar": 308493,
+   "umzuege": 1199,
    "rate_promille": 3.9,
    "sicher": 1034,
-   "wahrscheinlich": 166,
-   "nachbarort": 310,
+   "wahrscheinlich": 165,
+   "nachbarort": 311,
    "hin_und_zurueck": 0,
-   "zuweisungsfehler": 7715
+   "zuweisungsfehler": 7751
   }
  },
  "perioden": {
   "1939–1945": {
-   "beobachtbar": 1155209,
-   "umzuege": 2063,
+   "beobachtbar": 1163458,
+   "umzuege": 2073,
    "rate_promille": 1.8
   },
   "1946–1950": {
-   "beobachtbar": 1392597,
-   "umzuege": 4040,
+   "beobachtbar": 1396428,
+   "umzuege": 4042,
    "rate_promille": 2.9
   }
  },
  "distanz": {
   "median_km": 31.3,
   "klassen": {
-   "5–20 km": 2324,
-   "20–50 km": 1508,
-   "50–100 km": 1595,
-   "über 100 km": 676
+   "5–20 km": 2329,
+   "20–50 km": 1517,
+   "50–100 km": 1594,
+   "über 100 km": 675
   },
   "ohne_koordinaten": 0
  },
- "kantonswechsel_prozent": 54.9,
+ "kantonswechsel_prozent": 54.8,
  "frauen_prozent": {
   "beobachtbar": 8.0,
   "umzuege": 4.2
  },
  "dr_prof_prozent": {
-  "beobachtbar": 5.4,
+  "beobachtbar": 5.3,
   "umzuege": 9.6
  },
  "stroeme": [
@@ -189,12 +189,12 @@
   [
    "Bern",
    "Zürich",
-   79
+   78
   ],
   [
    "Zürich",
    "Bern",
-   69
+   70
   ],
   [
    "Bern",
@@ -209,12 +209,12 @@
   [
    "Basel",
    "Zürich",
-   58
+   59
   ],
   [
    "Zürich",
    "Küsnacht (ZH)",
-   54
+   55
   ],
   [
    "Zürich",
@@ -224,7 +224,7 @@
   [
    "Zürich",
    "Zollikon",
-   41
+   39
   ],
   [
    "Genève",
@@ -341,12 +341,12 @@
   [
    "ZH",
    "BE",
-   155
+   157
   ],
   [
    "ZH",
    "AG",
-   106
+   104
   ],
   [
    "ZH",
@@ -366,7 +366,7 @@
   [
    "BS",
    "ZH",
-   70
+   71
   ],
   [
    "GE",
@@ -376,17 +376,17 @@
   [
    "AG",
    "ZH",
-   67
+   68
   ],
   [
    "VD",
    "GE",
-   64
+   63
   ],
   [
    "TG",
    "ZH",
-   59
+   58
   ],
   [
    "BS",
@@ -409,13 +409,13 @@
    48
   ],
   [
-   "ZH",
-   "LU",
-   47
-  ],
-  [
    "BE",
    "SO",
+   48
+  ],
+  [
+   "ZH",
+   "LU",
    47
   ],
   [
@@ -445,7 +445,7 @@
   ],
   [
    "Küsnacht (ZH)",
-   44
+   45
   ],
   [
    "Kilchberg (ZH)",
@@ -453,15 +453,15 @@
   ],
   [
    "Luzern",
-   20
-  ],
-  [
-   "Zollikon",
-   17
+   18
   ],
   [
    "Neuchâtel",
    17
+  ],
+  [
+   "Zollikon",
+   16
   ],
   [
    "Uster",
@@ -472,14 +472,6 @@
    15
   ],
   [
-   "Eschenbach (LU)",
-   12
-  ],
-  [
-   "Burgdorf",
-   12
-  ],
-  [
    "Bolligen",
    12
   ],
@@ -488,11 +480,19 @@
    12
   ],
   [
+   "Eschenbach (LU)",
+   12
+  ],
+  [
+   "Burgdorf",
+   12
+  ],
+  [
    "Lugano",
    11
   ],
   [
-   "Meilen",
+   "Bümpliz",
    10
   ],
   [
@@ -504,30 +504,30 @@
    9
   ],
   [
-   "Bümpliz",
+   "Meilen",
    9
   ],
   [
-   "Kloten",
-   9
+   "Hergiswil (NW)",
+   8
   ],
   [
-   "Wangen (ZH)",
+   "Collonge-Bellerive",
    8
   ]
  ],
  "verlust": [
   [
    "Zürich",
-   -207
+   -204
   ],
   [
    "Bern",
-   -125
+   -124
   ],
   [
    "Basel",
-   -66
+   -67
   ],
   [
    "Davos",
@@ -539,11 +539,11 @@
   ],
   [
    "Bellinzona",
-   -13
+   -14
   ],
   [
    "St. Gallen",
-   -12
+   -11
   ],
   [
    "Winterthur",
@@ -554,7 +554,7 @@
    -10
   ],
   [
-   "Zofingen",
+   "Kriens",
    -8
   ],
   [
@@ -562,15 +562,11 @@
    -8
   ],
   [
-   "Kriens",
+   "Zofingen",
    -8
   ],
   [
-   "Sumiswald",
-   -7
-  ],
-  [
-   "Olten",
+   "Amriswil",
    -7
   ],
   [
@@ -578,23 +574,27 @@
    -7
   ],
   [
+   "Wolhusen",
+   -7
+  ],
+  [
    "Malters",
    -7
   ],
   [
-   "Amriswil",
+   "Olten",
    -7
   ],
   [
-   "Wolhusen",
+   "Sumiswald",
+   -7
+  ],
+  [
+   "Schlieren",
    -6
   ],
   [
    "Thônex",
-   -6
-  ],
-  [
-   "Le Locle",
    -6
   ]
  ],

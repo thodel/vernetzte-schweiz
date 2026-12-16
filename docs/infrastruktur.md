@@ -14,7 +14,8 @@ python scripts/infrastruktur.py site    # site/data/infrastruktur.json.gz (läuf
 Die Telefonbücher beginnen **1880** (Zürich, 99 Einträge) und decken die ganze Schweiz erst ab
 **1911** (gesamtschweizerische Bände 1, 2a–2c, 3). Dazwischen liegen Regionalbücher vor, je Jahr ein bis
 sieben Netze (Basel, Bern, St. Gallen, Zürich, Genève, Lausanne, Chur, Bellinzona …); 1891 fehlt
-ganz, 1907 liegt nur ein Netz vor. Ein Ort, der erst 1911 erscheint, kann früher ein Telefon gehabt
+ganz, 1907 liegt nur ein Netz vor. Seit dem 16.12.2026 (Quelle am Stand def4e74) sind die Zürcher Bücher 1899–1904 und
+1906 dabei, die vorher fehlten; 1900 steigt die Zahl der Gemeinden mit Telefon darum von 1'322 auf 1'685. Ein Ort, der erst 1911 erscheint, kann früher ein Telefon gehabt
 haben, wenn sein Regionalbuch fehlt (vor allem Waadt und Wallis). Auch in den gesamtschweizerischen Bänden ist nicht jeder
 Band ganz gelesen (einen eigenen Band 2c gibt es 1913 und 1914
 nicht, das Tessin steht dann in Band 2b),
@@ -30,7 +31,7 @@ Daraus folgen zwei Regeln für alles, was über die Jahre verglichen wird:
   (1, 2a, 2b, 3).
 
 Die Seite zeigt den Bestand selbst («Was die Bücher abdecken»): Einträge und Gemeinden je Jahrgang
-und die Gemeinden bisher (1890: 220, 1900: 1'322, 1910: 2'196, 1914: 2'786).
+und die Gemeinden bisher (1890: 225, 1900: 1'685, 1910: 2'215, 1914: 2'789).
 
 ## 1. Telefonnetz
 
@@ -54,8 +55,8 @@ taugt dafür nicht: «Weitnauer, Cigarrenhandlung» ist eine Person mit Geschäf
 **Gemeinden.** Erstes Jahr, in dem eine Gemeinde in einem Telefonbuch steht, Einträge 1914 und
 öffentliche Sprechstellen (`CALL_OFFICE`: «Gemeindestation», «Gemeindesprechstation», «Station
 communale», «Station publique», «Stazione pubblica», «Stazione consortile»). Von den 3'151 Gemeinden
-am 1.1.1914 (BFS) haben 2'786 bis 1914 mindestens einen Eintrag (88 %), 2'196 schon bis 1910. Eine
-öffentliche Sprechstelle haben bis 1914 1'630 Gemeinden, knapp sechs von zehn mit Telefon. Die Karte färbt
+am 1.1.1914 (BFS) haben 2'789 bis 1914 mindestens einen Eintrag (89 %), 2'215 schon bis 1910. Eine
+öffentliche Sprechstelle haben bis 1914 1'645 Gemeinden, knapp sechs von zehn mit Telefon. Die Karte färbt
 nach Jahrzehnten (1880–1889, 1890–1899, 1900–1910, 1911–1914); die Kantonstabelle nennt den Stand
 1890, 1900, 1910 und 1914.
 
@@ -124,15 +125,15 @@ solcher Eintrag steht; in Klammern der Anteil an den Gemeinden mit Telefon bis d
 
 | Art | bis 1890 | bis 1900 | bis 1910 | bis 1914 |
 |---|---|---|---|---|
-| Öffentliche Sprechstelle | 8 (4 %) | 476 (36 %) | 1'113 (51 %) | 1'630 (59 %) |
-| Gemeindekanzlei | 18 (8 %) | 70 (5 %) | 293 (13 %) | 589 (21 %) |
-| Post- und Telegrafenbüro | 7 (3 %) | 117 (9 %) | 365 (17 %) | 421 (15 %) |
-| Bahnhof, Station | 11 (5 %) | 42 (3 %) | 113 (5 %) | 241 (9 %) |
-| Elektrizitätswerk | 0 | 26 (2 %) | 139 (6 %) | 223 (8 %) |
-| Gaswerk | 7 (3 %) | 15 (1 %) | 52 (2 %) | 88 (3 %) |
-| Wasserversorgung | 7 (3 %) | 16 (1 %) | 43 (2 %) | 70 (3 %) |
-| Bahnhofstrasse in einer Adresse | 15 (7 %) | 38 (3 %) | 91 (4 %) | 113 (4 %) |
-| Gemeinden mit Telefon | 220 | 1'322 | 2'196 | 2'786 |
+| Öffentliche Sprechstelle | 8 (4 %) | 704 (42 %) | 1'147 (52 %) | 1'645 (59 %) |
+| Gemeindekanzlei | 18 (8 %) | 119 (7 %) | 307 (14 %) | 600 (22 %) |
+| Post- und Telegrafenbüro | 7 (3 %) | 161 (10 %) | 386 (17 %) | 440 (16 %) |
+| Bahnhof, Station | 12 (5 %) | 53 (3 %) | 120 (5 %) | 246 (9 %) |
+| Elektrizitätswerk | 0 | 42 (2 %) | 144 (7 %) | 227 (8 %) |
+| Gaswerk | 8 (4 %) | 23 (1 %) | 53 (2 %) | 89 (3 %) |
+| Wasserversorgung | 7 (3 %) | 26 (2 %) | 45 (2 %) | 72 (3 %) |
+| Bahnhofstrasse in einer Adresse | 16 (7 %) | 53 (3 %) | 93 (4 %) | 115 (4 %) |
+| Gemeinden mit Telefon | 225 | 1'685 | 2'215 | 2'789 |
 
 - Werke (`WORKS`): nach dem Namen eines Betriebs oder Amts, nicht nach dem Beruf einer Person. Ein
   «Gas-, Wasser- u. Elektrizitätswerk» zählt dreifach; «Mineralwasser- und Colonialwarenhandlung»
