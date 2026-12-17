@@ -16,9 +16,11 @@ Kanten (Belege, dass zwei Einträge dieselbe Einheit meinen):
   und `wahrscheinlich`. `möglich` bleibt ein Paar und bündelt nicht.
 - **Paare der Stadt** (`data/norm/ab_pairs.csv`, sources.toml: `pairs`): dieselbe Person in Bänden, die weiter als fünf
   Jahre auseinanderliegen (Baden 1900 und 1910), im Repo der Stadt bestimmt und durchgesehen.
+- **Geprüfte Personen** (`data/norm/ab_authority.csv`, «bestätigt»): Einträge derselben Gemeinde, die am HLS-Artikel als
+  dieselbe Person bestätigt sind. Sie gehen allen anderen vor, auch über verschiedene Allianznamen und Schreibweisen hinweg.
 
 Die Kanten werden nach Stärke und Zahl der Belege verarbeitet. Zwei Bündel werden nur vereinigt, wenn nichts
-widerspricht (`conflict`): zwei unvereinbare Vornamen, verschiedene Allianznamen, Witwe und
+widerspricht (`conflict`): zwei am HLS-Artikel geprüfte verschiedene Personen, zwei unvereinbare Vornamen, verschiedene Allianznamen, Witwe und
 Nicht-Witwe, oder zwei gleichzeitige Einträge, die nicht dieselbe Einheit sein können
 (Vater und Sohn im selben Jahrgang; zwei Zeilen derselben Einwohnerliste, `two_lines`). So verkettet «J.» nicht Johann und Jakob.
 
@@ -51,6 +53,7 @@ from parse_ptt import FIRM  # noqa: E402
 
 PHONE_GAP = 3        # gleiche Nummer allein verbindet nur über so viele Jahre
 PAIR_SCORE = {"sicher": 8, "wahrscheinlich": 5}  # Paare der Stadt, gewichtet wie die Paare aus M2
+PERSON_SCORE = 10   # am HLS-Artikel bestätigt: dieselbe Person, vor allen anderen Kanten
 MAX_GAP = 5          # Jahre zwischen zwei direkt verbundenen Einträgen
 # Bindewörter fallen weg; Rechtsformen bleiben, vereinheitlicht: «Preiswerk Söhne» und
 # «Preiswerk & Co.» sind zwei Firmen
@@ -66,6 +69,8 @@ FIRM_FORM = {
 SUCCESSOR = re.compile(r"\b(Söhne|Sohn|Soehne|Erben|Nachf|Nachfolger|Fils|Successeurs?|Succ)\b", re.I)
 # Witwe, auch angehängt («MmeVve»)
 WIDOW_ANY = re.compile(r"(Wwe|Witwe|Wittwe|Vve|Veuve)\b|\b(Wb|Ved)\b")
+# Frau, Fräulein; gesucht wird nur im Namenteil der Zeile (`woman`)
+WOMAN = re.compile(r"\b(Frau|Frl|Frln|Fräul|Fräulein|Mme|Mlle|Madame|dame|Wwe|Witwe|Wittwe|Vve|veuve)\b")
 # «Derselbe (Wohnung)»: zweite Nummer des vorangehenden Eintrags
 DERSELBE = re.compile(r"^(Derselbe|Dieselbe|Dasselbe|Le même|La même|Idem)\b", re.I)
 ENTITY_FIELDS = ["record_id", "entity_id", "source", "year", "municipality"]
@@ -99,6 +104,11 @@ def street(raw: str) -> str:
 def line_key(*parts: str) -> str:
     """Name und Namenzusatz der Zeile, ohne Satzzeichen («Orelli, Frau Prof.»)."""
     return " ".join(nkey(w) for p in parts for w in re.findall(r"[A-Za-zÀ-ÿ]+", p or "") if nkey(w))
+
+
+def woman(text: str) -> bool:
+    """Steht im Namenteil der Adressbuchzeile «Frau», «Frl.», «dame»? «(Frau: Trödlerin.)» hinter dem Mann zählt nicht."""
+    return bool(WOMAN.search(",".join(re.sub(r"\([^)]*\)?", "", text).split(",")[:2])))
 
 
 # ── Einträge vorbereiten ─────────────────────────────────────────────────
@@ -143,11 +153,22 @@ def ptt_records(cfg: dict) -> Iterator[dict]:
             "name": (r["name1"] + (", " + r["name2"] if r["name2"] else "")).strip(),
             "surname": r["surname"] or r["name1"], "forename": r["forename"] or r["name2"],
             "occupation": r["occupation"] or r["supplement"],
-            "address": r["street"], "same_as": r.get("_same_as", ""), "kind": "",
+            "address": r["street"], "same_as": r.get("_same_as", ""), "kind": "", "person": "", "woman": False,
         }
 
 
+def checked_persons() -> dict[str, str]:
+    """Eintrag → HLS-Nummer der Person, für die am HLS-Artikel geprüften Normdaten der Städte. Trägt ein Eintrag zwei
+    Personen (Vater und Sohn als Inhaber), ist er als Anker unbrauchbar und fehlt."""
+    out = defaultdict(set)
+    for a in open_csv(NORM / "ab_authority.csv"):
+        if a["hls_id"] and a["hls_check"].startswith("bestätigt"):
+            out[a["id"]].add(a["hls_id"])
+    return {k: min(v) for k, v in out.items() if len(v) == 1}
+
+
 def ab_records(cfg: dict) -> Iterator[dict]:
+    person = checked_persons()
     labels = {c["id"]: c["label"] for c in cfg["city"]}
     for r in iter_csv(NORM / "ab_entries"):
         firm = r["entry_type"] == "firma" or bool(FIRM.search(f"{r['surname']} {r['forename']}"))
@@ -161,10 +182,10 @@ def ab_records(cfg: dict) -> Iterator[dict]:
             "widow": bool(WIDOW.search(r["text"])), "st": street(r["street"]), "line": "", "full": "", "succ": bool(SUCCESSOR.search(r["text"])), "no": num(house(r["building_no"])),
             **dict(zip(("sys", "bld"), numbering(r.get("municipality") or labels[r["city"]], r["volume"], house(r["building_no"])))),
             "occ": frozenset(stems(r["occupation"])), "phone": "", "fnk": firm_name_key(r["surname"]) if firm else "",
-            "slot": ("ab", r["volume"]), "kind": r["kind"],
+            "slot": ("ab", r["volume"]), "kind": r["kind"], "person": person.get(r["id"], ""),
             "name": r["text"][:120], "surname": r["surname"], "forename": r["forename"],
             "occupation": r["occupation"], "address": " ".join(x for x in (r["street"], r["building_no"]) if x),
-            "same_as": "",
+            "same_as": "", "woman": woman(r["text"]),
         }
 
 
@@ -189,18 +210,21 @@ def streets_differ(a: dict, b: dict) -> bool:
 
 
 def two_lines(a: dict, b: dict) -> bool:
-    """Zwei Zeilen der Einwohnerliste desselben Bandes, die zwei Personen meinen. Die Liste nennt jede Person einmal;
-    zwei Zeilen mit passendem Vornamen sind Namensvettern, ausser Strasse (und Haus oder Beruf) stimmen überein oder
-    der Allianzname mit Strasse oder Beruf (Geschäft und Wohnung)."""
+    """Zwei Zeilen der Einwohnerliste desselben Bandes, die zwei Personen meinen. Die Liste nennt jede Person einmal; zwei
+    Zeilen mit passendem Vornamen sind Vater und Sohn, Geschwister, Mann und Frau oder Namensvettern. Dieselbe Person
+    (Geschäft und Wohnung, doppelt gesetzte Zeile) sind sie nur bei gleichem Allianznamen und gleicher Strasse oder gleichem
+    Beruf, oder wenn im selben Haus oder in derselben Strasse Vornamen und Beruf nicht auseinandergehen."""
     if a["slot"] != b["slot"] or not a.get("kind") == b.get("kind") == "einwohner":
         return False
     occ = bool(a["occ"] & b["occ"])
     street = bool(a["st"] and b["st"]) and not streets_differ(a, b)
-    if a["ak"] and a["ak"] == b["ak"] and (street or occ):
-        return False
-    if not street:
-        return True
-    return not same_house_no(a, b) and bool(a["occ"] and b["occ"]) and not occ
+    if a["ak"] and a["ak"] == b["ak"]:
+        return a.get("woman") != b.get("woman") or not (street or occ)  # «-Blank, G.» und «-Blank, Frau, Hebamme»
+    if not street or bool(a["ak"]) != bool(b["ak"]):
+        return True  # «Emil, Kommis» und «-Schöttli Emil, Cementarb.» im selben Haus
+    if a["fn"] and b["fn"] and (len(a["fn"]) != len(b["fn"]) or not in_order(a["fn"], b["fn"])):
+        return True  # «Jakob, Tapezierer» und «Joh. Jakob, Schriftsetzer»
+    return not occ and (bool(a["occ"] and b["occ"]) or a.get("woman") != b.get("woman"))
 
 
 def edge(a: dict, b: dict) -> tuple[int, list[str]] | None:
@@ -326,7 +350,8 @@ class Clusters:
         self.info = {}
         for i, r in enumerate(recs):
             self.info[i] = {"widow": r["widow"], "succ": r["succ"], "aks": {r["ak"]} - {""},
-                            "fns": {r["fn"]} - {()}, "slots": {r["slot"]: [r]}}
+                            "fns": {r["fn"]} - {()}, "slots": {r["slot"]: [r]},
+                            "person": r.get("person", "")}
 
     def find(self, i: int) -> int:
         while self.parent[i] != i:
@@ -334,18 +359,24 @@ class Clusters:
             i = self.parent[i]
         return i
 
-    def conflict(self, ra: int, rb: int) -> str:
+    def conflict(self, ra: int, rb: int, checked: bool = False) -> str:
+        """`checked`: am HLS-Artikel bestätigt. Dann zählen Allianzname (zweite Ehe, Schreibweise) und zwei Adressen im
+        selben Band (Geschäft und Wohnung) nicht als Widerspruch."""
         A, B = self.info[ra], self.info[rb]
+        if A["person"] and B["person"] and A["person"] != B["person"]:
+            return "person"
         if A["widow"] != B["widow"]:
             return "witwe"
         if A["succ"] != B["succ"]:
             return "nachfolger"
-        if A["aks"] and B["aks"] and not A["aks"] & B["aks"]:
+        if not checked and A["aks"] and B["aks"] and not A["aks"] & B["aks"]:
             return "allianzname"
         for x in A["fns"]:
             for y in B["fns"]:
                 if _contradicts(x, y):
                     return "vorname"
+        if checked:
+            return ""
         small, big = (A, B) if len(A["slots"]) <= len(B["slots"]) else (B, A)
         for slot, ys in small["slots"].items():
             for x in big["slots"].get(slot, ()):
@@ -354,11 +385,11 @@ class Clusters:
                         return "gleichzeitig"
         return ""
 
-    def union(self, i: int, j: int) -> str:
+    def union(self, i: int, j: int, checked: bool = False) -> str:
         ri, rj = self.find(i), self.find(j)
         if ri == rj:
             return "schon"
-        why = self.conflict(ri, rj)
+        why = self.conflict(ri, rj, checked)
         if why:
             return why
         if len(self.members[ri]) < len(self.members[rj]):
@@ -366,6 +397,7 @@ class Clusters:
         self.parent[rj] = ri
         self.members[ri] += self.members.pop(rj)
         A, B = self.info[ri], self.info.pop(rj)
+        A["person"] = A["person"] or B["person"]
         A["widow"] |= B["widow"]
         A["succ"] |= B["succ"]
         A["aks"] |= B["aks"]
@@ -454,11 +486,12 @@ def summarise(eid: str, rs: list[dict]) -> dict:
 # nur, solange seine Gruppe gebündelt wird; 4 Millionen Dicts passten nicht mehr in 24 GB (12.12.2026).
 FIELDS = ("id", "source", "year", "muni", "bfs", "canton", "sk", "firm", "fn", "ak", "widow", "st", "no", "bld", "sys",
           "line", "full", "succ", "occ", "phone", "fnk", "slot", "name", "surname", "forename", "occupation", "address",
-          "same_as", "kind")
+          "same_as", "kind", "person", "woman")
 ID, SOURCE, YEAR, MUNI, SK, FIRM_, SAME_AS = (FIELDS.index(f) for f in
                                               ("id", "source", "year", "muni", "sk", "firm", "same_as"))
+COL = {f: k for k, f in enumerate(FIELDS)}
 UNIQUE = {"id", "line", "full", "same_as"}  # fast jeder Wert einmalig, zusammenlegen lohnt nicht
-EDGE_OUTCOMES = ("vereinigt", "witwe", "gleichzeitig", "nachfolger", "allianzname", "schon", "vorname")
+EDGE_OUTCOMES = ("vereinigt", "witwe", "gleichzeitig", "nachfolger", "allianzname", "schon", "vorname", "person")
 
 
 def load_records(cfg: dict) -> list[tuple]:
@@ -497,6 +530,21 @@ def evidence_count(ev: str | list[str]) -> int:
     return ev.count("+") + 1 if isinstance(ev, str) else len(ev)
 
 
+def person_edges(recs: list, get) -> list[tuple[int, int, int, str]]:
+    """Kanten zwischen den Einträgen derselben geprüften Person in derselben Gemeinde: jeder mit dem ersten und mit dem
+    vorangehenden, damit ein Widerspruch (Vorname, Witwe) nur den einen Eintrag abtrennt. `get(r, Feld)` liest ein Feld."""
+    by = defaultdict(list)
+    for i, r in enumerate(recs):
+        if get(r, "person"):
+            by[(get(r, "muni"), get(r, "firm"), get(r, "person"))].append(i)
+    out = []
+    for (_, _, hls), idx in by.items():
+        idx.sort(key=lambda i: get(recs[i], "id"))
+        for k in range(1, len(idx)):
+            out += [(PERSON_SCORE, idx[j], idx[k], f"person:HLS {hls}") for j in sorted({0, k - 1})]
+    return out
+
+
 def cluster_group(blocks: list[list[int]], recs: list[dict], extra: list[tuple[int, int, int, str]],
                   outcome: Counter) -> tuple[list[list[int]], list[tuple]]:
     """Bündelt eine Gruppe von Blöcken für sich → (Bündel, angenommene Kanten). Über die Gruppe hinaus führt keine
@@ -510,7 +558,7 @@ def cluster_group(blocks: list[list[int]], recs: list[dict], extra: list[tuple[i
     cl = Clusters(recs)
     kept = []
     for s, i, j, ev in edges:
-        why = cl.union(i, j)
+        why = cl.union(i, j, s == PERSON_SCORE)
         outcome[why or "vereinigt"] += 1
         if not why:
             kept.append((recs[i]["id"], recs[j]["id"], f"{recs[i]['source']}-{recs[j]['source']}", s,
@@ -543,6 +591,8 @@ def main() -> None:
         j = pos.get(r[SAME_AS])
         if j is not None:
             extra.append((9, j, i, "derselbe"))
+    anchors = person_edges(recs, lambda r, f: r[COL[f]])
+    extra += anchors
     m2, evidence = 0, {}
     for l in iter_csv(LINKS / "ptt_ab"):
         if l["tier"] in ("sicher", "wahrscheinlich") and "firma-person" not in l["evidence"]:
@@ -564,7 +614,7 @@ def main() -> None:
         group_blocks[g].append(b)
     for e in extra:
         group_extra[group_of[block_of[e[1]]]].append(e)
-    del extra, block_of, group_of
+    del extra, block_of, group_of  # `anchors` bleibt, für die Statistik
     print(f"{len(block_list)} Namensblöcke in {len(group_blocks)} Gruppen", flush=True)
 
     outcome, size = Counter(), Counter()
@@ -609,7 +659,7 @@ def main() -> None:
         "with_ptt_and_ab": sum(1 for t in summaries if t[n_ptt] and t[n_ab]),
         "span_10y": sum(1 for t in summaries if t[last] - t[first] >= 10),
         "edges": {k: outcome[k] for k in EDGE_OUTCOMES if outcome[k]}, "m2_edges": m2,
-        "city_pairs": city_pairs,
+        "city_pairs": city_pairs, "person_edges": len(anchors),
         "by_kind": dict(Counter(t[kind] for t in summaries)),
         "largest": max(size),
     }

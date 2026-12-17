@@ -283,7 +283,15 @@ Verknüpfung und Bau laufen durch.
   2 519 Paare 1896–1907 verbunden, 2 793 Einheiten in beiden Bänden statt 480. Einheiten 1 236 925 → 1 234 496, Wanderungen 1 710 → 1 715.
 - ✔ 17.12.2026 **Bern 1902–1912 und 1914, Bern verlinkt** (adressbuecher-bern 96e681b, Stichproben 67–72 von 80): Einträge 4 695 505 → 4 993 166, Einheiten
   1 234 496 → 1 296 696, Wanderungen 1 715 → 1 893; 536 Personen am HLS-Artikel geprüft, 2 020 Einheiten mit Normdaten der Stadt.
-- Verlinkung von Zürich: [Plan](docs/plan_verlinkung.md), noch nicht begonnen.
+- ✔ 17.12.2026 **Zürich verlinkt** (adressbuecher-zuerich b3c7fd4, [Plan](docs/plan_verlinkung.md)): 699 Personen am HLS-Artikel geprüft, 889 Einheiten mit Normdaten der Stadt;
+  Einheiten 1 296 696 → 1 309 190, Wanderungen 1 893 → 1 910. Damit sind alle vier Städte des Plans verlinkt.
+- ✔ 17.12.2026 **Geprüfte Personen als Anker** ([einheiten.md](docs/einheiten.md), Widersprüche): zwei verschiedene geprüfte Personen kommen nie in eine Einheit, Einträge derselben
+  geprüften Person werden zuerst verbunden. Anlass: Franz und Rudolf von Tavel in einer Einheit (adressbuecher-bern e6b86e7).
+- ✔ 17.12.2026 **Zwei Personen im selben Haus** (`two_lines`): zwei Zeilen desselben Bandes mit verschiedenem Beruf, Vornamen oder Allianznamen sind zwei Personen. Einheiten mit
+  zwei Einwohnerzeilen desselben Bandes: Basel 6 694 → 580, Bern 1 592 → 193, Zürich 10 897 → 1 666, Lausanne 370 → 23, Aarau 105 → 25, Baden 17 → 6. Stichprobe 16 von 24 richtig getrennt, 8 fraglich.
+- **Offen: Quartier im Strassenfeld (Bern).** Bei 98 174 Berner Einträgen (15,5 %; 1894–1906 rund 30 %) steht das Quartier vor der Strasse («Breitenr., Wylerstr.»). Es gilt beim
+  Vergleich als andere Strasse und trennt Einträge derselben Person (Beispiel J. H. Graf, 1907). Beheben in `street()` oder schon im Repo der Stadt, danach Telefonbuch-Paare und Einheiten neu.
+- Stand und Prüfungen je Adressbuch-Band: [docs/stand_baende.md](docs/stand_baende.md).
 - offen: Umzüge 1915–1937 warten auf die
   Neulesung der Telefonbücher.
 - offen: Bern 1860 (Fraktur, nicht ganz gelesen).

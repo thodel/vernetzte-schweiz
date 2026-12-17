@@ -28,6 +28,7 @@
   "kind_berufe": "Trade register",
   "kind_bewohner": "Residents by building",
   "kind_behoerden": "Office-holders",
+  "kind_eigentuemer": "House owners",
   "phone_h": "Telephone directories up to 1914",
   "phone_p": "Entries per canton and year, by the resolved place of each entry. Up to 1910, directories newly processed entry by entry (batch A); 1911–1914, the nationwide volumes (batch B). «–»: place not resolved.",
   "phone_network": "Canton",

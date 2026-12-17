@@ -157,7 +157,7 @@ files = [
 id = "bern"
 label = "Bern"
 repo = "thodel/adressbuecher-bern"
-commit = "96e681bdfca89056e15ccb92c9a824a0d942f0af"
+commit = "e6b86e748941a07ffd7f14473ea796a19ba6ad1e"
 site = "https://thodel.github.io/adressbuecher-bern/"
 authority = "data/csv/10_authority_links.csv"
 # Eine Datei je Band seit 3d4382e. 1883–84, 1900 gelesen mit qwen3.8 (Stichprobe 83–84 % voll korrekt);
@@ -276,7 +276,7 @@ files = [
 id = "zuerich"
 label = "Zürich"
 repo = "thodel/adressbuecher-zuerich"
-commit = "f0d7006a3391cb4bc04d24d05501ed98f82ada27"
+commit = "b3c7fd46d354f6bf7abadcbe12d140a79a13ef06"
 site = "https://thodel.github.io/adressbuecher-zuerich/"
 authority = "data/csv/10_authority_links.csv"
 # Gelesen mit qwen3.8 (ohne Nachkorrektur; Stichprobe der Verknüpfung in data/review/m5_zuerich.csv).
@@ -302,6 +302,7 @@ authority = "data/csv/10_authority_links.csv"
 # Seit c2eabb4 je Band eine Datei (zusammen über 100 MB); 1900 hat kein Berufsregister.
 # Schema wie Aarau, dazu Spalte `district` (Kreis 1900/1914, alte Gemeinde 1867–1885, Grosse/Kleine Stadt 1859);
 # seit 3c1a6a7 ist 1914 in 12 015 Einträgen die gedruckte Hausnummer statt des Kreises in `building_no`.
+# Seit b3c7fd4 die am HLS-Artikel geprüften Normdaten (adressbuecher-zuerich data/csv/32_hls_check.csv).
 files = [
   { path = "data/csv/04_entries_1867.csv", kind = "einwohner" },
   { path = "data/csv/04_entries_1875.csv", kind = "einwohner" },

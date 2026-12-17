@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
-from cluster import MAX_GAP, PAIR_SCORE, Clusters, block_edges, cluster_group, distinct, edge, firm_name_key, line_key, street  # noqa: E402
+from cluster import MAX_GAP, PAIR_SCORE, PERSON_SCORE, Clusters, block_edges, cluster_group, distinct, edge, firm_name_key, line_key, person_edges, street, woman  # noqa: E402
 from link_ptt_ab import forename_tokens  # noqa: E402
 
 
@@ -106,6 +106,27 @@ class ConflictTest(unittest.TestCase):
         self.assertEqual(cl.union(0, 1), "")
         self.assertEqual(cl.union(1, 2), "vorname")
 
+    def test_two_checked_persons(self):
+        # Franz und Rudolf von Tavel, Brüder im selben Haus; «R.» im Telefonbuch passt zu beiden
+        recs = [{**rec("a", 1893, "R. Franz", st="Schosshaldenstr.", no="22"), "person": "029071"},
+                {**rec("b", 1893, "Rud.", st="Schosshaldenstr.", no="22"), "person": "012345"},
+                rec("c", 1898, "R.", st="Schosshaldenstr.", no="22")]
+        cl = Clusters(recs)
+        self.assertEqual(cl.union(0, 2), "")
+        self.assertEqual(cl.union(1, 2), "person")
+
+    def test_checked_person_first(self):
+        # Franz heisst in den Bänden -Haartman und -Ouchtomsky, Rudolf -Stettler; «Rud. (-Stettler)» gehört zu Rudolf
+        def p(id_, year, fn, ak, hls, no="22"):
+            return {**line(id_, fn, "Schosshaldenstr.", no, ak=ak, year=year), "person": hls, "muni": "Bern"}
+        recs = [p("a1", 1893, "R. Franz", "", "029071"), p("a2", 1903, "Franz", "vhaartman", "029071"),
+                p("a3", 1904, "Franz", "ouchtomski", "029071", "1"), p("b1", 1893, "Rud.", "", "012345"),
+                p("b2", 1903, "Rud.", "stetler", "012345"), p("c", 1900, "Rud.", "stetler", "")]
+        extra = person_edges(recs, lambda r, f: r[f]) + [(8, 5, 0, "m2:sicher"), (8, 5, 3, "m2:sicher")]
+        self.assertEqual({e[0] for e in extra}, {PERSON_SCORE, 8})
+        found, _ = cluster_group([list(range(6))], recs, extra, Counter())
+        self.assertEqual(sorted(sorted(g) for g in found), [[0, 1, 2], [3, 4, 5]])
+
     def test_two_concurrent_subscribers(self):
         # Vater und Sohn «J.» mit eigener Nummer und Adresse in derselben Ausgabe
         a = rec("a", 1905, "J.", "12", "Kohlenberg", "11")
@@ -135,6 +156,29 @@ class TwoLinesTest(unittest.TestCase):
         a = line("a", "Gustav", "Bahnhofstrasse", "831", ("samen",), "ernst")
         self.assertFalse(distinct(a, line("b", "Gustav", "Zollikon", "", ("samen",), "ernst")))  # Geschäft und Wohnung
         self.assertIsNotNone(edge(line("a", "Leopold", "Halde", occ=("schne",)), line("b", "Leopold", "Mittlere Halde", occ=("schne",))))
+
+    def test_two_persons_in_one_house(self):
+        # Aarau 1899, Basel 1908, Bern 1912, Basel 1880: Nachbarzeilen derselben Adresse
+        def pair(x, y):
+            return line("a", *x[:1], "Rain", "880", *x[1:]), {**line("b", *y[:1], "Rain", "880", *y[1:])}
+        for x, y in ((("Jakob", ("tapez",)), ("Joh. Jakob", ("schri",))),
+                     (("Emil", ("commi",)), ("Emil", ("cemen",), "schoettli")),
+                     (("Ulr.", ("lehre",)), ("Ulr.", ("chauf",))),
+                     (("Jules", ("cafet",)), ("Jules", ("cafet",), "ramp"))):
+            a, b = pair(x, y)
+            self.assertIsNone(edge(a, b))
+            self.assertTrue(distinct(a, b))
+        a, b = pair(("Ernst", ("agent",), "madoerin"), ("", ("hebam",), "madoerin"))
+        self.assertFalse(distinct(a, b))
+        self.assertTrue(distinct(a, {**b, "woman": True}))  # «-Madörin Frau, Hebamme»
+        # dieselbe Zeile doppelt, oder ein Eintrag ohne Beruf
+        self.assertIsNotNone(edge(*pair(("Konr.", ("magaz",)), ("Konrad", ("magaz",)))))
+        self.assertIsNotNone(edge(*pair(("Konr.", ("magaz",)), ("Konrad",))))
+
+    def test_woman_in_name_part(self):
+        self.assertTrue(woman("— -Madörin Frau, Hebamme, 14 Barfüsserg."))
+        self.assertTrue(woman("— Martha, Frl., Lehrerin, Luisenstrasse 20"))
+        self.assertFalse(woman("— Schreiber Leop., 16 Ochsenz. (Frau: Trödlerin.)"))
 
     def test_other_list_without_number(self):
         a = line("a", "Franz Joseph")

@@ -1,7 +1,7 @@
 # Plan: Bern, Zürich, Lausanne und Baden verlinken
 
 Stand 16.12.2026, gemessen an VS 182b2c5 (Bern noch ohne 1899) und an `web/normdaten.csv` der vier Stadt-Repos.
-Umgesetzt sind Baden, Lausanne (16.12.2026) und Bern (17.12.2026, alle unten); Zürich ist noch offen. Grundlage ist der [Prüfbericht](normdaten_audit.md) vom 14.11.2026.
+Umgesetzt sind alle vier: Baden, Lausanne (16.12.2026), Bern und Zürich (17.12.2026, alle unten). Grundlage ist der [Prüfbericht](normdaten_audit.md) vom 14.11.2026.
 
 ## Ausgangslage
 
@@ -109,13 +109,23 @@ Nach jeder Stadt eine Kette in VS, nicht vier auf einmal.
 - **Wanderungen:** insgesamt 1 715 statt 1 710.
 - **Offen:** die weiteren Bände auf Scriptorium (V4 oben); Rechte und Aufbau sind noch zu prüfen.
 
-## Stand Bern (17.12.2026, adressbuecher-bern 96e681b)
+## Stand Bern (17.12.2026, adressbuecher-bern e6b86e7)
 
 - **V2, V3:** 725 Personen am HLS-Artikel gelesen, bei denen Ehefrau (Allianzname) oder Beruf und voller Vorname passen. 536 Personen stehen
-  in den Bänden: 7 635 Einträge bestätigt, 350 plausibel; 1 293 Einträge sind als Verwechslung ausgeschlossen. In VS tragen 2 020 Einheiten diese
-  Normdaten. Urteile vom Modell; Gegenprobe von 40 Zuordnungen am Artikel: 39 stimmig, 1 nur plausibel. Nicht am Seitenbild geprüft.
+  in den Bänden: 7 651 Einträge bestätigt, 350 plausibel; 1 293 Einträge sind als Verwechslung ausgeschlossen. In VS tragen 738 Einheiten diese
+  Normdaten (2 020, bevor geprüfte Personen als Anker dienten: eine Person steht seither meist in einer Einheit). Urteile vom Modell; Gegenprobe von 40 Zuordnungen am Artikel: 39 stimmig, 1 nur plausibel. Nicht am Seitenbild geprüft.
 - **Offen:** 306 Personen, für die nur der Name spricht, und 272 mit Initiale und passendem Beruf sind nicht gelesen. Die Höchstzahl je Person (V1) fehlt weiterhin.
 - **Wanderungen:** insgesamt 1 893 statt 1 715.
+
+## Stand Zürich (17.12.2026, adressbuecher-zuerich b3c7fd4)
+
+- **V2, V3:** 1 494 Personen am HLS-Artikel gelesen, dazu Einträge mit festem Beleg (Ehefrau, voller Vorname und Beruf) nach Regel. Auf der Stadtseite
+  stehen 1 562 Personen an 18 051 Einträgen bis 1945 (1 429 bestätigt, 133 nur plausibel); 6 185 Einträge sind als Verwechslung ausgeschlossen.
+  Nach VS kommen die Bände bis 1914: 699 Personen an 9 226 Einträgen (8 476 bestätigt, 750 plausibel), 889 Einheiten.
+  Urteile vom Modell; Gegenprobe von 40 Zuordnungen am Artikel: 38 stimmig, 2 fraglich. Nicht am Seitenbild geprüft.
+- **V1:** Wer in einem Verzeichnis mehr als dreimal passt, fällt weg; jede Verwechslung ist ausgeschlossen. «Johann Jakob Müller» hängt damit nicht mehr an 582 Einträgen.
+- **Offen:** 23 Einträge, auf die zwei Personen passen, und 9 120 ungeprüfte Kandidaten auf der Stadtseite.
+- **Wanderungen:** insgesamt 1 910 statt 1 893.
 
 **Was die anderen Städte daraus brauchen: Allianznamen zuerst.** In Zeilen mit Strich («— Nathan, Charles E. L.» nach «Brown-Kronmeier») erbte das
 Modell den Allianznamen der Zeile darüber. In Baden waren 467 Einträge betroffen. In Lausanne
@@ -127,4 +137,4 @@ die Zahl sagt nicht, wie viele falsch sind.
 ## Zu entscheiden
 
 - **Schwelle:** Was erscheint in VS? Vorschlag: «bestätigt» und geprüfte «wahrscheinliche»; «möglich» bleibt nur auf der Stadtseite.
-- **Zürich nach 1914:** Vorschlag: mitprüfen, weil es dieselben Personen sind, aber nur auf der Stadtseite zeigen.
+- **Zürich nach 1914:** so umgesetzt (17.12.2026): mitgeprüft, weil es dieselben Personen sind, aber nur auf der Stadtseite gezeigt.

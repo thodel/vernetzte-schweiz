@@ -28,6 +28,7 @@
   "kind_berufe": "Berufsregister",
   "kind_bewohner": "Bewohner nach Gebäude",
   "kind_behoerden": "Amtsträger",
+  "kind_eigentuemer": "Hauseigentümer",
   "phone_h": "Telefonbücher bis 1914",
   "phone_p": "Einträge je Kanton und Jahrgang, nach dem aufgelösten Ort jedes Eintrags. Bis 1910 eintragsweise neu aufbereitete Telefonbücher (Charge A), 1911–1914 die gesamtschweizerischen Bände (Charge B). «–»: Ort nicht aufgelöst.",
   "phone_network": "Kanton",
