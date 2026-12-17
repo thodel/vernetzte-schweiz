@@ -48,7 +48,7 @@ MAX_GAP = 6          # Jahre zwischen letztem Eintrag am alten und erstem am neu
 SEEN_SHARE = 0.5     # alte/neue Gemeinde gilt als «vorliegend», wenn sie so viele Einträge hat wie …
 CHECKED_SCORE = 6    # Punkte für Wege geprüfter Personen: Schwelle der Stufe «stark», nicht ausgezählt
 # Geprüfte Personen, deren Zuordnung in einer Stadt am HLS-Artikel nicht stimmt, bis die Stadt sie berichtigt
-WRONG_CHECK = {"029493"}  # Hans Müller, Brauer in Baden ∞ Hauser; Zürich «Müller-Weber, Joh., Hardmühle» ist ein anderer
+WRONG_CHECK: set[str] = set()  # HLS-Nummern; leer, seit Zürich 1623dec Hans Müller (029493) berichtigt hat
 NEAR_KM = 5          # Nachbarorte: Umzug oder nur andere Ortszuweisung derselben Zeile
 WIDOW = re.compile(r"\b(Wwe|Witwe|Wittwe|Wb|Vve|Veuve|Ved|Frau|Fr\.|Mme|Mlle|Frl|Jgfr)\b", re.I)
 # Firmen, Ämter und Institutionen, die die Zerlegung (M1) als Person führt: «Boéchat, les fils

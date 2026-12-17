@@ -69,7 +69,7 @@ Gesucht sind Paare aus einer Einheit **A** (alter Ort, letztes Jahr *t*) und ein
   - Ein Jahr an zwei Orten gilt nur als Übergang (Werner Krebs, 1897 in Zürich und Bern). Steht jemand länger an
     beiden Orten (Bundesrat Ernst Brenner, Bern und Basel ab 1909), wird ab dort nichts mehr gezählt.
   - Steht schon ein Weg über einen dritten Ort in der Liste, bleibt es bei diesem (Wilhelm Bracher, Zürich, Biel, Bern).
-  - `WRONG_CHECK` nennt Zuordnungen der Städte, die am HLS-Artikel nicht stimmen (Hans Müller, Brauer in Baden).
+  - `WRONG_CHECK` nennt Zuordnungen der Städte, die am HLS-Artikel nicht stimmen. Seit 17.12.2026 leer: Zürich hat Hans Müller (029493, Brauer in Baden) berichtigt (1623dec).
   - Neue Wege haben 6 Punkte, die Schwelle der Stufe, nicht ausgezählt; die Messungen unten gelten für sie nicht.
 - **Eindeutigkeit:** A hat genau einen solchen Nachfolger, und B hat genau einen Vorgänger.
   23 037 Paare fallen hier weg.

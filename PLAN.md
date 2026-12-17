@@ -290,7 +290,9 @@ Verknüpfung und Bau laufen durch.
 - ✔ 17.12.2026 **Rückkehrer zählen bei bestätigten Personen** ([Regel](docs/wanderungen.md#regeln)): 7 Wege von 4 Personen (E. A. Stückelberg, F. von Tavel, W. Krebs, J. Frey),
   Wanderungen 1 914 → 1 921.
 - ✔ 17.12.2026 **Alle Ortswechsel bestätigter Personen**: 44 einfache Wechsel dazu, 14 schon gefundene auf «stark»; Wanderungen 1 921 → 1 965 (stark 385, mittel 1 270, schwach 310).
-  Offen: 33 Wechsel mit mehr als 6 Jahren Lücke; im Zürcher Repo die Zuordnung «Müller-Weber, Joh., Hardmühle» = HLS 029493 berichtigen (hier über `WRONG_CHECK` ausgenommen).
+  Offen: 33 Wechsel mit mehr als 6 Jahren Lücke.
+- ✔ 17.12.2026 **Zürich neu gepinnt** (1623dec): Hans Müller (029493) und drei weitere Verwechslungen berichtigt, 23 Einträge weniger zugeordnet; Einheiten 1 308 813 → 1 308 817,
+  Normdaten der Städte 3 058 → 3 054, Wanderungen unverändert 1 965. `WRONG_CHECK` ist leer.
 - ✔ 17.12.2026 **Geprüfte Personen als Anker** ([einheiten.md](docs/einheiten.md), Widersprüche): zwei verschiedene geprüfte Personen kommen nie in eine Einheit, Einträge derselben
   geprüften Person werden zuerst verbunden. Anlass: Franz und Rudolf von Tavel in einer Einheit (adressbuecher-bern e6b86e7).
 - ✔ 17.12.2026 **Zwei Personen im selben Haus** (`two_lines`): zwei Zeilen desselben Bandes mit verschiedenem Beruf, Vornamen oder Allianznamen sind zwei Personen. Einheiten mit

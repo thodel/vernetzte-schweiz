@@ -119,6 +119,9 @@ Nach jeder Stadt eine Kette in VS, nicht vier auf einmal.
 
 ## Stand Zürich (17.12.2026, adressbuecher-zuerich b3c7fd4)
 
+Nachtrag vom Abend: neu gepinnt auf 1623dec, das vier Verwechslungen berichtigt (Hans Müller, Jakob Huber, Jean Weber, Jakob Heusser). In Vernetzte Schweiz
+fallen 23 Einträge weg. Die Zahlen unten gelten für b3c7fd4.
+
 - **V2, V3:** 1 494 Personen am HLS-Artikel gelesen, dazu Einträge mit festem Beleg (Ehefrau, voller Vorname und Beruf) nach Regel. Auf der Stadtseite
   stehen 1 562 Personen an 18 051 Einträgen bis 1945 (1 429 bestätigt, 133 nur plausibel); 6 185 Einträge sind als Verwechslung ausgeschlossen.
   Nach VS kommen die Bände bis 1914: 699 Personen an 9 226 Einträgen (8 476 bestätigt, 750 plausibel), 889 Einheiten.
