@@ -127,6 +127,15 @@ Nach jeder Stadt eine Kette in VS, nicht vier auf einmal.
 - **Offen:** 23 Einträge, auf die zwei Personen passen, und 9 120 ungeprüfte Kandidaten auf der Stadtseite.
 - **Wanderungen:** insgesamt 1 910 statt 1 893.
 
+## Nachtrag Basel (17.12.2026, adressbuecher-basel 2ba4a92)
+
+- Basel gab bisher nur die Normdaten von 1862 weiter, mit einem Urteil je Person. Jetzt hat jeder Eintrag mit HLS-Nummer ein eigenes Urteil, und 1865–1914 sind dabei:
+  in VS 6 312 belegte Einträge (6 220 bestätigt, 92 plausibel) von 561 Personen. 842 statt 390 Einheiten tragen Normdaten der Stadt, 573 davon bestätigt (vorher 117).
+  Urteile vom Modell, teils per Regel; Gegenprobe von 40 Zuordnungen am Artikel: alle richtig, gezielt gesucht fanden sich danach vier Verwechslungen von Vater und Sohn (berichtigt).
+- **Wanderungen:** insgesamt 1 914 statt 1 910. Neu sind Hermann Stegemann, Leonhard Ragaz, Felix Burckhardt, Julius Landmann und Jean Grellet.
+- **Grenze:** Ernst Alfred Stückelberg (Basel, 1893–1903 Zürich, ab 1904 wieder Basel) fällt weg, weil seine Basler Einträge jetzt in einer Einheit stehen und
+  die Regel Rückkehrer ausschliesst («später am alten Ort»). Bei geprüften Personen liesse sich die Regel lockern.
+
 **Was die anderen Städte daraus brauchen: Allianznamen zuerst.** In Zeilen mit Strich («— Nathan, Charles E. L.» nach «Brown-Kronmeier») erbte das
 Modell den Allianznamen der Zeile darüber. In Baden waren 467 Einträge betroffen. In Lausanne
 ist der Strich am Seitenbild geprüft: «— —» wiederholt den ganzen Doppelnamen, «—» nur den Familiennamen. Von den 863 Strichzeilen mit
