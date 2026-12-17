@@ -157,7 +157,7 @@ files = [
 id = "bern"
 label = "Bern"
 repo = "thodel/adressbuecher-bern"
-commit = "7d0313ee73f499570196226ea756f9a09bab55e3"
+commit = "96e681bdfca89056e15ccb92c9a824a0d942f0af"
 site = "https://thodel.github.io/adressbuecher-bern/"
 authority = "data/csv/10_authority_links.csv"
 # Eine Datei je Band seit 3d4382e. 1883–84, 1900 gelesen mit qwen3.8 (Stichprobe 83–84 % voll korrekt);
@@ -166,7 +166,9 @@ authority = "data/csv/10_authority_links.csv"
 # 1864 seit 69bd7da (63 von 80, nach der tz-Korrektur 67 von 80). Seit 4e11d4d tz-Ligatur und Z-Rubriken der Fraktur-Bände berichtigt. Seit 15.12.2026 die
 # Antiqua-Bände 1881, 1886, 1888, 1891, 1893, 1895, 1897, 1901 und die Supplemente 1893s und 1896s (Stichproben 64–74 von 80),
 # dazu 1883–84 und 1900 mit den Korrekturen aus scripts/antiqua.py dort; 1899 seit 16.12.2026 mit 62 von 80
-# (77 %, unter der Schwelle) auf Entscheid von Tobias, Nachbesserung adressbuecher-bern #4; 1902–1914 folgen.
+# (77 %, unter der Schwelle) auf Entscheid von Tobias, Nachbesserung adressbuecher-bern #4.
+# Seit 16.12.2026, nachts, auch 1902–1912 und 1914 (Stichproben 67–72 von 80; einen Band 1913 gibt es nicht) und die am HLS-Artikel
+# geprüften Normdaten (adressbuecher-bern data/csv/32_hls_check.csv).
 # Die Supplemente sind vollständige Einwohnerverzeichnisse, abgeschlossen im Juni 1894 und im November 1896 (Titelblatt).
 volume_years = { "1893s" = "1894", "1896s" = "1896" }
 files = [
@@ -222,6 +224,30 @@ files = [
   { path = "data/csv/04_berufe_1899.csv",  kind = "berufe" },
   { path = "data/csv/04_entries_1901.csv", kind = "einwohner" },
   { path = "data/csv/04_berufe_1901.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1902.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1902.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1903.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1903.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1904.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1904.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1905.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1905.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1906.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1906.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1907.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1907.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1908.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1908.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1909.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1909.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1910.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1910.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1911.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1911.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1912.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1912.csv",  kind = "berufe" },
+  { path = "data/csv/04_entries_1914.csv", kind = "einwohner" },
+  { path = "data/csv/04_berufe_1914.csv",  kind = "berufe" },
   # Häuser- und Eigentümerverzeichnisse (seit 8c9ee41, adressbuecher-bern #3): ein Eintrag je Eigentümer und Haus
   { path = "data/csv/05_haeuser_1883.csv", kind = "eigentuemer" },
   { path = "data/csv/05_haeuser_1900.csv", kind = "eigentuemer" },

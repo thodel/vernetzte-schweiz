@@ -1,7 +1,7 @@
 """Zuzüge: wer steht in einem Adressbuchband einer Stadt zum ersten Mal, und woher stammt er?
 
 Teil der Wanderungen (docs/wanderungen.md, Abschnitt «Zuzüge mit Heimatort»). Aarau 1867–1899 nennt
-den Heimatort über viele Bände; Zürich 1867–1914 und Bern 1861–1901 haben mehrere Bände, aber keinen Heimatort;
+den Heimatort über viele Bände; Zürich 1867–1914 und Bern 1861–1914 haben mehrere Bände, aber keinen Heimatort;
 Baden und Lausanne haben je zwei Bände ohne Heimatort. Basel 1862 rechnet das Basler Repo selbst; hier wird es nur
 übernommen (`imported`).
 

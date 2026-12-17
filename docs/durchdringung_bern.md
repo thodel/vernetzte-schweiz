@@ -313,20 +313,20 @@ Ab 5000 Einwohnern ohne die Stadt Bern: 13 Einheiten, 2,7 Einträge je 100 Einwo
 | Gruppe | 1885: Buch | Nenner | Quote | 1900: Buch | Nenner | Quote | 1910: Buch | Nenner | Quote |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Einträge im Telefonbuch | 484 | 44 954 | 1,1 % | 2 322 | 64 227 | 3,6 % | 4 304 | 85 651 | 5,0 % |
-| Personen mit Eintrag je Einwohner | 151 | 44 954 | 0,34 % | 1 228 | 64 227 | 1,9 % | 2 269 | 85 651 | 2,6 % |
-| Personen mit Eintrag je Haushalt | 151 | 9 703 | 1,6 % | 1 228 | 13 863 | 8,9 % | 2 269 | 18 488 | 12,3 % |
+| Personen mit Eintrag je Einwohner | 151 | 44 954 | 0,34 % | 1 227 | 64 227 | 1,9 % | 2 268 | 85 651 | 2,6 % |
+| Personen mit Eintrag je Haushalt | 151 | 9 703 | 1,6 % | 1 227 | 13 863 | 8,9 % | 2 268 | 18 488 | 12,3 % |
 | Personen mit Wohnungsanschluss | 4 | 9 703 | 0,04 % | 159 | 13 863 | 1,1 % | 361 | 18 488 | 2,0 % |
 | Firmen | 76 | – | – | 400 | – | – | 768 | – | – |
-| Ämter und Anstalten | 45 | – | – | 347 | – | – | 404 | – | – |
+| Ämter und Anstalten | 45 | – | – | 348 | – | – | 405 | – | – |
 | Frauen | 3 | 24 718 | 0,01 % | 106 | 35 316 | 0,30 % | 265 | 47 099 | 0,56 % |
 | Witwen | 1 | 2 097 | 0,05 % | 35 | 2 721 | 1,3 % | 71 | 3 384 | 2,1 % |
 | Fräulein | 0 | – | – | 15 | – | – | 49 | – | – |
-| Personen und Firmen mit Sektor je Erwerbstätige | 191 | 19 171 | 1,0 % | 1 332 | 26 816 | 5,0 % | 2 467 | 35 250 | 7,0 % |
+| Personen und Firmen mit Sektor je Erwerbstätige | 191 | 19 171 | 1,0 % | 1 332 | 26 816 | 5,0 % | 2 468 | 35 250 | 7,0 % |
 | 1. Sektor | 2 | 368 | 0,54 % | 17 | 514 | 3,3 % | 21 | 676 | 3,1 % |
-| 2. Sektor | 57 | 9 396 | 0,61 % | 435 | 13 143 | 3,3 % | 782 | 17 277 | 4,5 % |
-| 3. Sektor | 132 | 9 407 | 1,4 % | 880 | 13 158 | 6,7 % | 1 664 | 17 297 | 9,6 % |
+| 2. Sektor | 57 | 9 396 | 0,61 % | 435 | 13 143 | 3,3 % | 781 | 17 277 | 4,5 % |
+| 3. Sektor | 132 | 9 407 | 1,4 % | 880 | 13 158 | 6,7 % | 1 666 | 17 297 | 9,6 % |
 | ohne Erwerb (Privatier, Rentier) | 1 | – | – | 22 | – | – | 33 | – | – |
-| Angabe ohne Sektor | 16 | – | – | 91 | – | – | 155 | – | – |
+| Angabe ohne Sektor | 16 | – | – | 90 | – | – | 153 | – | – |
 | keine Angabe (nur Name, «Wohnung») | 19 | – | – | 183 | – | – | 382 | – | – |
 | Ärzte (Angabe nennt «Arzt») | 11 | 84 | 13,1 % | 3 | 103 | 2,9 % | 31 | 116 | 26,7 % |
 | Ärzte (dazu Titel «Dr. med.») | 11 | 84 | 13,1 % | 58 | 103 | 56,2 % | 96 | 116 | 82,8 % |
@@ -340,8 +340,8 @@ Ab 5000 Einwohnern ohne die Stadt Bern: 13 Einheiten, 2,7 Einträge je 100 Einwo
 
 | Gruppe | Adressbuch 1883–84 | Quote | Telefon 1885 | Quote | Telefon je 100 im Adressbuch | Adressbuch 1900 | Quote | Telefon 1900 | Quote | Telefon je 100 im Adressbuch |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Personen je Einwohner | 7 969 | 18,0 % | 151 | 0,34 % | 1,9 | 14 184 | 22,1 % | 1 228 | 1,9 % | 8,7 |
-| Personen je Haushalt | 7 969 | 83,4 % | 151 | 1,6 % | 1,9 | 14 184 | 102,3 % | 1 228 | 8,9 % | 8,7 |
+| Personen je Einwohner | 7 969 | 18,0 % | 151 | 0,34 % | 1,9 | 14 184 | 22,1 % | 1 227 | 1,9 % | 8,7 |
+| Personen je Haushalt | 7 969 | 83,4 % | 151 | 1,6 % | 1,9 | 14 184 | 102,3 % | 1 227 | 8,9 % | 8,7 |
 | Firmen | 151 | – | 76 | – | 50,3 | 262 | – | 400 | – | 152,7 |
 | Frauen | 1 611 | 6,6 % | 3 | 0,01 % | 0,20 | 3 189 | 9,0 % | 106 | 0,30 % | 3,3 |
 | Witwen | 425 | 20,3 % | 1 | 0,05 % | 0,20 | 1 217 | 44,7 % | 35 | 1,3 % | 2,9 |
@@ -355,10 +355,10 @@ Ab 5000 Einwohnern ohne die Stadt Bern: 13 Einheiten, 2,7 Einträge je 100 Einwo
 
 | Gruppe | 1883–84: Personen | mit Telefon 1884–86 | Anteil | 1900: Personen | mit Telefon 1900–01 | Anteil |
 |---|---:|---:|---:|---:|---:|---:|
-| Personen im Einwohnerverzeichnis | 7 750 | 100 | 1,3 % | 14 064 | 986 | 7,0 % |
+| Personen im Einwohnerverzeichnis | 7 750 | 100 | 1,3 % | 14 064 | 987 | 7,0 % |
 | 1. Sektor | 118 | 0 | 0,00 % | 223 | 12 | 5,4 % |
 | 2. Sektor | 2 881 | 23 | 0,80 % | 5 002 | 304 | 6,1 % |
-| 3. Sektor | 3 346 | 58 | 1,7 % | 6 485 | 552 | 8,5 % |
+| 3. Sektor | 3 346 | 58 | 1,7 % | 6 485 | 553 | 8,5 % |
 | ohne Erwerb (Privatier, Rentier) | 363 | 1 | 0,28 % | 858 | 32 | 3,7 % |
 | Angabe ohne Sektor | 208 | 7 | 3,4 % | 323 | 38 | 11,8 % |
 | keine Angabe | 834 | 11 | 1,3 % | 1 173 | 48 | 4,1 % |

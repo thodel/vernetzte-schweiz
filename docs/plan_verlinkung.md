@@ -1,7 +1,7 @@
 # Plan: Bern, Zürich, Lausanne und Baden verlinken
 
 Stand 16.12.2026, gemessen an VS 182b2c5 (Bern noch ohne 1899) und an `web/normdaten.csv` der vier Stadt-Repos.
-Umgesetzt sind Baden und Lausanne (16.12.2026, unten); Bern und Zürich sind noch offen. Grundlage ist der [Prüfbericht](normdaten_audit.md) vom 14.11.2026.
+Umgesetzt sind Baden, Lausanne (16.12.2026) und Bern (17.12.2026, alle unten); Zürich ist noch offen. Grundlage ist der [Prüfbericht](normdaten_audit.md) vom 14.11.2026.
 
 ## Ausgangslage
 
@@ -108,6 +108,14 @@ Nach jeder Stadt eine Kette in VS, nicht vier auf einmal.
   ähnlicher Allianzname mit Beruf oder Strasse, gleicher Beruf (ohne Massenberufe) oder gleiches Haus.
 - **Wanderungen:** insgesamt 1 715 statt 1 710.
 - **Offen:** die weiteren Bände auf Scriptorium (V4 oben); Rechte und Aufbau sind noch zu prüfen.
+
+## Stand Bern (17.12.2026, adressbuecher-bern 96e681b)
+
+- **V2, V3:** 725 Personen am HLS-Artikel gelesen, bei denen Ehefrau (Allianzname) oder Beruf und voller Vorname passen. 536 Personen stehen
+  in den Bänden: 7 635 Einträge bestätigt, 350 plausibel; 1 293 Einträge sind als Verwechslung ausgeschlossen. In VS tragen 2 020 Einheiten diese
+  Normdaten. Urteile vom Modell; Gegenprobe von 40 Zuordnungen am Artikel: 39 stimmig, 1 nur plausibel. Nicht am Seitenbild geprüft.
+- **Offen:** 306 Personen, für die nur der Name spricht, und 272 mit Initiale und passendem Beruf sind nicht gelesen. Die Höchstzahl je Person (V1) fehlt weiterhin.
+- **Wanderungen:** insgesamt 1 893 statt 1 715.
 
 **Was die anderen Städte daraus brauchen: Allianznamen zuerst.** In Zeilen mit Strich («— Nathan, Charles E. L.» nach «Brown-Kronmeier») erbte das
 Modell den Allianznamen der Zeile darüber. In Baden waren 467 Einträge betroffen. In Lausanne

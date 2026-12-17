@@ -19,11 +19,11 @@ jahr,gruppe,zaehler,nenner,nenner_art,nenner_herleitung,quote_prozent,bemerkung
 1885,Ärzte (dazu Titel «Dr. med.»),11,84,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",13.1,
 1900,Einträge im Telefonbuch,2322,64227,direkt,Volkszählung 1900,3.6,alle Zeilen der Stadt im Band
 1900,verschiedene Rufnummern,1785,64227,direkt,Volkszählung 1900,2.8,1885 nennt das Buch keine Nummern
-1900,Personen mit Eintrag je Einwohner,1228,64227,direkt,Volkszählung 1900,1.9,jede Person einmal (Geschäft und Wohnung zusammen)
-1900,Personen mit Eintrag je Haushalt,1228,13863,geschätzt,Bevölkerung 1900 durch die Haushaltsgrösse von 1888 (4.63 Personen),8.9,Obergrenze für den Anteil der Haushalte mit Telefon
+1900,Personen mit Eintrag je Einwohner,1227,64227,direkt,Volkszählung 1900,1.9,jede Person einmal (Geschäft und Wohnung zusammen)
+1900,Personen mit Eintrag je Haushalt,1227,13863,geschätzt,Bevölkerung 1900 durch die Haushaltsgrösse von 1888 (4.63 Personen),8.9,Obergrenze für den Anteil der Haushalte mit Telefon
 1900,Personen mit Wohnungsanschluss,159,13863,geschätzt,Bevölkerung 1900 durch die Haushaltsgrösse von 1888 (4.63 Personen),1.1,"Eintrag nennt «Wohnung», «Privat», «domicile»"
 1900,Firmen,400,,,,,"Personenfirmen (&, Cie., Gebr.), Gesellschaften, Betriebe mit eigenem Namen"
-1900,Ämter und Anstalten,347,,,,,"Bund, Kanton, Stadt, Schulen, Spitäler, Gesandtschaften"
+1900,Ämter und Anstalten,348,,,,,"Bund, Kanton, Stadt, Schulen, Spitäler, Gesandtschaften"
 1900,Frauen,106,35316,geschätzt,"Bevölkerung mal Frauenanteil, zwischen 1856 und 1930 interpoliert",0.3,"erkannt an Stand, Vorname oder Berufsform: Untergrenze"
 1900,Witwen,35,2721,geschätzt,"Bevölkerung mal Anteil der Verwitweten, zwischen 1856 und 1910 interpoliert mal Frauenanteil der Verwitweten 1846",1.3,
 1900,Fräulein,15,,,,,
@@ -32,27 +32,27 @@ jahr,gruppe,zaehler,nenner,nenner_art,nenner_herleitung,quote_prozent,bemerkung
 1900,2. Sektor,435,13143,geschätzt,geschätzte Erwerbstätige mal Anteil des 2. Sektors 1910,3.3,Personen und Firmen
 1900,3. Sektor,880,13158,geschätzt,geschätzte Erwerbstätige mal Anteil des 3. Sektors 1910,6.7,"Personen und Firmen, ohne Ämter"
 1900,"ohne Erwerb (Privatier, Rentier)",22,,,,,
-1900,Angabe ohne Sektor,91,,,,,
+1900,Angabe ohne Sektor,90,,,,,
 1900,"keine Angabe (nur Name, «Wohnung»)",183,,,,,
 1900,Ärzte (Angabe nennt «Arzt»),3,103,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",2.9,ohne Zahn- und Tierärzte
 1900,Ärzte (dazu Titel «Dr. med.»),58,103,interpoliert,"Zahl der Ärzte 1856 und 1910, linear",56.2,
 1900,Spezereihandlungen,35,243,geschätzt,"Spezereigeschäfte 1901, mit der Bevölkerung auf 1900 umgerechnet",14.4,Nenner: Arbeitsstätten 1901 und 1909
 1910,Einträge im Telefonbuch,4304,85651,direkt,Volkszählung 1910,5.0,alle Zeilen der Stadt im Band
 1910,verschiedene Rufnummern,3464,85651,direkt,Volkszählung 1910,4.0,1885 nennt das Buch keine Nummern
-1910,Personen mit Eintrag je Einwohner,2269,85651,direkt,Volkszählung 1910,2.6,jede Person einmal (Geschäft und Wohnung zusammen)
-1910,Personen mit Eintrag je Haushalt,2269,18488,geschätzt,Bevölkerung 1910 durch die Haushaltsgrösse von 1888 (4.63 Personen),12.3,Obergrenze für den Anteil der Haushalte mit Telefon
+1910,Personen mit Eintrag je Einwohner,2268,85651,direkt,Volkszählung 1910,2.6,jede Person einmal (Geschäft und Wohnung zusammen)
+1910,Personen mit Eintrag je Haushalt,2268,18488,geschätzt,Bevölkerung 1910 durch die Haushaltsgrösse von 1888 (4.63 Personen),12.3,Obergrenze für den Anteil der Haushalte mit Telefon
 1910,Personen mit Wohnungsanschluss,361,18488,geschätzt,Bevölkerung 1910 durch die Haushaltsgrösse von 1888 (4.63 Personen),2.0,"Eintrag nennt «Wohnung», «Privat», «domicile»"
 1910,Firmen,768,,,,,"Personenfirmen (&, Cie., Gebr.), Gesellschaften, Betriebe mit eigenem Namen"
-1910,Ämter und Anstalten,404,,,,,"Bund, Kanton, Stadt, Schulen, Spitäler, Gesandtschaften"
+1910,Ämter und Anstalten,405,,,,,"Bund, Kanton, Stadt, Schulen, Spitäler, Gesandtschaften"
 1910,Frauen,265,47099,geschätzt,"Bevölkerung mal Frauenanteil, zwischen 1856 und 1930 interpoliert",0.56,"erkannt an Stand, Vorname oder Berufsform: Untergrenze"
 1910,Witwen,71,3384,geschätzt,Verwitwete 1910 mal Frauenanteil der Verwitweten 1846,2.1,
 1910,Fräulein,49,,,,,
-1910,Personen und Firmen mit Sektor je Erwerbstätige,2467,35250,direkt,Volkszählung 1910 (Reihe A),7.0,
+1910,Personen und Firmen mit Sektor je Erwerbstätige,2468,35250,direkt,Volkszählung 1910 (Reihe A),7.0,
 1910,1. Sektor,21,676,direkt,Volkszählung 1910 (Reihe A),3.1,Personen und Firmen
-1910,2. Sektor,782,17277,direkt,Volkszählung 1910 (Reihe A),4.5,Personen und Firmen
-1910,3. Sektor,1664,17297,direkt,"Volkszählung 1910 (Reihe A, 3. Sektor als Rest)",9.6,"Personen und Firmen, ohne Ämter"
+1910,2. Sektor,781,17277,direkt,Volkszählung 1910 (Reihe A),4.5,Personen und Firmen
+1910,3. Sektor,1666,17297,direkt,"Volkszählung 1910 (Reihe A, 3. Sektor als Rest)",9.6,"Personen und Firmen, ohne Ämter"
 1910,"ohne Erwerb (Privatier, Rentier)",33,,,,,
-1910,Angabe ohne Sektor,155,,,,,
+1910,Angabe ohne Sektor,153,,,,,
 1910,"keine Angabe (nur Name, «Wohnung»)",382,,,,,
 1910,Ärzte (Angabe nennt «Arzt»),31,116,direkt,Ärzte 1910,26.7,ohne Zahn- und Tierärzte
 1910,Ärzte (dazu Titel «Dr. med.»),96,116,direkt,Ärzte 1910,82.8,
