@@ -1,4 +1,5 @@
 {"inputs": {
+ "data/norm/ab_authority.csv": "b2ba6503445a87fa",
  "data/norm/ab_entries": "440cdcd46e7be5f4",
  "data/norm/entities.csv.gz": "51ef53d054bc738d",
  "data/norm/hls_candidates.csv.gz": "1f018baac1a8aa27",
@@ -7,7 +8,7 @@
  "links/entities.csv.gz": "e5b2e4e7af867d09",
  "scripts/common.py": "608104335e76ee07",
  "scripts/link_ptt_ab.py": "7a4709f4818b76b0",
- "scripts/migration.py": "0e7f1698878c6985",
+ "scripts/migration.py": "712120c6004b4bfa",
  "scripts/occupations.py": "5ad1d80b33eb9101",
  "scripts/occupations_fine.py": "21e179e3972ec5ee",
  "scripts/parse_ptt.py": "034c37d0f13a327b"

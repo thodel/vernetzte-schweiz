@@ -42,7 +42,7 @@ SCRIPTS = ROOT / "scripts"
 # alles, was migration.py find() liest: Daten und die Regeln aus den importierten Skripten
 INPUTS = [
     NORM / "entities.csv.gz", NORM / "ptt_entries.csv.gz", NORM / "ab_entries", NORM / "hls_candidates.csv.gz",
-    LINKS / "entities.csv.gz", LINKS / "authority.csv",
+    LINKS / "entities.csv.gz", LINKS / "authority.csv", NORM / "ab_authority.csv",
     SCRIPTS / "migration.py", SCRIPTS / "link_ptt_ab.py", SCRIPTS / "parse_ptt.py",
     SCRIPTS / "occupations.py", SCRIPTS / "occupations_fine.py", SCRIPTS / "common.py",
 ]

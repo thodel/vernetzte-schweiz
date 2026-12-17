@@ -58,6 +58,15 @@ Gesucht sind Paare aus einer Einheit **A** (alter Ort, letztes Jahr *t*) und ein
   - Am alten Ort beginnt nach *t* eine verträgliche Einheit. Dann ist A nicht verschwunden,
     die Bündelung hat nur getrennt (17 962 Fälle).
   - Am neuen Ort gab es vor *t'* schon eine verträgliche Einheit (35 454 Fälle).
+- **Rückkehrer** (seit 17.12.2026, `return_moves` und `returners`): Wer wegzieht und später an den alten Ort
+  zurückkehrt, fällt unter den ersten Gegenbeleg. Bei Personen, deren Einträge am HLS-Artikel **bestätigt** sind,
+  zählen trotzdem beide Wege, Stufe `stark`, Beleg `person:geprüft+rückkehr`. Bedingungen:
+  - Es zählen nur Einträge, die selbst bestätigt sind, nicht die ganze Einheit: Der Ingenieur Emil Strub in Bern
+    und der Commis Emil Strub in Zürich stehen sonst als eine Person da. «Plausibel» genügt nicht.
+  - Höchstens 6 Jahre zwischen den Orten, und ein Band des alten Orts aus der Zwischenzeit nennt die Person nicht.
+  - Ein Jahr an zwei Orten gilt nur als Übergang (Werner Krebs, 1897 in Zürich und Bern). Steht jemand länger an
+    beiden Orten (Bundesrat Ernst Brenner, Bern und Basel), wird ab dort nichts mehr gezählt.
+  - Die 6 Punkte sind die Schwelle der Stufe, nicht ausgezählt; die Messungen unten gelten für diese Wege nicht.
 - **Eindeutigkeit:** A hat genau einen solchen Nachfolger, und B hat genau einen Vorgänger.
   23 037 Paare fallen hier weg.
 
@@ -399,6 +408,9 @@ Zivilstand (ledig → verheiratet → Witwe, Ehemann → Witwe) prüft ein eigen
   Klasse zurück.
 - **Namensvettern** in grossen Städten (Paul Piccard, Lausanne/Genève) lassen sich ohne
   Lebensdaten nicht trennen.
+- **Geprüfte Personen ohne Rückkehr** laufen durch die allgemeine Regel. Von 74 einfachen Ortswechseln bestätigter
+  Personen stehen darum nur 13 in der Liste; die übrigen scheitern an Namensvettern, an abgekürzten oder anders
+  geschriebenen Vornamen oder am Abstand von mehr als 6 Jahren (Stand 17.12.2026, gezählt über die Einheiten).
 - **Mehrdeutige Paare** (23 037) fallen ganz weg. Häufige Namen kommen darum fast nie vor.
   Rufnummer und Adresse helfen hier nicht, weil sie sich beim Umzug ändern. Allianzname,
   Geburtsjahr oder Heimatort (Adressbücher) könnten helfen.

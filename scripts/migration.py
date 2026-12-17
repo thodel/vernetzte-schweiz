@@ -18,6 +18,8 @@ Belege und Gegenbelege (Regeln in `evidence`, Stufen in `tier`):
 - Eindeutigkeit: A hat genau einen solchen Nachfolger und B genau einen Vorgänger.
 - Ausgeschlossen: A erscheint am alten Ort später doch wieder (eine verträgliche Einheit
   dort beginnt nach t), oder B stand schon vorher am neuen Ort.
+- Ausnahme für am HLS-Artikel bestätigte Personen: Wer wegzieht und zurückkehrt, zählt mit
+  beiden Wegen (`return_moves`); die Reihe der geprüften Einträge ersetzt dort Namen und Punkte.
 
 Ob A wirklich verschwand, lässt sich nur sagen, wenn die alte Gemeinde nach t noch einmal
 mit ähnlich vielen Einträgen vorliegt (`left_seen`); ob B wirklich neu ist, nur wenn die neue
@@ -44,6 +46,7 @@ from occupations_fine import WEAK, clean, compare, fine  # noqa: E402
 LINKS = ROOT / "links"
 MAX_GAP = 6          # Jahre zwischen letztem Eintrag am alten und erstem am neuen Ort
 SEEN_SHARE = 0.5     # alte/neue Gemeinde gilt als «vorliegend», wenn sie so viele Einträge hat wie …
+CHECKED_SCORE = 6    # Punkte für Wege geprüfter Personen: Schwelle der Stufe «stark», nicht ausgezählt
 NEAR_KM = 5          # Nachbarorte: Umzug oder nur andere Ortszuweisung derselben Zeile
 WIDOW = re.compile(r"\b(Wwe|Witwe|Wittwe|Wb|Vve|Veuve|Ved|Frau|Fr\.|Mme|Mlle|Frl|Jgfr)\b", re.I)
 # Firmen, Ämter und Institutionen, die die Zerlegung (M1) als Person führt: «Boéchat, les fils
@@ -447,6 +450,52 @@ def tier(pts: int, ev: list[str], n_surname: int) -> str:
     return ""
 
 
+def return_moves(stays: dict[int, set[str]]) -> list[tuple[str, int, str, int]]:
+    """Ortswechsel einer bestätigten Person, die an einen früheren Ort zurückkehrt: (alt, letztes
+    Jahr, neu, erstes Jahr). `stays`: Jahr → Gemeinden, in denen sie mit geprüftem Eintrag steht.
+
+    Ein Jahr an zwei Orten gilt nur als Übergang, wenn sie davor nur am einen und danach nur am
+    anderen steht (das alte Buch führt sie noch). Sonst wohnt sie an beiden Orten (Bundesrat mit
+    Haus in Basel) oder ein Eintrag ist falsch zugeordnet: ab dort wird nichts mehr gezählt."""
+    years = sorted(stays)
+    seq: list[tuple[int, str]] = []
+    for i, y in enumerate(years):
+        if len(stays[y]) == 1:
+            seq.append((y, next(iter(stays[y]))))
+            continue
+        before = stays[years[i - 1]] if i else set()
+        after = stays[years[i + 1]] if i + 1 < len(years) else set()
+        if len(stays[y]) == 2 and len(before) == len(after) == 1 and before | after == stays[y]:
+            seq.append((y, next(iter(after))))
+        else:
+            break
+    out = []
+    for i in range(1, len(seq)):
+        (t, a), (u, b) = seq[i - 1], seq[i]
+        back = any(m == a for _, m in seq[i + 1:]) or any(m == b for _, m in seq[:i - 1])
+        if a != b and back and u - t <= MAX_GAP:
+            out.append((a, t, b, u))
+    return out
+
+
+def returners(auth: dict, ents: dict[str, dict]) -> list[dict]:
+    """Beide Wege der Rückkehrer unter den am HLS-Artikel bestätigten Personen. Es zählen nur Einträge,
+    die selbst bestätigt sind: in einer Einheit kann ein Namensvetter stehen (Emil Strub, Ingenieur
+    in Bern ≠ Commis in Zürich)."""
+    ok = {r["id"]: r["hls_id"] for r in open_csv(NORM / "ab_authority.csv")
+          if r["hls_id"] and r["hls_check"].startswith("bestätigt")}
+    stays: dict[str, dict[int, set]] = defaultdict(lambda: defaultdict(set))
+    unit: dict[tuple, str] = {}
+    for r in iter_csv(LINKS / "entities.csv.gz"):
+        h = ok.get(r["record_id"])
+        if h and r["entity_id"] in ents and auth.get(r["entity_id"], {}).get("hls_id") == h:
+            y = int(r["year"])
+            stays[h][y].add(r["municipality"])
+            unit[h, y, r["municipality"]] = r["entity_id"]
+    return [{"a": ents[unit[h, t, a]], "b": ents[unit[h, u, b]], "last": t, "first": u}
+            for h in sorted(stays) for a, t, b, u in return_moves(stays[h])]
+
+
 def find() -> None:
     rows = open_csv(NORM / "entities.csv.gz")
     n_surname = Counter(nkey(r["surname"]) for r in rows if r["kind"] == "person")
@@ -616,6 +665,33 @@ def find() -> None:
         stats["beide_vorliegend"] += left and new
         stats["mit_normdaten"] += bool(out_rows[-1]["qid"])
         stats["mit_hls_kandidat"] += bool(out_rows[-1]["hls_candidates"])
+    # Rückkehrer unter den geprüften Personen: oben als «später am alten Ort» ausgeschlossen
+    by_id = {r["entity_id"]: r for r in rows if r["entity_id"] in auth}
+    listed = {(r["from_entity"], r["to_entity"]) for r in out_rows}
+    for w in returners(auth, by_id):
+        a, b, t0, t1 = w["a"], w["b"], w["last"], w["first"]
+        if (a["entity_id"], b["entity_id"]) in listed:
+            continue
+        ma, mb = a["municipality"], b["municipality"]
+        if not seen_after(cov[ma], t0):
+            stats["rückkehr_ohne_band"] += 1  # kein Band des alten Orts in der Zwischenzeit: Wegzug nicht belegt
+            continue
+        d = round(km(geo[ma], geo[mb]), 1) if ma in geo and mb in geo else ""
+        ca, cb = classify(a["occupations"]), classify(b["occupations"])
+        out_rows.append({
+            "from_entity": a["entity_id"], "to_entity": b["entity_id"], "surname": a["surname"],
+            "forename_from": a["forename"], "forename_to": b["forename"], "from_muni": ma, "to_muni": mb,
+            "from_last": t0, "to_first": t1, "gap": t1 - t0, "km": d,
+            "occ_from": a["occupations"][:120], "occ_to": b["occupations"][:120],
+            "class": ca if ca == cb else (cb or ca) if not (ca and cb) else "",
+            "evidence": "person:geprüft+rückkehr" + ("+nachbarort" if d != "" and d < NEAR_KM else ""),
+            "score": CHECKED_SCORE, "tier": "stark",
+            "left_seen": 1, "new_seen": int(seen_before(cov[mb], t1)), "n_surname": n_surname[nkey(a["surname"])],
+            **carried({"id": a["entity_id"]}, {"id": b["entity_id"]}, auth),
+        })
+        for k in ("stark", "rückkehr_geprüft", "mit_normdaten"):
+            stats[k] += 1
+        stats["beide_vorliegend"] += out_rows[-1]["new_seen"]
     out_rows.sort(key=lambda r: (TIERS.index(r["tier"]), r["from_last"], r["surname"]))
     write_csv(LINKS / "migration.csv", FIELDS, out_rows)
     write_csv(NORM / "migration_dropped.csv.gz", ["from_entity", "to_entity", "reason"], dropped)

@@ -286,7 +286,9 @@ Verknüpfung und Bau laufen durch.
 - ✔ 17.12.2026 **Zürich verlinkt** (adressbuecher-zuerich b3c7fd4, [Plan](docs/plan_verlinkung.md)): 699 Personen am HLS-Artikel geprüft, 889 Einheiten mit Normdaten der Stadt;
   Einheiten 1 296 696 → 1 309 190, Wanderungen 1 893 → 1 910. Damit sind alle vier Städte des Plans verlinkt.
 - ✔ 17.12.2026 **Basel 1862–1914 am HLS-Artikel geprüft** (adressbuecher-basel 2ba4a92, [Plan](docs/plan_verlinkung.md)): 561 Personen belegt, 842 statt 390 Einheiten mit Normdaten der Stadt;
-  Einheiten 1 309 190 → 1 308 813, Wanderungen 1 910 → 1 914. Offen: Rückkehrer zählen nicht als Wanderung, auch wenn die Person geprüft ist (E. A. Stückelberg).
+  Einheiten 1 309 190 → 1 308 813, Wanderungen 1 910 → 1 914.
+- ✔ 17.12.2026 **Rückkehrer zählen bei bestätigten Personen** ([Regel](docs/wanderungen.md#regeln)): 7 Wege von 4 Personen (E. A. Stückelberg, F. von Tavel, W. Krebs, J. Frey),
+  Wanderungen 1 914 → 1 921. Offen: Auch einfache Ortswechsel bestätigter Personen fehlen meist (13 von 74 stehen in der Liste).
 - ✔ 17.12.2026 **Geprüfte Personen als Anker** ([einheiten.md](docs/einheiten.md), Widersprüche): zwei verschiedene geprüfte Personen kommen nie in eine Einheit, Einträge derselben
   geprüften Person werden zuerst verbunden. Anlass: Franz und Rudolf von Tavel in einer Einheit (adressbuecher-bern e6b86e7).
 - ✔ 17.12.2026 **Zwei Personen im selben Haus** (`two_lines`): zwei Zeilen desselben Bandes mit verschiedenem Beruf, Vornamen oder Allianznamen sind zwei Personen. Einheiten mit

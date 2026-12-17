@@ -193,10 +193,11 @@ def main() -> None:
             if au_w and es.get(w["qid"]):
                 au_w["es"] = es[w["qid"]]
             hc = w["hls_candidates"].split()
+            rk = {"rk": 1} if "rückkehr" in w["evidence"].split("+") else {}
             moved[w["from_entity"]].append({"d": "nach", "e": w["to_entity"], "m": w["to_muni"], "y": int(w["to_first"]),
-                                            "t": w["tier"], "au": au_w, "hc": hc})
+                                            "t": w["tier"], "au": au_w, "hc": hc, **rk})
             moved[w["to_entity"]].append({"d": "von", "e": w["from_entity"], "m": w["from_muni"], "y": int(w["from_last"]),
-                                          "t": w["tier"], "au": au_w, "hc": hc})
+                                          "t": w["tier"], "au": au_w, "hc": hc, **rk})
 
     # M10b: Wege von Frauen über den Zivilstand (links/frauen_wege.csv, Versuch); «schwach» nicht
     zw: dict[str, list] = defaultdict(list)

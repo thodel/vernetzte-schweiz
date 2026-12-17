@@ -133,8 +133,10 @@ Nach jeder Stadt eine Kette in VS, nicht vier auf einmal.
   in VS 6 312 belegte Einträge (6 220 bestätigt, 92 plausibel) von 561 Personen. 842 statt 390 Einheiten tragen Normdaten der Stadt, 573 davon bestätigt (vorher 117).
   Urteile vom Modell, teils per Regel; Gegenprobe von 40 Zuordnungen am Artikel: alle richtig, gezielt gesucht fanden sich danach vier Verwechslungen von Vater und Sohn (berichtigt).
 - **Wanderungen:** insgesamt 1 914 statt 1 910. Neu sind Hermann Stegemann, Leonhard Ragaz, Felix Burckhardt, Julius Landmann und Jean Grellet.
-- **Grenze:** Ernst Alfred Stückelberg (Basel, 1893–1903 Zürich, ab 1904 wieder Basel) fällt weg, weil seine Basler Einträge jetzt in einer Einheit stehen und
-  die Regel Rückkehrer ausschliesst («später am alten Ort»). Bei geprüften Personen liesse sich die Regel lockern.
+- **Rückkehrer:** Ernst Alfred Stückelberg (Basel, 1893–1903 Zürich, ab 1904 wieder Basel) fiel zuerst weg, weil seine Basler Einträge jetzt in einer Einheit stehen und
+  die Regel Rückkehrer ausschloss («später am alten Ort»). Seit demselben Abend zählen bei bestätigten Personen beide Wege ([wanderungen.md](wanderungen.md#regeln)): insgesamt 1 921.
+- **Dabei aufgefallen:** In einzelnen Einheiten mit geprüfter Person stehen Einträge eines Namensvetters (Emil Strub, Commis in Zürich; Ernst Laur, Zimmergeselle in Basel).
+  Sie sind selbst nicht geprüft, sondern über die Bündelung dazugekommen.
 
 **Was die anderen Städte daraus brauchen: Allianznamen zuerst.** In Zeilen mit Strich («— Nathan, Charles E. L.» nach «Brown-Kronmeier») erbte das
 Modell den Allianznamen der Zeile darüber. In Baden waren 467 Einträge betroffen. In Lausanne
