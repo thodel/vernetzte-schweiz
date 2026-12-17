@@ -193,7 +193,8 @@ def main() -> None:
             if au_w and es.get(w["qid"]):
                 au_w["es"] = es[w["qid"]]
             hc = w["hls_candidates"].split()
-            rk = {"rk": 1} if "rückkehr" in w["evidence"].split("+") else {}
+            ev_w = w["evidence"].split("+")  # ck: beide Seiten am HLS-Artikel bestätigt; rk: dazu Rückkehr
+            rk = {"ck": 1, **({"rk": 1} if "rückkehr" in ev_w else {})} if "person:geprüft" in ev_w else {}
             moved[w["from_entity"]].append({"d": "nach", "e": w["to_entity"], "m": w["to_muni"], "y": int(w["to_first"]),
                                             "t": w["tier"], "au": au_w, "hc": hc, **rk})
             moved[w["to_entity"]].append({"d": "von", "e": w["from_entity"], "m": w["from_muni"], "y": int(w["from_last"]),

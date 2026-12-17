@@ -526,9 +526,9 @@
           m.au ? el("p", {}, el("b", {}, m.au.label || m.au.qid), " · ", ...authLinks(m.au.qid, m.au.hls_id, m.au.gnd, m.au.es),
             " ", tierBadge(m.au.auth_tier),
             el("span", { class: "muted" }, ` — ${m.au.auth_side === "beide" ? t.mv_auth_both : (m.au.auth_side === (m.d === "nach" ? "von" : "nach") ? t.mv_auth_here : t.mv_auth_there)}`)) : "",
-          m.rk ? el("p", { class: "sub" }, t.mv_return) : "",
+          m.ck ? el("p", { class: "sub" }, t.mv_checked, m.rk ? " " + t.mv_return : "") : "",
           m.hc && m.hc.length ? el("p", { class: "sub" }, t.mv_hls_cand, " ", ...hlsCands(m.hc)) : "")),
-        el("p", { class: "sub note" }, e.mv.every(m => m.rk) ? "" : t.mv_note + " ", link("#/wanderungen", t.mv_link))));
+        el("p", { class: "sub note" }, e.mv.every(m => m.ck) ? "" : t.mv_note + " ", link("#/wanderungen", t.mv_link))));
     }
     if (e.zw) {
       // M10b: Zivilstand (Versuch) — dieselbe Frau früher/später unter anderem Namen, oder ihr Mann

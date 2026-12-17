@@ -135,6 +135,8 @@ Nach jeder Stadt eine Kette in VS, nicht vier auf einmal.
 - **Wanderungen:** insgesamt 1 914 statt 1 910. Neu sind Hermann Stegemann, Leonhard Ragaz, Felix Burckhardt, Julius Landmann und Jean Grellet.
 - **Rückkehrer:** Ernst Alfred Stückelberg (Basel, 1893–1903 Zürich, ab 1904 wieder Basel) fiel zuerst weg, weil seine Basler Einträge jetzt in einer Einheit stehen und
   die Regel Rückkehrer ausschloss («später am alten Ort»). Seit demselben Abend zählen bei bestätigten Personen beide Wege ([wanderungen.md](wanderungen.md#regeln)): insgesamt 1 921.
+- **Einfache Wechsel** bestätigter Personen kamen danach dazu (44 neu, 14 von «mittel» oder «stark» bestätigt): insgesamt 1 965. Unter «stark» stehen damit mehr Personen mit HLS-Artikel,
+  als es ihrem Anteil entspricht; für Aussagen über alle Umziehenden die Belege mit `person:geprüft` weglassen.
 - **Dabei aufgefallen:** In einzelnen Einheiten mit geprüfter Person stehen Einträge eines Namensvetters (Emil Strub, Commis in Zürich; Ernst Laur, Zimmergeselle in Basel).
   Sie sind selbst nicht geprüft, sondern über die Bündelung dazugekommen.
 

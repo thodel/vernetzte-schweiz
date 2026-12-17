@@ -288,7 +288,9 @@ Verknüpfung und Bau laufen durch.
 - ✔ 17.12.2026 **Basel 1862–1914 am HLS-Artikel geprüft** (adressbuecher-basel 2ba4a92, [Plan](docs/plan_verlinkung.md)): 561 Personen belegt, 842 statt 390 Einheiten mit Normdaten der Stadt;
   Einheiten 1 309 190 → 1 308 813, Wanderungen 1 910 → 1 914.
 - ✔ 17.12.2026 **Rückkehrer zählen bei bestätigten Personen** ([Regel](docs/wanderungen.md#regeln)): 7 Wege von 4 Personen (E. A. Stückelberg, F. von Tavel, W. Krebs, J. Frey),
-  Wanderungen 1 914 → 1 921. Offen: Auch einfache Ortswechsel bestätigter Personen fehlen meist (13 von 74 stehen in der Liste).
+  Wanderungen 1 914 → 1 921.
+- ✔ 17.12.2026 **Alle Ortswechsel bestätigter Personen**: 44 einfache Wechsel dazu, 14 schon gefundene auf «stark»; Wanderungen 1 921 → 1 965 (stark 385, mittel 1 270, schwach 310).
+  Offen: 33 Wechsel mit mehr als 6 Jahren Lücke; im Zürcher Repo die Zuordnung «Müller-Weber, Joh., Hardmühle» = HLS 029493 berichtigen (hier über `WRONG_CHECK` ausgenommen).
 - ✔ 17.12.2026 **Geprüfte Personen als Anker** ([einheiten.md](docs/einheiten.md), Widersprüche): zwei verschiedene geprüfte Personen kommen nie in eine Einheit, Einträge derselben
   geprüften Person werden zuerst verbunden. Anlass: Franz und Rudolf von Tavel in einer Einheit (adressbuecher-bern e6b86e7).
 - ✔ 17.12.2026 **Zwei Personen im selben Haus** (`two_lines`): zwei Zeilen desselben Bandes mit verschiedenem Beruf, Vornamen oder Allianznamen sind zwei Personen. Einheiten mit
