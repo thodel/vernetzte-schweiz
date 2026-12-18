@@ -247,7 +247,7 @@
     ],
     [
       "Particularities of individual cities",
-      "In the scan of Baden 1910, leaves are missing (town of Baden from «Rü…», Bellikon, Bergdietikon up to «P»); the volume covers the whole district, each entry counts for its municipality. In Bern, where many namesakes live in the same town, the linking rules are stricter: abbreviated lanes («Kramg.») count as a street, an initial and the telephone sign alone are not enough for common names, generic firm words («Schweizerische», «Café», «Bureau») need the same street; of 40 checked links, 32 were right, 4 unclear and 4 wrong. The Indicateur vaudois 1907 also contains the other Vaud municipalities; their municipality is inferred from the heading in the book. In the district of Montreux only entries with a locality (Clarens, Territet …) count. In Zurich the outer municipalities up to 1892 (Aussersihl, Riesbach …) count as separate areas of the city."
+      "In the scan of Baden 1910, leaves are missing (town of Baden from «Rü…», Bellikon, Bergdietikon up to «P»); the volume covers the whole district, each entry counts for its municipality. The Aarau 1913 volume also contains the eleven municipalities of the district with their offices and trades, without addresses; each entry counts for its municipality. In Bern, where many namesakes live in the same town, the linking rules are stricter: abbreviated lanes («Kramg.») count as a street, an initial and the telephone sign alone are not enough for common names, generic firm words («Schweizerische», «Café», «Bureau») need the same street; of 40 checked links, 32 were right, 4 unclear and 4 wrong. The Indicateur vaudois 1907 also contains the other Vaud municipalities; their municipality is inferred from the heading in the book. In the district of Montreux only entries with a locality (Clarens, Territet …) count. In Zurich the outer municipalities up to 1892 (Aussersihl, Riesbach …) count as separate areas of the city."
     ],
     [
       "Zurich: reading errors caught with neighbouring volumes",
@@ -486,7 +486,7 @@
     "Wirtschaft und Beruf": "Economy and professions"
   },
   "hls_abbr": "HLS",
-  "kind_gemeinden": "Vaud communes",
+  "kind_gemeinden": "Municipalities (offices and trades)",
   "mw_tab": "Migration (experimental)",
   "mw_p": "Who disappears from one place and shortly afterwards appears for the first time in another? Same surname, compatible written-out forename, at most 6 years in between; the more that agrees (same occupation, title, rare name), the higher the tier. Only pairs that are unique in both directions count. Lines lead from the old to the new place (red dot); «Balance» shows arrivals and departures per place (green more arrivals, red more departures).",
   "mw_note": "Experimental: candidates, not verified moves. The phone books list subscribers only; «new in the book» often means «new telephone». Before 1911 only single editions exist, so cases cluster in 1911–1914. Pairs that are more likely a place-assignment error (same number, same address, street of the old place, neighbouring lines from the old place, alphabetically adjacent place, place or street word of the old entry) are excluded. Measured: strong 75–88 % correct (sample 3, 8 pairs); weak 52–86 % (sample 4); medium 44–91 % (sample 5); pairs admitted as «ambiguous but clearly ahead», medium 24–92 % (sample 6). Moves of people whose entries are confirmed by the HLS article are always listed under «strong», even if they later returned.",

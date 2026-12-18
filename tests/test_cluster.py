@@ -191,6 +191,24 @@ class TwoLinesTest(unittest.TestCase):
     def test_offices_in_villages(self):
         self.assertIsNotNone(edge(line("a", "Constant", occ=("insti",), kind="gemeinden"), line("b", "Constant", occ=("telep",), kind="gemeinden")))
 
+    def test_one_list_names_each_person_once(self):
+        # Bezirk Aarau 1913, Küttigen: vier «— Rudolf» unter den Landwirten, unterschieden durch den Zunamen
+        def g(id_, fn, occupation):
+            return {**line(f"aarau:{id_}", fn, occ=("landw",), kind="gemeinden"), "occupation": occupation}
+        a, b = g("a", "Rudolf", "Landwirte; Bannwart"), g("b", "Rudolf", "Landwirte; Krusen")
+        self.assertIsNone(edge(a, b))
+        self.assertTrue(distinct(a, b))
+        self.assertTrue(distinct(g("c", "Hans Rud.", "Landwirte; Strichen"), g("d", "Joh. Hrch.", "Landwirte")))
+        # dieselbe Person unter zwei Ämtern bleibt eine
+        self.assertIsNotNone(edge(g("e", "Jakob", "Gemeindeschreiber; Notar"), g("f", "Jakob", "Notare")))
+        # «Zivilstandsbeamter: Wehrli, Rudolf» passt auf vier Rudolf unter den Landwirten: keine Kante
+        recs = [g("z", "Rudolf", "Zivilstandsbeamter; alt Ammann"), g("l1", "Rudolf", "Landwirte; Bannwart"), g("l2", "Rudolf", "Landwirte; Krusen")]
+        self.assertEqual(block_edges([0, 1, 2], recs), [])
+        self.assertEqual(len(block_edges([0, 1], recs)), 1)
+        # Waadt 1907: dieselbe Person zweimal in derselben Liste
+        vd = [{**line(f"lausanne:{i}", "Adolphe", kind="gemeinden"), "occupation": "Syndic"} for i in "ab"]
+        self.assertFalse(distinct(*vd))
+
     def test_more_evidence_first(self):
         recs = [line("a1", "Jakob", "Halden", "271", ("postp",), year=1896), line("a2", "Jakob", "Halden", "241", ("armen",), year=1896),
                 line("b", "Jakob", "Halden", "241", ("armen",), year=1899)]

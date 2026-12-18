@@ -209,11 +209,24 @@ def streets_differ(a: dict, b: dict) -> bool:
     return bool(x and y) and x not in y and y not in x and x[:5] != y[:5]
 
 
+# Gemeindeverzeichnisse, deren Listen jede Person einmal nennen (Bezirk Aarau 1913). In der Waadt 1907 nicht: dort steht
+# dieselbe Zeile oft doppelt (Kopfzeile «Syndic, X» und «— X, syndic»; ein Wirt mit zwei Hotels, ein Agent zweier Versicherungen).
+LIST_ONCE = ("aarau:",)
+
+
+def rubric(r: dict) -> str:
+    """Liste eines Gemeindeverzeichnisses: das Amt oder Gewerbe vor dem «;» (Bezirk Aarau 1913: «Landwirte; Bannwart»)."""
+    return (r.get("occupation") or "").split(";")[0].strip().lower()
+
+
 def two_lines(a: dict, b: dict) -> bool:
     """Zwei Zeilen der Einwohnerliste desselben Bandes, die zwei Personen meinen. Die Liste nennt jede Person einmal; zwei
     Zeilen mit passendem Vornamen sind Vater und Sohn, Geschwister, Mann und Frau oder Namensvettern. Dieselbe Person
     (Geschäft und Wohnung, doppelt gesetzte Zeile) sind sie nur bei gleichem Allianznamen und gleicher Strasse oder gleichem
-    Beruf, oder wenn im selben Haus oder in derselben Strasse Vornamen und Beruf nicht auseinandergehen."""
+    Beruf, oder wenn im selben Haus oder in derselben Strasse Vornamen und Beruf nicht auseinandergehen. In den Listen der
+    Gemeinden steht eine Person unter mehreren Ämtern und Gewerben, in derselben Liste aber nur einmal."""
+    if a["slot"] == b["slot"] and a.get("kind") == b.get("kind") == "gemeinden" and a["id"].startswith(LIST_ONCE):
+        return bool(rubric(a)) and rubric(a) == rubric(b)  # «— Rudolf, Bannwart» und «— Rudolf, Krusen»
     if a["slot"] != b["slot"] or not a.get("kind") == b.get("kind") == "einwohner":
         return False
     occ = bool(a["occ"] & b["occ"])
@@ -306,7 +319,7 @@ def edge(a: dict, b: dict) -> tuple[int, list[str]] | None:
 
 def _unnumbered(a: dict, b: dict, ev: list[str]) -> bool:
     """Ohne Hausnummer und ohne gemeinsame Strasse, Beruf oder Allianznamen: nur, wenn nichts dagegen spricht. In den
-    Listen der Gemeinden (Waadt 1907) steht eine Person unter mehreren Ämtern und Gewerben, dort darf der Beruf abweichen.
+    Listen der Gemeinden (Waadt 1907, Bezirk Aarau 1913) steht eine Person unter mehreren Ämtern und Gewerben, dort darf der Beruf abweichen.
     Ob es im Band Namensvettern gibt, prüft `block_edges`."""
     if not in_order(a["fn"], b["fn"]) or streets_differ(a, b):
         return False
@@ -419,7 +432,12 @@ def shared_keys(r: dict) -> list[tuple]:
 
 
 def namesakes(a: dict, b: dict, block: list[int], recs: list[dict]) -> bool:
-    """Passt zu einem der beiden Einträge mehr als eine Zeile der Einwohnerliste des Bandes? Dann ist offen, wer gemeint ist."""
+    """Passt zu einem der beiden Einträge mehr als eine Zeile der Einwohnerliste des Bandes (im Bezirk Aarau 1913: der Liste
+    des anderen Eintrags)? Dann ist offen, wer gemeint ist."""
+    if a.get("kind") == b.get("kind") == "gemeinden" and a["id"].startswith(LIST_ONCE):
+        # «Zivilstandsbeamter: Wehrli, Rudolf» und vier «— Rudolf» unter den Landwirten: offen, welcher gemeint ist
+        lists = [recs[i] for i in block if recs[i]["slot"] == a["slot"] and recs[i].get("kind") == "gemeinden"]
+        return any(sum(rubric(r) == rubric(y) and in_order(x["fn"], r["fn"]) for r in lists) > 1 for x, y in ((a, b), (b, a)))
     if a.get("kind") == b.get("kind"):
         return False
     slot = [recs[i] for i in block if recs[i]["slot"] == a["slot"] and recs[i].get("kind") == "einwohner"]
@@ -446,7 +464,8 @@ def block_edges(block: list[int], recs: list[dict]) -> list[tuple[int, int, int,
         for y in near:
             j = block[y]
             e = edge(a, recs[j])
-            if e and not ("ohne-nummer" in e[1] and namesakes(a, recs[j], block, recs)):
+            if e and not (("ohne-nummer" in e[1] or a.get("kind") == recs[j].get("kind") == "gemeinden")
+                          and namesakes(a, recs[j], block, recs)):
                 out.append((e[0], i, j, e[1]))
         mates.append(x)
         for k in keys:

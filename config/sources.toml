@@ -16,7 +16,7 @@ year_to = 1914
 id = "aarau"
 label = "Aarau"
 repo = "thodel/adressbuecher-aarau"
-commit = "3c1736aaebd32653aeadcdad8d907bbb974016fa"
+commit = "a02cc742778c73af7a434f31bb133d41c30dc30d"
 site = "https://thodel.github.io/adressbuecher-aarau/"
 authority = "data/csv/10_authority_links.csv"
 # Verzeichnis der neuen Hausnumerierung 1900 (neue Nr. → alte Nr.): Telefonbücher ab 1900 nummerieren neu,
@@ -36,6 +36,9 @@ files = [
   { path = "data/csv/04_entries_dnb.csv",       kind = "einwohner" },
   { path = "data/csv/04_berufe_dnb.csv",        kind = "berufe" },
   { path = "data/csv/05_residents_dnb.csv",     kind = "bewohner" },
+  # 1913 dazu die elf Gemeinden des Bezirks (Ämter und Gewerbe, ohne Adressen; gemini-3.5-flash, Seiten 280 und 291
+  # am Bild richtig); jeder Eintrag trägt seine Gemeinde 1914 in `municipality` (scripts/05_bezirk_gemeinden.py)
+  { path = "data/csv/04_gemeinden_1913.csv",   kind = "gemeinden" },
 ]
 
 [[city]]
