@@ -4,7 +4,9 @@ Die Namenssuche (`#/suche`) sucht vom Anfang des Familien- bzw. Firmennamens her
 hinzu:
 - **Ähnliche Namen** (Schalter): Schreibvarianten und Lesefehler, siehe unten;
 - **Vornamen in anderer Sprachform**: «Burckhardt Charles» findet «Burckhardt, Carl»
-  (Liste der Sprachformen aus M2, `site/data/forenames.json`);
+  (Liste der Sprachformen aus M2, `site/data/forenames.json`); seit 18.12.2026 auch abgekürzt und mit c statt k:
+  «Jakob» findet «Jac.», «Jak.» und «Jacob», «Konrad» findet «Conr.» (Abkürzung nur im Vornamen, also nach dem Komma;
+  «Meier & Co.» ist kein Konrad). Test: `tests/test_pages.py` (node);
 - **weitere Filter**: Jahre (Regler, ein Jahr oder ein Bereich), Art (Person, Firma), nur
   mit Normdaten, Quelle (Telefon-/Adressbuch); Sortierung nach Name, Gemeinde oder erstem
   Jahr.

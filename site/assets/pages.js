@@ -138,10 +138,18 @@
     return foreGroups;
   };
   // passt ein Suchwort zum Namen, Vornamen oder Beruf einer Zeile? (Sprachformen: Charles = Carl)
+  // Vornamen auch abgekürzt und mit c statt k: «Jakob» findet «Jac.», «Jak.», «Jacob»; «Jac» findet «Jakob»
+  const ck = s => s.replace(/ck/g, "k").replace(/c(?=[aouklr]|$)/g, "k");
   const wordOk = (w, label, occ, groups) => {
     if (fold(label).includes(w) || fold(occ).includes(w)) return true;
-    const g = groups.get(w);
-    return g !== undefined && label.split(/[\s,.-]+/).some(x => groups.get(fold(x)) === g);
+    const g = groups.get(w), wk = ck(w);
+    const comma = (label || "").indexOf(",");
+    for (const m of (label || "").matchAll(/([^\s,.;-]+)(\.?)/g)) {
+      const x = fold(m[1]), xk = ck(x), fore = comma >= 0 && m.index > comma;  // Abkürzung nur im Vornamen, nicht «& Co.»
+      if (g !== undefined && groups.get(x) === g) return true;
+      if (xk.startsWith(wk) || (fore && m[2] && x.length >= 2 && wk.startsWith(xk))) return true;
+    }
+    return false;
   };
 
   // ── Berufe übersetzt (feine Liste, scripts/occupations_fine.py; data/berufe.json) ──

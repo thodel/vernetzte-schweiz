@@ -159,7 +159,7 @@
   "nav_places": "Places",
   "nav_caveats": "Caveats",
   "pg_search_h": "Search persons and firms",
-  "pg_search_p": "The search covers the surname or firm name, from the beginning, ignoring accents: «Muller» finds «Müller». Further words narrow it down by first name (also in another language form: «Charles» finds «Carl»), occupation or addition; the second field by municipality. «Similar names» finds spelling variants and misreadings. A municipality alone (no name) lists everyone if it has fewer than 50 people and firms.",
+  "pg_search_p": "The search covers the surname or firm name, from the beginning, ignoring accents: «Muller» finds «Müller». Further words narrow it down by first name (also in another language form: «Charles» finds «Carl», also abbreviated: «Jakob» finds «Jac.»), occupation or addition; the second field by municipality. «Similar names» finds spelling variants and misreadings. A municipality alone (no name) lists everyone if it has fewer than 50 people and firms.",
   "pg_search_ph": "Surname or firm name, e.g. Burckhardt Carl",
   "pg_search_place": "Municipality, e.g. Basel",
   "pg_search_hint": "Enter at least two letters of the name.",

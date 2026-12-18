@@ -159,7 +159,7 @@
   "nav_places": "Lieux",
   "nav_caveats": "Réserves",
   "pg_search_h": "Rechercher des personnes et des entreprises",
-  "pg_search_p": "La recherche porte sur le nom de famille ou la raison sociale, depuis le début, sans accents: «Muller» trouve «Müller». D'autres mots restreignent, par prénom (aussi dans une autre forme linguistique: «Charles» trouve «Carl»), profession ou complément; le second champ, par commune. «Noms similaires» trouve variantes orthographiques et erreurs de lecture. Une commune seule (sans nom) les affiche toutes si elle compte moins de 50 personnes et entreprises.",
+  "pg_search_p": "La recherche porte sur le nom de famille ou la raison sociale, depuis le début, sans accents: «Muller» trouve «Müller». D'autres mots restreignent, par prénom (aussi dans une autre forme linguistique: «Charles» trouve «Carl», aussi abrégé: «Jakob» trouve «Jac.»), profession ou complément; le second champ, par commune. «Noms similaires» trouve variantes orthographiques et erreurs de lecture. Une commune seule (sans nom) les affiche toutes si elle compte moins de 50 personnes et entreprises.",
   "pg_search_ph": "Nom de famille ou raison sociale, p. ex. Burckhardt Carl",
   "pg_search_place": "Commune, p. ex. Bâle",
   "pg_search_hint": "Saisir au moins deux lettres du nom.",
