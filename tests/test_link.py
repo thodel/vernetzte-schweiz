@@ -212,3 +212,16 @@ class ZuerichMoeglichTest(LinkCase, unittest.TestCase):
     def test_filiale_is_a_generic_firm_word(self):
         ab = [self.ab("gas", "Filiale der Gasfabrik", street="Bahnhofstr.", no="92", entry_type="firma")]
         self.assertEqual(self.link(self.ptt("Filiale Manegg", "Wollishofen", ""), ab), set())
+
+
+class BernQuarterTest(unittest.TestCase):
+    """Bern 1883–1914: das Quartier steht oft vor der Strasse und trennte Einträge derselben Person (J. H. Graf 1907)."""
+
+    def test_drop_quarter(self):
+        from link_ptt_ab import drop_quarter, skey
+        self.assertEqual(skey(drop_quarter("Breitenr., Wylerstr.", "Bern")), skey("Wylerstr."))
+        self.assertEqual(drop_quarter("Lgg., Hallerstr", "Bern"), "Hallerstr")
+        self.assertEqual(drop_quarter("Längg., Abl. Mtzg", "Bern"), "Längg.")            # Ablage: das Quartier bleibt
+        self.assertEqual(drop_quarter("Holligen, Ablage b. S. Friedli", "Bern"), "Holligen")
+        self.assertEqual(drop_quarter("Stalden, Läuferpl", "Bern"), "Stalden, Läuferpl")  # Stalden ist eine Strasse
+        self.assertEqual(drop_quarter("Breitenr., Wylerstr.", "Zürich"), "Breitenr., Wylerstr.")

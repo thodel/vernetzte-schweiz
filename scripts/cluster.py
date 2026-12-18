@@ -46,7 +46,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from common import NORM, config, iter_csv, open_csv, write_csv  # noqa: E402
 from link_ptt_ab import (  # noqa: E402
-    LINKS, NAME_PARTICLES, WIDOW, compare_forenames, firm_key, forename_tokens, house, initial, nkey,
+    LINKS, NAME_PARTICLES, WIDOW, compare_forenames, drop_quarter, firm_key, forename_tokens, house, initial, nkey,
     load_renumbering, num, numbering, prepare_ptt, skey, stems, token_match,
 )
 from parse_ptt import FIRM  # noqa: E402
@@ -144,7 +144,7 @@ def ptt_records(cfg: dict) -> Iterator[dict]:
             "id": r["id"], "source": "ptt", "year": int(r["year"]), "muni": r["municipality_1914"],
             "bfs": r["bfs_today"], "canton": r["canton"], "sk": r["_sk"], "firm": r["_firm"],
             "fn": tuple(r["_fn"]), "ak": r["_ak"],
-            "widow": r["_widow"] or bool(WIDOW_ANY.search(" ".join((r["name1"], r["name2"], r["supplement"])))), "st": street(r["street_name"]), "no": num(r["_no"]), "bld": r["_bld"], "sys": r["_sys"],
+            "widow": r["_widow"] or bool(WIDOW_ANY.search(" ".join((r["name1"], r["name2"], r["supplement"])))), "st": street(drop_quarter(r["street_name"], r["municipality_1914"])), "no": num(r["_no"]), "bld": r["_bld"], "sys": r["_sys"],
             "line": line_key(r["name1"], r["name2"]),
             "full": line_key(r["name1"], r["name2"], r["supplement"], r["street"]),
             "succ": bool(SUCCESSOR.search(" ".join((r["name1"], r["name2"], r["supplement"])))),
@@ -179,7 +179,7 @@ def ab_records(cfg: dict) -> Iterator[dict]:
             "id": r["id"], "source": "ab", "year": int(r["volume"]), "muni": r.get("municipality") or labels[r["city"]],
             "bfs": "", "canton": "", "sk": sk, "firm": firm,
             "fn": tuple(forename_tokens(r["forename"])) if not firm else (), "ak": nkey(r["alliance_name"]),
-            "widow": bool(WIDOW.search(r["text"])), "st": street(r["street"]), "line": "", "full": "", "succ": bool(SUCCESSOR.search(r["text"])), "no": num(house(r["building_no"])),
+            "widow": bool(WIDOW.search(r["text"])), "st": street(drop_quarter(r["street"], r.get("municipality") or labels[r["city"]])), "line": "", "full": "", "succ": bool(SUCCESSOR.search(r["text"])), "no": num(house(r["building_no"])),
             **dict(zip(("sys", "bld"), numbering(r.get("municipality") or labels[r["city"]], r["volume"], house(r["building_no"])))),
             "occ": frozenset(stems(r["occupation"])), "phone": "", "fnk": firm_name_key(r["surname"]) if firm else "",
             "slot": ("ab", r["volume"]), "kind": r["kind"], "person": person.get(r["id"], ""),

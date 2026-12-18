@@ -96,6 +96,27 @@ ABBR_GASSE = re.compile(r"(?<=[a-zäöü])(?<!we)(?<!ber)(?<!bur)(?<!stei)(?<!ri
 ABBR_PLATZ = re.compile(r"(?<=[a-zäöü])pl\.?$")
 
 
+# Berner Quartiere, die vor der Strasse stehen («Breitenr., Wylerstr.», 1883–1914 bei rund 15 % der Einträge)
+BERN_QUARTERS = {
+    "längg", "länggasse", "lgg", "mattenhof", "mattenh", "matte", "lorr", "lorraine", "kirchenfeld", "kirchenf", "wyler",
+    "weissenbühl", "weissenb", "breitenrain", "breitenr", "schosshalde", "schossh", "linde", "holligen", "hollig",
+    "sulgenbach", "sulgenb", "marzili", "stadtbach", "stadtb", "beundenfeld", "beundenf", "spitalacker", "sandrain",
+    "sandr", "grschanze", "grosseschanze", "beaumont", "felsenau", "muesmatt", "gryphenhübeli", "obvillette",
+    "oberevillette", "villette", "rabbenthal", "rabbental", "aeussenge", "altenberg", "brunnadern"}
+
+
+def drop_quarter(street: str, muni: str) -> str:
+    """Bern: das Quartier vor der Strasse weglassen («Breitenr., Wylerstr.» → «Wylerstr.»). Steht dahinter nur eine
+    Ablage («Längg., Abl. Mtzg») oder nichts, bleibt das Quartier (Länggasse ist auch eine Strasse)."""
+    if muni != "Bern" or "," not in (street or ""):
+        return street
+    head, _, rest = street.partition(",")
+    if re.sub(r"[^a-zäöü]", "", head.lower()) not in BERN_QUARTERS:
+        return street
+    rest = rest.strip()
+    return head.strip() if not rest or re.match(r"(abl\w*|b\.|bei)\b", rest, re.I) else rest
+
+
 def skey(street: str) -> str:
     """Strassenschlüssel, unempfindlich gegen Bindestriche, St./Sankt, -thor/-tor, «-g.» für -gasse."""
     street = (street or "").strip()
@@ -258,7 +279,7 @@ def ab_index(entries: list[dict]) -> dict:
             continue
         r["_sk"], r["_ak"] = sk, nkey(r["alliance_name"])
         r["_mk"] = nkey(r["maiden_name"])
-        r["_st"], r["_no"] = skey(r["street"]), house(r["building_no"])
+        r["_st"], r["_no"] = skey(drop_quarter(r["street"], r["municipality"])), house(r["building_no"])
         # «4 und 6», «4, 6», «(6) 4 u. 6», «(48) 16»: house() zieht sie zu 46, 646, 4816 zusammen;
         # die Nummer in Klammern ist die andere Zählung (Bern 1900) und zählt nicht
         # nur bei mehreren Nummern; eine einzelne («Nr. 39») bleibt beim bisherigen Vergleich
@@ -493,7 +514,7 @@ def prepare_ptt(r: dict) -> dict | None:
     # «Gusthiot, J., moulin …, Michoud-Martignier, Mme»: die Frau ist eine andere, in die Zeile gerutschte Person
     other_woman = re.search(r"[A-ZÀ-Ý][\w'-]+,\s*" + WOMAN.pattern, r["supplement"])
     r["_woman"] = r["_widow"] or (not other_woman and bool(WOMAN.search(" ".join((r["name2"], r["supplement"], r["title"])))))
-    r["_st"], r["_no"] = skey(r["street_name"]), house(r["house_no"])
+    r["_st"], r["_no"] = skey(drop_quarter(r["street_name"], r["municipality_1914"])), house(r["house_no"])
     r["_sys"], r["_bld"] = numbering(r["municipality_1914"], r["year"], r["_no"])
     r["_occ"] = stems(r["occupation"])
     # nur vor «vorm.», «Vertr.», «Generalvertreter», «i. Fa.», «in Fa.»: dahinter steht eine andere Firma

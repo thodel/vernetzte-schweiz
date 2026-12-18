@@ -303,8 +303,10 @@ Verknüpfung und Bau laufen durch.
   geprüften Person werden zuerst verbunden. Anlass: Franz und Rudolf von Tavel in einer Einheit (adressbuecher-bern e6b86e7).
 - ✔ 17.12.2026 **Zwei Personen im selben Haus** (`two_lines`): zwei Zeilen desselben Bandes mit verschiedenem Beruf, Vornamen oder Allianznamen sind zwei Personen. Einheiten mit
   zwei Einwohnerzeilen desselben Bandes: Basel 6 694 → 580, Bern 1 592 → 193, Zürich 10 897 → 1 666, Lausanne 370 → 23, Aarau 105 → 25, Baden 17 → 6. Stichprobe 16 von 24 richtig getrennt, 8 fraglich.
-- **Offen: Quartier im Strassenfeld (Bern).** Bei 98 174 Berner Einträgen (15,5 %; 1894–1906 rund 30 %) steht das Quartier vor der Strasse («Breitenr., Wylerstr.»). Es gilt beim
-  Vergleich als andere Strasse und trennt Einträge derselben Person (Beispiel J. H. Graf, 1907). Beheben in `street()` oder schon im Repo der Stadt, danach Telefonbuch-Paare und Einheiten neu.
+- ✔ 19.12.2026 **Quartier im Strassenfeld (Bern).** Bei 98 174 Berner Einträgen (15,5 %; 1894–1906 rund 30 %) steht das Quartier vor der Strasse («Breitenr., Wylerstr.»).
+  `drop_quarter()` (link_ptt_ab.py, auch in cluster.py) lässt in Bern ein bekanntes Quartier vor dem Komma weg; folgt nur eine Ablage («Längg., Abl. Mtzg»), zählt das Quartier.
+  Einheiten 1 309 507 → 1 295 216 (12 128 Berner Einheiten aus mehreren alten; Stichprobe 12, Seed 1912: 11 klar richtig, 1 schwach belegt), Telefonbuch Bern 44 481 → 44 616
+  verknüpfte Einträge, Wanderungen 1 962 → 1 973.
 - Stand und Prüfungen je Adressbuch-Band: [docs/stand_baende.md](docs/stand_baende.md).
 - offen: Umzüge 1915–1937 warten auf die
   Neulesung der Telefonbücher.
