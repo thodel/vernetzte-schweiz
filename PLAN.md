@@ -291,6 +291,8 @@ Verknüpfung und Bau laufen durch.
   Wanderungen 1 914 → 1 921.
 - ✔ 17.12.2026 **Alle Ortswechsel bestätigter Personen**: 44 einfache Wechsel dazu, 14 schon gefundene auf «stark»; Wanderungen 1 921 → 1 965 (stark 385, mittel 1 270, schwach 310).
   Offen: 33 Wechsel mit mehr als 6 Jahren Lücke.
+- ✔ 18.12.2026 **Sechs Städte neu gepinnt** (Aarau 3c1736a, Basel 023adc3, Baden 134ecf6, Bern 8fa1731, Lausanne b061cac, Zürich 1c45622): in den Stadt-Repos sind die Verweise auf andere Bände geprüft; hier ändern nur die Paare über Bände (Lausanne 2 705 → 2 722, Baden 141 → 140).
+  Einheiten 1 308 817 → 1 308 798, Wanderungen unverändert.
 - ✔ 17.12.2026 **Zürich neu gepinnt** (1623dec): Hans Müller (029493) und drei weitere Verwechslungen berichtigt, 23 Einträge weniger zugeordnet; Einheiten 1 308 813 → 1 308 817,
   Normdaten der Städte 3 058 → 3 054, Wanderungen unverändert 1 965. `WRONG_CHECK` ist leer.
 - ✔ 17.12.2026 **Geprüfte Personen als Anker** ([einheiten.md](docs/einheiten.md), Widersprüche): zwei verschiedene geprüfte Personen kommen nie in eine Einheit, Einträge derselben

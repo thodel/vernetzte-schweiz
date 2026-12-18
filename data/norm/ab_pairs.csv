@@ -13,7 +13,6 @@ baden:1900-einwohner-021-026,baden:1910-einwohner-036-061,wahrscheinlich,vorname
 baden:1900-einwohner-021-034,baden:1910-einwohner-037-011,wahrscheinlich,vorname+3;beruf
 baden:1900-einwohner-021-038,baden:1910-einwohner-037-020,sicher,person geprüft
 baden:1900-einwohner-021-039,baden:1910-einwohner-037-026,wahrscheinlich,vorname+3;beruf
-baden:1900-einwohner-021-042,baden:1910-einwohner-037-027,wahrscheinlich,vorname+1;beruf;strasse
 baden:1900-einwohner-021-046,baden:1910-einwohner-037-040,sicher,vorname+2;beruf;strasse
 baden:1900-einwohner-022-004,baden:1910-einwohner-037-056,sicher,person geprüft
 baden:1900-einwohner-022-005,baden:1910-einwohner-037-057,sicher,person geprüft
@@ -317,6 +316,7 @@ lausanne:1896-einwohner-029-024,lausanne:1907-einwohner-041-082,sicher,vorname+3
 lausanne:1896-einwohner-029-027,lausanne:1907-einwohner-041-087,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-029-043,lausanne:1907-einwohner-042-030,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-029-049,lausanne:1907-einwohner-042-036,wahrscheinlich,vorname+3;allianz
+lausanne:1896-einwohner-029-056,lausanne:1907-einwohner-042-040,wahrscheinlich,vorname+1;allianz
 lausanne:1896-einwohner-029-061,lausanne:1907-einwohner-042-046,sicher,vorname+3;allianz;strasse;nr
 lausanne:1896-einwohner-029-068,lausanne:1907-einwohner-042-048,sicher,person geprüft
 lausanne:1896-einwohner-029-079,lausanne:1907-einwohner-042-071,sicher,vorname+3;allianz;beruf;strasse
@@ -370,10 +370,12 @@ lausanne:1896-einwohner-033-010,lausanne:1907-einwohner-046-052,sicher,vorname+2
 lausanne:1896-einwohner-033-021,lausanne:1907-einwohner-046-065,sicher,vorname+3;allianz;beruf;strasse
 lausanne:1896-einwohner-033-026,lausanne:1907-einwohner-046-074,sicher,vorname+3;beruf;strasse
 lausanne:1896-einwohner-033-027,lausanne:1907-einwohner-046-072,wahrscheinlich,vorname+3;allianz
+lausanne:1896-einwohner-033-029,lausanne:1907-einwohner-047-001,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-033-031,lausanne:1907-einwohner-047-002,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-033-036,lausanne:1907-einwohner-047-005,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-033-038,lausanne:1907-einwohner-047-008,sicher,vorname+3;allianz;strasse
 lausanne:1896-einwohner-033-040,lausanne:1907-einwohner-047-013,wahrscheinlich,vorname+3;beruf
+lausanne:1896-einwohner-033-042,lausanne:1907-einwohner-047-016,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-033-046,lausanne:1907-einwohner-047-023,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-033-054,lausanne:1907-einwohner-047-029,sicher,vorname+2;allianz;beruf;strasse
 lausanne:1896-einwohner-033-069,lausanne:1907-einwohner-047-041,sicher,vorname+3;beruf;strasse;nr
@@ -433,6 +435,7 @@ lausanne:1896-einwohner-037-030,lausanne:1907-einwohner-052-038,wahrscheinlich,v
 lausanne:1896-einwohner-037-031,lausanne:1907-einwohner-052-044,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-037-049,lausanne:1907-einwohner-052-072,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-037-079,lausanne:1907-einwohner-053-031,sicher,vorname+3;allianz;beruf
+lausanne:1896-einwohner-037-083,lausanne:1907-einwohner-053-033,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-037-086,lausanne:1907-einwohner-053-035,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-037-088,lausanne:1907-einwohner-053-041,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-037-090,lausanne:1907-einwohner-053-052,wahrscheinlich,vorname+1;allianz
@@ -820,6 +823,7 @@ lausanne:1896-einwohner-063-048,lausanne:1907-einwohner-089-080,sicher,vorname+2
 lausanne:1896-einwohner-063-052,lausanne:1907-einwohner-089-084,wahrscheinlich,vorname+2;allianz
 lausanne:1896-einwohner-063-053,lausanne:1907-einwohner-089-085,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-063-054,lausanne:1907-einwohner-090-002,wahrscheinlich,vorname+3;allianz
+lausanne:1896-einwohner-063-058,lausanne:1907-einwohner-090-008,wahrscheinlich,vorname+2;allianz
 lausanne:1896-einwohner-063-062,lausanne:1907-einwohner-090-015,sicher,vorname+2;allianz;beruf
 lausanne:1896-einwohner-063-063,lausanne:1907-einwohner-090-016,sicher,vorname+3;allianz;strasse;nr
 lausanne:1896-einwohner-063-074,lausanne:1907-einwohner-090-025,sicher,vorname+3;allianz;strasse;nr
@@ -924,7 +928,6 @@ lausanne:1896-einwohner-070-090,lausanne:1907-einwohner-100-070,wahrscheinlich,v
 lausanne:1896-einwohner-070-091,lausanne:1907-einwohner-100-057,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-071-003,lausanne:1907-einwohner-100-059,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-071-006,lausanne:1907-einwohner-100-063,sicher,vorname+3;allianz;beruf;strasse;nr
-lausanne:1896-einwohner-071-007,lausanne:1907-einwohner-100-064,wahrscheinlich,vorname+3;strasse
 lausanne:1896-einwohner-071-008,lausanne:1907-einwohner-100-065,sicher,vorname+3;allianz;strasse
 lausanne:1896-einwohner-071-010,lausanne:1907-einwohner-100-067,sicher,vorname+3;allianz;strasse
 lausanne:1896-einwohner-071-012,lausanne:1907-einwohner-100-069,sicher,vorname+3;allianz;beruf
@@ -947,6 +950,8 @@ lausanne:1896-einwohner-072-020,lausanne:1907-einwohner-102-041,sicher,vorname+3
 lausanne:1896-einwohner-072-046,lausanne:1907-einwohner-102-064,sicher,person geprüft
 lausanne:1896-einwohner-072-051,lausanne:1907-einwohner-102-068,wahrscheinlich,vorname+1;allianz;beruf
 lausanne:1896-einwohner-072-063,lausanne:1907-einwohner-102-095,sicher,vorname+3;beruf;strasse
+lausanne:1896-einwohner-072-075,lausanne:1907-einwohner-103-004,wahrscheinlich,vorname+3;allianz
+lausanne:1896-einwohner-072-077,lausanne:1907-einwohner-103-003,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-072-083,lausanne:1907-einwohner-103-015,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-072-084,lausanne:1907-einwohner-103-017,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-072-086,lausanne:1907-einwohner-103-021,sicher,vorname+3;allianz;beruf;strasse;nr
@@ -987,6 +992,7 @@ lausanne:1896-einwohner-074-070,lausanne:1907-einwohner-105-071,wahrscheinlich,v
 lausanne:1896-einwohner-074-074,lausanne:1907-einwohner-105-078,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-074-075,lausanne:1907-einwohner-105-079,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-074-079,lausanne:1907-einwohner-105-091,wahrscheinlich,vorname+2;allianz
+lausanne:1896-einwohner-074-080,lausanne:1907-einwohner-105-093,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-074-081,lausanne:1907-einwohner-105-095,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-074-083,lausanne:1907-einwohner-106-006,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-074-092,lausanne:1907-einwohner-106-017,sicher,person geprüft
@@ -1071,6 +1077,7 @@ lausanne:1896-einwohner-079-066,lausanne:1907-einwohner-112-015,wahrscheinlich,v
 lausanne:1896-einwohner-079-068,lausanne:1907-einwohner-112-019,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-079-078,lausanne:1907-einwohner-112-043,sicher,vorname+3;strasse;nr
 lausanne:1896-einwohner-079-081,lausanne:1907-einwohner-112-046,wahrscheinlich,vorname+3;allianz
+lausanne:1896-einwohner-079-082,lausanne:1907-einwohner-112-049,wahrscheinlich,vorname+1;allianz
 lausanne:1896-einwohner-080-007,lausanne:1907-einwohner-112-065,sicher,vorname+2;allianz;beruf
 lausanne:1896-einwohner-080-012,lausanne:1907-einwohner-112-066,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-080-051,lausanne:1907-einwohner-113-019,sicher,vorname+2;allianz;beruf
@@ -1114,6 +1121,7 @@ lausanne:1896-einwohner-083-033,lausanne:1907-einwohner-116-075,sicher,vorname+3
 lausanne:1896-einwohner-083-055,lausanne:1907-einwohner-117-020,sicher,person geprüft
 lausanne:1896-einwohner-083-065,lausanne:1907-einwohner-117-038,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-083-066,lausanne:1907-einwohner-117-040,wahrscheinlich,vorname+3;allianz
+lausanne:1896-einwohner-083-067,lausanne:1907-einwohner-117-042,wahrscheinlich,vorname+1;allianz
 lausanne:1896-einwohner-083-071,lausanne:1907-einwohner-117-045,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-083-080,lausanne:1907-einwohner-117-077,sicher,vorname+3;beruf;strasse
 lausanne:1896-einwohner-083-082,lausanne:1907-einwohner-117-059,wahrscheinlich,vorname+3;beruf
@@ -1248,7 +1256,6 @@ lausanne:1896-einwohner-094-028,lausanne:1907-einwohner-132-031,wahrscheinlich,v
 lausanne:1896-einwohner-094-037,lausanne:1907-einwohner-132-037,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-094-039,lausanne:1907-einwohner-132-040,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-094-058,lausanne:1907-einwohner-132-067,sicher,vorname+3;beruf;strasse
-lausanne:1896-einwohner-094-061,lausanne:1907-einwohner-132-069,wahrscheinlich,vorname+2;strasse
 lausanne:1896-einwohner-094-069,lausanne:1907-einwohner-132-077,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-094-071,lausanne:1907-einwohner-132-081,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-094-073,lausanne:1907-einwohner-132-083,wahrscheinlich,vorname+3;beruf
@@ -1268,6 +1275,7 @@ lausanne:1896-einwohner-095-067,lausanne:1907-einwohner-134-021,wahrscheinlich,v
 lausanne:1896-einwohner-095-070,lausanne:1907-einwohner-134-027,sicher,vorname+3;allianz;beruf;strasse
 lausanne:1896-einwohner-095-073,lausanne:1907-einwohner-134-035,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-096-021,lausanne:1907-einwohner-134-086,wahrscheinlich,vorname+2;allianz
+lausanne:1896-einwohner-096-022,lausanne:1907-einwohner-135-003,wahrscheinlich,vorname+1;allianz
 lausanne:1896-einwohner-096-024,lausanne:1907-einwohner-135-007,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-096-032,lausanne:1907-einwohner-135-014,sicher,vorname+2;allianz;beruf
 lausanne:1896-einwohner-096-039,lausanne:1907-einwohner-135-023,wahrscheinlich,vorname+2;allianz
@@ -1540,7 +1548,6 @@ lausanne:1896-einwohner-116-003,lausanne:1907-einwohner-162-007,sicher,vorname+3
 lausanne:1896-einwohner-116-009,lausanne:1907-einwohner-162-022,wahrscheinlich,vorname+2;allianz
 lausanne:1896-einwohner-116-013,lausanne:1907-einwohner-162-027,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-116-014,lausanne:1907-einwohner-162-032,wahrscheinlich,vorname+3;beruf
-lausanne:1896-einwohner-116-019,lausanne:1907-einwohner-162-035,wahrscheinlich,vorname+3;strasse
 lausanne:1896-einwohner-116-026,lausanne:1907-einwohner-162-039,wahrscheinlich,vorname+2;beruf
 lausanne:1896-einwohner-116-029,lausanne:1907-einwohner-162-044,sicher,vorname+2;allianz;beruf;strasse;nr
 lausanne:1896-einwohner-116-061,lausanne:1907-einwohner-163-001,wahrscheinlich,vorname+3;allianz
@@ -1592,7 +1599,7 @@ lausanne:1896-einwohner-121-044,lausanne:1907-einwohner-169-039,sicher,vorname+3
 lausanne:1896-einwohner-121-054,lausanne:1907-einwohner-169-052,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-121-055,lausanne:1907-einwohner-169-051,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-121-081,lausanne:1907-einwohner-169-075,sicher,vorname+3;allianz;beruf;strasse
-lausanne:1896-einwohner-122-004,lausanne:1907-einwohner-169-086,wahrscheinlich,vorname+3;beruf
+lausanne:1896-einwohner-122-004,lausanne:1907-einwohner-169-086,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-122-012,lausanne:1907-einwohner-170-010,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-122-027,lausanne:1907-einwohner-170-020,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-122-030,lausanne:1907-einwohner-170-023,wahrscheinlich,vorname+3;allianz
@@ -1668,6 +1675,7 @@ lausanne:1896-einwohner-127-081,lausanne:1907-einwohner-177-035,wahrscheinlich,v
 lausanne:1896-einwohner-127-083,lausanne:1907-einwohner-177-036,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-127-090,lausanne:1907-einwohner-177-043,sicher,vorname+3;strasse;nr
 lausanne:1896-einwohner-128-001,lausanne:1907-einwohner-177-044,wahrscheinlich,vorname+3;allianz
+lausanne:1896-einwohner-128-004,lausanne:1907-einwohner-177-046,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-128-006,lausanne:1907-einwohner-177-049,sicher,vorname+3;beruf;strasse;nr
 lausanne:1896-einwohner-128-026,lausanne:1907-einwohner-177-085,wahrscheinlich,vorname+2;allianz
 lausanne:1896-einwohner-128-037,lausanne:1907-einwohner-178-009,sicher,vorname+3;strasse;nr
@@ -1725,6 +1733,7 @@ lausanne:1896-einwohner-132-024,lausanne:1907-einwohner-183-004,wahrscheinlich,v
 lausanne:1896-einwohner-132-068,lausanne:1907-einwohner-183-046,wahrscheinlich,vorname+2;beruf
 lausanne:1896-einwohner-132-070,lausanne:1907-einwohner-183-048,wahrscheinlich,vorname+1;allianz;beruf
 lausanne:1896-einwohner-132-071,lausanne:1907-einwohner-183-049,wahrscheinlich,vorname+3;allianz
+lausanne:1896-einwohner-132-075,lausanne:1907-einwohner-183-055,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-132-079,lausanne:1907-einwohner-183-062,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-132-083,lausanne:1907-einwohner-183-033,wahrscheinlich,vorname+2;beruf
 lausanne:1896-einwohner-132-087,lausanne:1907-einwohner-183-073,sicher,person geprüft
@@ -1889,6 +1898,7 @@ lausanne:1896-einwohner-143-006,lausanne:1907-einwohner-199-074,wahrscheinlich,v
 lausanne:1896-einwohner-143-028,lausanne:1907-einwohner-200-021,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-143-029,lausanne:1907-einwohner-200-032,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-143-030,lausanne:1907-einwohner-200-033,wahrscheinlich,vorname+3;allianz
+lausanne:1896-einwohner-143-031,lausanne:1907-einwohner-200-034,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-143-032,lausanne:1907-einwohner-200-035,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-143-033,lausanne:1907-einwohner-200-038,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-143-036,lausanne:1907-einwohner-200-045,sicher,vorname+3;allianz;strasse
@@ -1984,6 +1994,7 @@ lausanne:1896-einwohner-149-024,lausanne:1907-einwohner-208-038,wahrscheinlich,v
 lausanne:1896-einwohner-149-029,lausanne:1907-einwohner-208-047,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-149-031,lausanne:1907-einwohner-208-048,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-149-032,lausanne:1907-einwohner-208-049,wahrscheinlich,vorname+3;allianz
+lausanne:1896-einwohner-149-033,lausanne:1907-einwohner-208-050,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-149-034,lausanne:1907-einwohner-208-051,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-149-040,lausanne:1907-einwohner-208-056,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-149-043,lausanne:1907-einwohner-208-062,wahrscheinlich,vorname+3;beruf
@@ -2073,6 +2084,8 @@ lausanne:1896-einwohner-156-015,lausanne:1907-einwohner-217-042,wahrscheinlich,v
 lausanne:1896-einwohner-156-016,lausanne:1907-einwohner-217-043,sicher,vorname+2;allianz;beruf;strasse
 lausanne:1896-einwohner-156-019,lausanne:1907-einwohner-217-045,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-156-022,lausanne:1907-einwohner-217-053,wahrscheinlich,vorname+3;allianz
+lausanne:1896-einwohner-156-024,lausanne:1907-einwohner-217-055,wahrscheinlich,vorname+3;allianz
+lausanne:1896-einwohner-156-025,lausanne:1907-einwohner-217-057,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-156-029,lausanne:1907-einwohner-217-059,sicher,vorname+3;allianz;beruf;strasse
 lausanne:1896-einwohner-156-031,lausanne:1907-einwohner-217-063,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-156-034,lausanne:1907-einwohner-217-066,wahrscheinlich,vorname+3;allianz
@@ -2090,6 +2103,7 @@ lausanne:1896-einwohner-156-086,lausanne:1907-einwohner-218-059,wahrscheinlich,v
 lausanne:1896-einwohner-157-001,lausanne:1907-einwohner-218-063,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-157-003,lausanne:1907-einwohner-218-066,wahrscheinlich,vorname+2;allianz
 lausanne:1896-einwohner-157-004,lausanne:1907-einwohner-218-069,wahrscheinlich,vorname+3;beruf
+lausanne:1896-einwohner-157-020,lausanne:1907-einwohner-219-003,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-157-022,lausanne:1907-einwohner-219-006,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-157-023,lausanne:1907-einwohner-219-008,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-157-024,lausanne:1907-einwohner-219-010,wahrscheinlich,vorname+2;allianz
@@ -2099,6 +2113,7 @@ lausanne:1896-einwohner-157-055,lausanne:1907-einwohner-219-044,sicher,vorname+3
 lausanne:1896-einwohner-157-066,lausanne:1907-einwohner-219-057,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-157-071,lausanne:1907-einwohner-219-061,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-157-077,lausanne:1907-einwohner-219-066,wahrscheinlich,vorname+3;allianz
+lausanne:1896-einwohner-157-079,lausanne:1907-einwohner-219-069,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-158-012,lausanne:1907-einwohner-220-034,sicher,vorname+3;allianz;strasse;nr
 lausanne:1896-einwohner-158-013,lausanne:1907-einwohner-219-081,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-158-023,lausanne:1907-einwohner-220-016,wahrscheinlich,vorname+3;beruf
@@ -2134,6 +2149,7 @@ lausanne:1896-einwohner-160-079,lausanne:1907-einwohner-223-091,sicher,vorname+3
 lausanne:1896-einwohner-160-081,lausanne:1907-einwohner-223-092,sicher,vorname+2;allianz;beruf
 lausanne:1896-einwohner-160-093,lausanne:1907-einwohner-224-008,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-161-002,lausanne:1907-einwohner-224-012,sicher,vorname+3;allianz;beruf
+lausanne:1896-einwohner-161-004,lausanne:1907-einwohner-224-013,wahrscheinlich,vorname+2;allianz
 lausanne:1896-einwohner-161-005,lausanne:1907-einwohner-224-015,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-161-010,lausanne:1907-einwohner-224-021,sicher,vorname+2;allianz;beruf;strasse
 lausanne:1896-einwohner-161-018,lausanne:1907-einwohner-224-032,sicher,vorname+2;beruf;strasse
@@ -2143,6 +2159,7 @@ lausanne:1896-einwohner-161-032,lausanne:1907-einwohner-224-055,wahrscheinlich,v
 lausanne:1896-einwohner-161-034,lausanne:1907-einwohner-224-057,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-161-040,lausanne:1907-einwohner-224-079,sicher,vorname+3;beruf;strasse
 lausanne:1896-einwohner-161-044,lausanne:1907-einwohner-224-082,sicher,vorname+3;beruf;strasse
+lausanne:1896-einwohner-161-047,lausanne:1907-einwohner-224-092,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-161-050,lausanne:1907-einwohner-225-007,sicher,vorname+2;allianz;beruf
 lausanne:1896-einwohner-161-052,lausanne:1907-einwohner-225-011,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-161-054,lausanne:1907-einwohner-225-016,wahrscheinlich,vorname+3;beruf
@@ -2298,7 +2315,6 @@ lausanne:1896-einwohner-171-103,lausanne:1907-einwohner-239-009,sicher,vorname+3
 lausanne:1896-einwohner-172-012,lausanne:1907-einwohner-239-017,wahrscheinlich,vorname+2;beruf
 lausanne:1896-einwohner-172-014,lausanne:1907-einwohner-239-022,sicher,vorname+3;allianz;beruf;strasse;nr
 lausanne:1896-einwohner-172-015,lausanne:1907-einwohner-239-023,sicher,vorname+2;allianz;beruf
-lausanne:1896-einwohner-172-017,lausanne:1907-einwohner-239-024,wahrscheinlich,vorname+2;strasse
 lausanne:1896-einwohner-172-027,lausanne:1907-einwohner-239-034,wahrscheinlich,vorname+2;allianz
 lausanne:1896-einwohner-172-030,lausanne:1907-einwohner-239-036,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-172-034,lausanne:1907-einwohner-239-041,wahrscheinlich,vorname+3;allianz
@@ -2503,6 +2519,7 @@ lausanne:1896-einwohner-187-017,lausanne:1907-einwohner-257-064,sicher,vorname+3
 lausanne:1896-einwohner-187-029,lausanne:1907-einwohner-257-080,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-187-039,lausanne:1907-einwohner-257-085,sicher,vorname+3;strasse;nr
 lausanne:1896-einwohner-187-043,lausanne:1907-einwohner-258-007,wahrscheinlich,vorname+3;beruf
+lausanne:1896-einwohner-187-053,lausanne:1907-einwohner-258-016,wahrscheinlich,vorname+2;beruf
 lausanne:1896-einwohner-187-065,lausanne:1907-einwohner-258-027,wahrscheinlich,vorname+3;allianz
 lausanne:1896-einwohner-187-075,lausanne:1907-einwohner-258-034,sicher,vorname+3;allianz;beruf
 lausanne:1896-einwohner-187-086,lausanne:1907-einwohner-258-055,sicher,vorname+3;allianz;beruf
@@ -2708,7 +2725,6 @@ lausanne:1896-einwohner-204-013,lausanne:1907-einwohner-278-016,wahrscheinlich,v
 lausanne:1896-einwohner-204-015,lausanne:1907-einwohner-278-037,sicher,vorname+3;strasse;nr
 lausanne:1896-einwohner-204-024,lausanne:1907-einwohner-278-042,sicher,vorname+3;allianz;beruf;strasse
 lausanne:1896-einwohner-204-025,lausanne:1907-einwohner-278-045,sicher,vorname+3;allianz;strasse
-lausanne:1896-einwohner-204-028,lausanne:1907-einwohner-278-047,wahrscheinlich,vorname+3
 lausanne:1896-einwohner-204-034,lausanne:1907-einwohner-278-031,wahrscheinlich,vorname+3;beruf
 lausanne:1896-einwohner-204-039,lausanne:1907-einwohner-278-026,sicher,person geprüft
 lausanne:1896-einwohner-204-040,lausanne:1907-einwohner-278-029,sicher,person geprüft
