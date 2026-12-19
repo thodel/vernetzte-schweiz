@@ -311,7 +311,8 @@ Verknüpfung und Bau laufen durch.
   (Einwohner 3 067, Berufsregister 1 428). Einheiten 1 295 216 → 1 297 569; 1 825 Einheiten verbinden 1860 mit anderen Einträgen (Stichprobe 8, Seed 1860:
   7 klar richtig, «v. Wattenwyl, C. A.» 1860 mit «C. R.» 1861 fraglich). Wanderungen 1 973 → 1 970. Zuzüge Bern 1861 jetzt gegen 1860 gerechnet.
 - ✔ 19.12.2026 **33 Ortswechsel mit langer Lücke geprüft** ([Liste](data/review/ortswechsel_lange_luecke.csv), [Regel](docs/wanderungen.md#regeln)): 19 direkt,
-  11 über andere Orte, 2 unklar, 1 falsch (Kappeler, nur im Basler Behördenverzeichnis 1862). Die Grenze bleibt bei 6 Jahren.
+  11 über andere Orte, 2 unklar, 1 falsch (Kappeler, nur im Basler Behördenverzeichnis 1862). Die Grenze bleibt bei 6 Jahren;
+  die 19 direkten zählen einzeln (Beleg `lücke_geprüft`), Wanderungen 1 969 → 1 988 (stark 387 → 406).
   Dabei gefunden: Behördenverzeichnisse zählen nicht mehr als Wohnort; Alfred Escher «Basel 1862 → Zürich 1867» fällt weg, Wanderungen 1 970 → 1 969.
 - Stand und Prüfungen je Adressbuch-Band: [docs/stand_baende.md](docs/stand_baende.md).
 - offen: Umzüge 1915–1937 warten auf die

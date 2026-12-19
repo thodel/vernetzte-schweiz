@@ -49,6 +49,8 @@ SEEN_SHARE = 0.5     # alte/neue Gemeinde gilt als «vorliegend», wenn sie so v
 CHECKED_SCORE = 6    # Punkte für Wege geprüfter Personen: Schwelle der Stufe «stark», nicht ausgezählt
 # Geprüfte Personen, deren Zuordnung in einer Stadt am HLS-Artikel nicht stimmt, bis die Stadt sie berichtigt
 WRONG_CHECK: set[str] = set()  # HLS-Nummern; leer, seit Zürich 1623dec Hans Müller (029493) berichtigt hat
+# Wechsel bestätigter Personen mit längerer Lücke, die am HLS-Artikel als direkter Umzug belegt sind (19.12.2026)
+LONG_GAP_REVIEW = ROOT / "data" / "review" / "ortswechsel_lange_luecke.csv"
 NEAR_KM = 5          # Nachbarorte: Umzug oder nur andere Ortszuweisung derselben Zeile
 WIDOW = re.compile(r"\b(Wwe|Witwe|Wittwe|Wb|Vve|Veuve|Ved|Frau|Fr\.|Mme|Mlle|Frl|Jgfr)\b", re.I)
 # Firmen, Ämter und Institutionen, die die Zerlegung (M1) als Person führt: «Boéchat, les fils
@@ -455,10 +457,11 @@ def tier(pts: int, ev: list[str], n_surname: int) -> str:
     return ""
 
 
-def checked_moves(stays: dict[int, set[str]]) -> list[tuple[str, int, str, int, bool]]:
+def checked_moves(stays: dict[int, set[str]], direct: frozenset = frozenset()) -> list[tuple[str, int, str, int, bool]]:
     """Ortswechsel einer bestätigten Person: (alt, letztes Jahr, neu, erstes Jahr, Rückkehr).
     `stays`: Jahr → Gemeinden, in denen sie mit geprüftem Eintrag steht. `Rückkehr` heisst: sie war
-    schon früher am neuen oder ist später wieder am alten Ort.
+    schon früher am neuen oder ist später wieder am alten Ort. Mehr als MAX_GAP Jahre Lücke nur, wenn
+    (alt, letztes Jahr, neu, erstes Jahr) in `direct` steht: am HLS-Artikel als direkter Umzug geprüft.
 
     Ein Jahr an zwei Orten gilt nur als Übergang, wenn sie davor nur am einen und danach nur am
     anderen steht (das alte Buch führt sie noch). Sonst wohnt sie an beiden Orten (Bundesrat mit
@@ -478,7 +481,7 @@ def checked_moves(stays: dict[int, set[str]]) -> list[tuple[str, int, str, int, 
     out = []
     for i in range(1, len(seq)):
         (t, a), (u, b) = seq[i - 1], seq[i]
-        if a != b and u - t <= MAX_GAP:
+        if a != b and (u - t <= MAX_GAP or (a, t, b, u) in direct):
             back = any(m == a for _, m in seq[i + 1:]) or any(m == b for _, m in seq[:i - 1])
             out.append((a, t, b, u, back))
     return out
@@ -494,6 +497,11 @@ def checked_pairs(auth: dict, ents: dict[str, dict]) -> list[dict]:
     ok = {r["id"]: r["hls_id"] for r in open_csv(NORM / "ab_authority.csv")
           if r["hls_id"] and r["hls_check"].startswith("bestätigt") and r["hls_id"] not in WRONG_CHECK
           and r["id"] not in OFFICE}
+    direct: dict[str, set] = defaultdict(set)
+    if LONG_GAP_REVIEW.exists():
+        for r in open_csv(LONG_GAP_REVIEW):
+            if r["urteil"] == "direkt":
+                direct[r["hls_id"]].add((r["von"], int(r["letztes_jahr"]), r["nach"], int(r["erstes_jahr"])))
     stays: dict[str, dict[int, set]] = defaultdict(lambda: defaultdict(set))
     unit: dict[tuple, str] = {}
     books: dict[str, set] = defaultdict(set)  # Einheit → Jahre im Adressbuch
@@ -509,11 +517,11 @@ def checked_pairs(auth: dict, ents: dict[str, dict]) -> list[dict]:
             unit[h, y, r["municipality"]] = r["entity_id"]
     out = []
     for h in sorted(stays):
-        for a, t, b, u, back in checked_moves(stays[h]):
+        for a, t, b, u, back in checked_moves(stays[h], frozenset(direct[h])):
             ea, eb = unit[h, t, a], unit[h, u, b]
             first = min((y for y in books[eb] if t < y < u), default=u)
             last = max((y for y in books[ea] if t < y < first), default=t)
-            out.append({"a": ents[ea], "b": ents[eb], "last": last, "first": first, "back": back})
+            out.append({"a": ents[ea], "b": ents[eb], "last": last, "first": first, "back": back, "long": u - t > MAX_GAP})
     return out
 
 
@@ -719,7 +727,7 @@ def find() -> None:
             "from_last": t0, "to_first": t1, "gap": t1 - t0, "km": d,
             "occ_from": a["occupations"][:120], "occ_to": b["occupations"][:120],
             "class": ca if ca == cb else (cb or ca) if not (ca and cb) else "",
-            "evidence": "person:geprüft" + ("+rückkehr" if w["back"] else "")
+            "evidence": "person:geprüft" + ("+rückkehr" if w["back"] else "") + ("+lücke_geprüft" if w["long"] else "")
                         + ("+nachbarort" if d != "" and d < NEAR_KM else ""),
             "score": CHECKED_SCORE, "tier": "stark",
             "left_seen": int(left), "new_seen": int(new), "n_surname": n_surname[nkey(a["surname"])],
@@ -727,6 +735,7 @@ def find() -> None:
         })
         for k in ("stark", "mit_normdaten", "rückkehr_geprüft" if w["back"] else "wechsel_geprüft"):
             stats[k] += 1
+        stats["lange_lücke_geprüft"] += w["long"]
         stats["beide_vorliegend"] += left and new
     out_rows.sort(key=lambda r: (TIERS.index(r["tier"]), r["from_last"], r["surname"]))
     write_csv(LINKS / "migration.csv", FIELDS, out_rows)

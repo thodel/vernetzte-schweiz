@@ -8,7 +8,7 @@
  "links/entities.csv.gz": "eb94da5775a5ab70",
  "scripts/common.py": "608104335e76ee07",
  "scripts/link_ptt_ab.py": "e69adc796edc225e",
- "scripts/migration.py": "d600201df56b0e59",
+ "scripts/migration.py": "9c7920da2c540d7d",
  "scripts/occupations.py": "5ad1d80b33eb9101",
  "scripts/occupations_fine.py": "21e179e3972ec5ee",
  "scripts/parse_ptt.py": "034c37d0f13a327b"

@@ -36,6 +36,12 @@ class CheckedMoves(unittest.TestCase):
     def test_long_gap_is_dropped(self):  # Jakob Frey: Basel 1865, Bern erst wieder 1875
         self.assertEqual(checked_moves({1861: {"Bern"}, 1865: {"Basel"}, 1875: {"Bern"}}), [("Bern", 1861, "Basel", 1865, True)])
 
+    def test_checked_long_gap_counts(self):  # Emil Rott: Bern 1879, Bundesgerichtsschreiber in Lausanne ab 1880
+        st = {1879: {"Bern"}, 1896: {"Lausanne"}}
+        self.assertEqual(checked_moves(st), [])
+        self.assertEqual(checked_moves(st, frozenset({("Bern", 1879, "Lausanne", 1896)})), [("Bern", 1879, "Lausanne", 1896, False)])
+        self.assertEqual(checked_moves(st, frozenset({("Bern", 1879, "Lausanne", 1907)})), [])  # nur genau der geprüfte Wechsel
+
     def test_moves_before_two_homes_still_count(self):  # Brenner zog 1897 nach Bern, ab 1909 steht er in beiden Büchern
         self.assertEqual(checked_moves(stays(("Basel", 1890, 1897), ("Bern", 1897, 1912), ("Basel", 1909, 1909))),
                          [("Basel", 1896, "Bern", 1897, False)])
@@ -51,7 +57,7 @@ class OfficeLists(unittest.TestCase):
                 {"record_id": "zuerich:1867-einwohner-078-036", "entity_id": "e2", "source": "", "year": "1867",
                  "municipality": "Zürich"}]
         self.saved = migration.open_csv, migration.iter_csv, set(migration.OFFICE)
-        migration.open_csv = lambda path: auth
+        migration.open_csv = lambda path: [] if path == migration.LONG_GAP_REVIEW else auth
         migration.iter_csv = lambda path: iter(ents)
         self.auth = {"e1": {"hls_id": "003626"}, "e2": {"hls_id": "003626"}}
         self.ents = {"e1": {"id": "e1"}, "e2": {"id": "e2"}}
