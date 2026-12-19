@@ -66,6 +66,8 @@ Gesucht sind Paare aus einer Einheit **A** (alter Ort, letztes Jahr *t*) und ein
     und der Commis Emil Strub in Zürich stehen sonst als eine Person da. «Plausibel» genügt nicht. Ungeprüfte
     Adressbuch-Einträge der Einheit grenzen nur die Jahre ein (Robert Maillart, Zürich schon 1901 statt 1902).
   - Höchstens 6 Jahre zwischen den Orten. Bei Rückkehrern muss ein Band des alten Orts aus der Zwischenzeit vorliegen.
+  - Einträge aus Behördenverzeichnissen zählen nicht als Wohnort (seit 19.12.2026): Das Basler von 1862 führt auch den
+    Bundesrat, das Bundesgericht und den eidgenössischen Schulrat. So stand Alfred Escher als «Basel 1862 → Zürich 1867» da.
   - Ein Jahr an zwei Orten gilt nur als Übergang (Werner Krebs, 1897 in Zürich und Bern). Steht jemand länger an
     beiden Orten (Bundesrat Ernst Brenner, Bern und Basel ab 1909), wird ab dort nichts mehr gezählt.
   - Steht schon ein Weg über einen dritten Ort in der Liste, bleibt es bei diesem (Wilhelm Bracher, Zürich, Biel, Bern).
@@ -413,8 +415,12 @@ Zivilstand (ledig → verheiratet → Witwe, Ehemann → Witwe) prüft ein eigen
 - **Namensvettern** in grossen Städten (Paul Piccard, Lausanne/Genève) lassen sich ohne
   Lebensdaten nicht trennen.
 - **Geprüfte Personen mit langer Lücke:** 33 Wechsel bestätigter Personen fehlen, weil zwischen den geprüften Einträgen
-  mehr als 6 Jahre liegen (Arnold Böcklin, Basel 1870, Zürich 1886). Oft lebten sie dazwischen anderswo; bei Lausanne
-  liegen nur die Bände 1896 und 1907 vor.
+  mehr als 6 Jahre liegen. Am 19.12.2026 alle am HLS-Artikel gelesen ([Liste](../data/review/ortswechsel_lange_luecke.csv)):
+  19 zogen direkt um, die Lücke kommt nur von fehlenden Bänden oder ungeprüften Einträgen (Bundesgerichtsschreiber Rott,
+  Honegger und Merz nach Lausanne; bei Lausanne liegen nur 1896 und 1907 vor). 11 lebten dazwischen anderswo (Arnold
+  Böcklin über München und Florenz, Hermann Hesse über Gaienhofen, Jakob Brunner über Winterthur). Bei 2 sagt der Artikel
+  nichts über die Zwischenzeit (Gottlieb Koller, Simon Simon). Einer ist falsch: Kappeler steht 1862 nur im Basler
+  Behördenverzeichnis (eidg. Schulrat). Die Regel bleibt bei 6 Jahren: Eine längere Grenze nähme die 11 Umwege als Wege mit.
 - **Mehrdeutige Paare** (23 037) fallen ganz weg. Häufige Namen kommen darum fast nie vor.
   Rufnummer und Adresse helfen hier nicht, weil sie sich beim Umzug ändern. Allianzname,
   Geburtsjahr oder Heimatort (Adressbücher) könnten helfen.

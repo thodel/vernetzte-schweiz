@@ -290,7 +290,7 @@ Verknüpfung und Bau laufen durch.
 - ✔ 17.12.2026 **Rückkehrer zählen bei bestätigten Personen** ([Regel](docs/wanderungen.md#regeln)): 7 Wege von 4 Personen (E. A. Stückelberg, F. von Tavel, W. Krebs, J. Frey),
   Wanderungen 1 914 → 1 921.
 - ✔ 17.12.2026 **Alle Ortswechsel bestätigter Personen**: 44 einfache Wechsel dazu, 14 schon gefundene auf «stark»; Wanderungen 1 921 → 1 965 (stark 385, mittel 1 270, schwach 310).
-  Offen: 33 Wechsel mit mehr als 6 Jahren Lücke.
+  Die 33 Wechsel mit mehr als 6 Jahren Lücke sind am 19.12. geprüft (siehe unten).
 - ✔ 18.12.2026 **Bezirksverzeichnis Aarau 1913** (adressbuecher-aarau a02cc74, `04_gemeinden_1913.csv`, Art `gemeinden`): 885 Einträge (Ämter und Gewerbe) in elf
   Gemeinden um Aarau, ohne Adressen. Neue Regel ([einheiten.md](docs/einheiten.md#widersprüche)): eine Liste nennt jede Person einmal, Gleichnamige einer Liste
   machen eine Kante offen (Waadt 1907 ausgenommen). Telefonbuch Aarau: 294 Paare mehr; Einheiten 1 308 798 → 1 309 507; Wanderungen 1 965 → 1 962 (neu Maier, Alfred,
@@ -310,6 +310,9 @@ Verknüpfung und Bau laufen durch.
 - ✔ 19.12.2026 **Bern 1860** (adressbuecher-bern 17c59e4: «Hand- und Adressbuch der Bundesstadt Bern», gemini-3.8-flash, Stichprobe 75 von 80): 4 495 Einträge
   (Einwohner 3 067, Berufsregister 1 428). Einheiten 1 295 216 → 1 297 569; 1 825 Einheiten verbinden 1860 mit anderen Einträgen (Stichprobe 8, Seed 1860:
   7 klar richtig, «v. Wattenwyl, C. A.» 1860 mit «C. R.» 1861 fraglich). Wanderungen 1 973 → 1 970. Zuzüge Bern 1861 jetzt gegen 1860 gerechnet.
+- ✔ 19.12.2026 **33 Ortswechsel mit langer Lücke geprüft** ([Liste](data/review/ortswechsel_lange_luecke.csv), [Regel](docs/wanderungen.md#regeln)): 19 direkt,
+  11 über andere Orte, 2 unklar, 1 falsch (Kappeler, nur im Basler Behördenverzeichnis 1862). Die Grenze bleibt bei 6 Jahren.
+  Dabei gefunden: Behördenverzeichnisse zählen nicht mehr als Wohnort; Alfred Escher «Basel 1862 → Zürich 1867» fällt weg, Wanderungen 1 970 → 1 969.
 - Stand und Prüfungen je Adressbuch-Band: [docs/stand_baende.md](docs/stand_baende.md).
 - offen: Umzüge 1915–1937 warten auf die
   Neulesung der Telefonbücher.

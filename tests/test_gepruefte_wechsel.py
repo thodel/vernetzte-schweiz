@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import migration  # noqa: E402
 from migration import checked_moves  # noqa: E402
 
 
@@ -38,6 +39,34 @@ class CheckedMoves(unittest.TestCase):
     def test_moves_before_two_homes_still_count(self):  # Brenner zog 1897 nach Bern, ab 1909 steht er in beiden Büchern
         self.assertEqual(checked_moves(stays(("Basel", 1890, 1897), ("Bern", 1897, 1912), ("Basel", 1909, 1909))),
                          [("Basel", 1896, "Bern", 1897, False)])
+
+
+class OfficeLists(unittest.TestCase):
+    """Ein Behördenverzeichnis nennt ein Amt, keinen Wohnort (Alfred Escher, eidg. Schulrat, im Basler Band 1862)."""
+
+    def setUp(self):
+        auth = [{"id": "basel:C00313-1862", "hls_id": "003626", "hls_check": "bestätigt: eidg. Behörde"},
+                {"id": "zuerich:1867-einwohner-078-036", "hls_id": "003626", "hls_check": "bestätigt: Belvoir"}]
+        ents = [{"record_id": "basel:C00313-1862", "entity_id": "e1", "source": "", "year": "1862", "municipality": "Basel"},
+                {"record_id": "zuerich:1867-einwohner-078-036", "entity_id": "e2", "source": "", "year": "1867",
+                 "municipality": "Zürich"}]
+        self.saved = migration.open_csv, migration.iter_csv, set(migration.OFFICE)
+        migration.open_csv = lambda path: auth
+        migration.iter_csv = lambda path: iter(ents)
+        self.auth = {"e1": {"hls_id": "003626"}, "e2": {"hls_id": "003626"}}
+        self.ents = {"e1": {"id": "e1"}, "e2": {"id": "e2"}}
+
+    def tearDown(self):
+        migration.open_csv, migration.iter_csv, office = self.saved
+        migration.OFFICE.clear()
+        migration.OFFICE.update(office)
+
+    def test_office_list_is_no_residence(self):
+        migration.OFFICE.add("basel:C00313-1862")
+        self.assertEqual(migration.checked_pairs(self.auth, self.ents), [])
+
+    def test_same_entries_without_office_make_a_move(self):  # Gegenprobe: ohne die Regel zählt der Weg
+        self.assertEqual(len(migration.checked_pairs(self.auth, self.ents)), 1)
 
 
 if __name__ == "__main__":

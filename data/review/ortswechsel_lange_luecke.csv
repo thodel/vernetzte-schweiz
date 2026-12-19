@@ -1,0 +1,34 @@
+hls_id,name,von,letztes_jahr,nach,erstes_jahr,urteil,beleg_hls,eintrag_von,eintrag_nach
+003811,Placid Weissenbach,Basel,1886,Bern,1897,direkt,1897 vom Centralbahn-Direktorium Basel ins Eidg. Post- und Eisenbahndepartement Bern,basel:1886-einwohner-313-E022,bern:1897-einwohner-337-065
+003823,Emil Frey,Basel,1880,Bern,1891,direkt,"1888 aus Washington zurück nach Basel, 1890 Bundesrat in Bern",basel:1880-einwohner-073-E022,bern:1891-einwohner-159-069
+004070,Johann Karl Kappeler,Basel,1862,Zürich,1875,falsch,Basel 1862 ist das Behördenverzeichnis (eidg. Schulrat); seit 1857 in Zürich,basel:C00569-1862,zuerich:1875-einwohner-098-007
+004304,Camille Decoppet,Lausanne,1896,Bern,1912,direkt,1912 Bundesrat in Bern,lausanne:1896-berufe-223-039,bern:1912-einwohner-232-066
+004365,Edouard Secretan,Bern,1873,Lausanne,1896,direkt,1874 aus Bern zur Gazette de Lausanne,bern:1873-einwohner-225-008,lausanne:1896-berufe-223-067
+007184,Carl Spitteler,Bern,1879,Zürich,1891,über andere Orte,"nach Bern La Neuveville und Basel, 1890 NZZ Zürich",bern:1879-einwohner-251-025,zuerich:1891-einwohner-302-084
+008037,Paul Rosset,Zürich,1900,Lausanne,1907,über andere Orte,"ab 1904 Architekt in Fleurier, Montreux und Lausanne",zuerich:1900-einwohner-376-048,lausanne:1907-einwohner-249-021
+009031,Albert Huber,Bern,1891,Zürich,1906,direkt,1900 Zürcher Staatsschreiber,bern:1891-einwohner-185-018,zuerich:1906-einwohner-212-003
+009286,Emma Coradi-Stahl,Aarau,1888,Zürich,1899,direkt,"Broderiegeschäft in Aarau ab 1874, 1903 Sektion Zürich",aarau:1888-einwohner-099-L005,zuerich:1899-einwohner-129-002
+011797,Jakob Frey,Basel,1865,Bern,1875,direkt,"1865 von Basel nach Bern (Die Schweiz), ab 1868 bei Aarau, stirbt 1875 in Bern",basel:1865-einwohner-106-E008,bern:1875-einwohner-174-038
+011946,Hermann Hesse,Basel,1903,Bern,1912,über andere Orte,"1904-12 Gaienhofen, 1912 Bern",basel:1903-einwohner-220-E017,bern:1912-einwohner-292-013
+014365,Auguste Forel,Zürich,1898,Morges,1907,direkt,"1898 Rücktritt vom Burghölzli, Rückkehr nach Morges",zuerich:1898-einwohner-167-084,lausanne:1907-gemeinden-785-071
+021878,Arnold Böcklin,Basel,1870,Zürich,1886,über andere Orte,"München, Florenz, ab 1885 Zürich",basel:1870-einwohner-024-E045,zuerich:1886-berufe-401-055
+022139,Wilhelm Balmer,Basel,1897,Bern,1911,über andere Orte,"1897-1902 München, 1902-08 Florenz, ab 1908 Bern",basel:1897-berufe-496-E011,bern:1911-berufe-556-003
+023625,Jules Dumur,Bern,1881,Lausanne,1896,über andere Orte,"1882-85 Serbien, 1889 Jura-Simplon-Bahn Lausanne",bern:1881-berufe-212-033,lausanne:1896-einwohner-076-088
+026188,Gottlieb Koller,Basel,1862,Bern,1873,unklar,"Centralbahn Basel bis 1862, 1872 Inspektor in Bern; dazwischen nicht belegt",basel:1862-berufe-440-L108,bern:1873-berufe-269-009
+027014,Hans Barth,Basel,1902,Zürich,1910,über andere Orte,1902-09 Stadtbibliothek Winterthur,basel:1902-einwohner-029-E057,zuerich:1910-einwohner-059-040
+027705,William Cuendet,Lausanne,1907,Zürich,1914,direkt,1911 Pfarrer der franz. Kirche Zürich; aus Lausanne nur die Bände 1896 und 1907,lausanne:1907-einwohner-088-084,zuerich:1914-einwohner-127-050
+027720,Paul Ganz,Zürich,1898,Basel,1911,direkt,1900 Historisches Museum Basel,zuerich:1898-einwohner-186-053,basel:1911-einwohner-145-E040
+027793,Leo Bürkli,Zürich,1875,Bern,1888,über andere Orte,"Frankreich, 1886 Oberbauinspektorat Bern",zuerich:1875-einwohner-037-053,bern:1888-berufe-278-001
+029543,Hans Landolt,Zürich,1892,Turgi,1910,über andere Orte,"fünf Jahre Deutschland und Frankreich, 1897 Turgi",zuerich:1892-einwohner-248-060,baden:1910-einwohner-100-082
+029568,Charles Eugen Lancelot Brown,Zürich,1890,Baden,1900,direkt,1891 Gründung von BBC in Baden,zuerich:1890-einwohner-084-028,baden:1900-berufe-050-017
+029926,Paul Miescher,Zürich,1882,Basel,1890,über andere Orte,"1883-89 St. Gallen, 1889 Basel",zuerich:1882-einwohner-183-088,basel:1890-einwohner-216-E035
+029932,Edouard Sandoz,Basel,1895,Lausanne,1907,direkt,1895 nach Lausanne,basel:1895-einwohner-310-E058,lausanne:1907-einwohner-255-024
+030396,Emil Viktor Strub,Bern,1891,Zürich,1903,direkt,"Bern bis 1896, dann Jungfraubahn (Guyer-Zeller, Zürich)",bern:1891-berufe-321-078,zuerich:1903-einwohner-444-040
+031896,Friedrich Wilhelm Trefzer,Basel,1886,Bern,1902,direkt,1886 Versicherungsamt Bern; Bern-Einträge 1887-1901 nicht bestätigt,basel:1886-einwohner-293-E030,bern:1902-einwohner-399-025
+041675,Heinrich Morf,Bern,1888,Zürich,1897,direkt,1889 Professor in Zürich,bern:1888-einwohner-192-040,zuerich:1897-einwohner-401-045
+042189,Jakob Brunner,Basel,1874,Zürich,1901,über andere Orte,"ab 1874 Winterthur, 1892 Zürich",basel:1874-berufe-212-E024,zuerich:1901-berufe-631-061
+043542,Simon Simon,Basel,1889,Bern,1902,unklar,"1893-99 Karten im Tirol, später freier Topograf; Ort dazwischen nicht belegt",basel:1889-einwohner-279-E035,bern:1902-berufe-473-068
+043782,Heinrich Honegger,Zürich,1893,Lausanne,1907,direkt,1893 Bundesgerichtsschreiber in Lausanne,zuerich:1893-berufe-439-027,lausanne:1907-einwohner-155-017
+043784,Emil Rott,Bern,1879,Lausanne,1896,direkt,1880 Bundesgerichtsschreiber in Lausanne,bern:1879-einwohner-236-050,lausanne:1896-einwohner-181-054
+043785,Viktor Merz,Bern,1895,Lausanne,1907,direkt,1896 Bundesgerichtsschreiber in Lausanne,bern:1895-einwohner-237-051,lausanne:1907-einwohner-196-056
+046271,Adolf Jöhr,Bern,1906,Zürich,1914,direkt,1907 Generalsekretär der Nationalbank,bern:1906-einwohner-259-006,zuerich:1914-einwohner-287-016

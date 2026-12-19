@@ -119,6 +119,7 @@ def civil_of(text: str) -> str:
         return "ledig"
     return "verheiratet" if MARRIED_MARK.search(text) else ""
 RAW: dict[str, str] = {}        # Telefonbuch-Eintrag → Zusatz und Strasse, wie gedruckt
+OFFICE: set[str] = set()        # Einträge aus Behördenverzeichnissen: ein Amt, kein Wohnort
 PLACE: dict[str, str] = {}      # Eintrag → Strasse und Zusatz ohne das erste Glied (meist der Beruf)
 MUNI_CANTON: dict[str, str] = {}
 AB_TEL: dict[str, str] = {}     # Adressbuch-Eintrag → gedruckte Telefonnummer («T 535», Lausanne)
@@ -165,6 +166,8 @@ def coords() -> tuple[dict[str, tuple[float, float]], dict[str, Counter]]:
             if r["street_name"]:
                 streets[m][street_of(r["street_name"])] += 1
     for r in iter_csv(NORM / "ab_entries"):
+        if r["kind"] == "behoerden":
+            OFFICE.add(r["id"])
         if r["alliance_name"]:
             ALLIANCE[r["id"]] = r["alliance_name"]
         if c := civil_of(f"{r['civil_status']} {r['forename']}") or ("verheiratet" if r["maiden_name"] else ""):
@@ -485,9 +488,12 @@ def checked_pairs(auth: dict, ents: dict[str, dict]) -> list[dict]:
     """Ortswechsel der am HLS-Artikel bestätigten Personen. Es zählen nur Einträge, die selbst
     bestätigt sind: in einer Einheit kann ein Namensvetter stehen (Emil Strub, Ingenieur in Bern ≠
     Commis in Zürich). Adressbuch-Einträge derselben Einheit, die zwischen den beiden geprüften Jahren
-    liegen, grenzen den Wechsel ein (Robert Maillart, Zürich schon 1901 statt 1902)."""
+    liegen, grenzen den Wechsel ein (Robert Maillart, Zürich schon 1901 statt 1902).
+    Behördenverzeichnisse zählen nicht: das Basler von 1862 führt auch den Bundesrat und den
+    eidgenössischen Schulrat (Alfred Escher, der nie in Basel wohnte)."""
     ok = {r["id"]: r["hls_id"] for r in open_csv(NORM / "ab_authority.csv")
-          if r["hls_id"] and r["hls_check"].startswith("bestätigt") and r["hls_id"] not in WRONG_CHECK}
+          if r["hls_id"] and r["hls_check"].startswith("bestätigt") and r["hls_id"] not in WRONG_CHECK
+          and r["id"] not in OFFICE}
     stays: dict[str, dict[int, set]] = defaultdict(lambda: defaultdict(set))
     unit: dict[tuple, str] = {}
     books: dict[str, set] = defaultdict(set)  # Einheit → Jahre im Adressbuch
