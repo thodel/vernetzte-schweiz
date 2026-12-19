@@ -692,22 +692,35 @@
   }
  },
  "Bern": {
-  "1861": {
-   "personen": 3914,
-   "erster_band": 3914,
+  "1860": {
+   "personen": 2999,
+   "erster_band": 2999,
    "nicht_erfasst": [],
    "zuzug_mit_heimatort": 0,
    "zuzug_ausland": 0,
    "bleibt_mit_heimatort": 0,
    "bleibt_ausland": 0
   },
+  "1861": {
+   "personen": 3914,
+   "neu_familie": 1317,
+   "bleibt": 1922,
+   "neu": 468,
+   "haushalt": 181,
+   "witwe": 26,
+   "nicht_erfasst": [],
+   "zuzug_mit_heimatort": 14,
+   "zuzug_ausland": 0,
+   "bleibt_mit_heimatort": 7,
+   "bleibt_ausland": 1
+  },
   "1862": {
    "personen": 3930,
-   "bleibt": 2598,
-   "neu_familie": 759,
+   "bleibt": 2725,
+   "neu_familie": 690,
    "witwe": 30,
-   "neu": 243,
-   "haushalt": 300,
+   "neu": 224,
+   "haushalt": 261,
    "nicht_erfasst": [],
    "zuzug_mit_heimatort": 4,
    "zuzug_ausland": 0,
@@ -899,10 +912,10 @@
   "1886": {
    "personen": 7884,
    "neu": 573,
-   "bleibt": 4526,
+   "bleibt": 4527,
    "haushalt": 279,
    "neu_familie": 2175,
-   "witwe": 331,
+   "witwe": 330,
    "nicht_erfasst": [],
    "zuzug_mit_heimatort": 4,
    "zuzug_ausland": 0,

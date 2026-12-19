@@ -88,10 +88,11 @@ Stand 17.12.2026: welche Prüfung je Band gelaufen ist, aus den Repos der Städt
 
 ## Bern
 
-39 Bände, 639 320 Einträge. 1899 ist auf Entscheid übernommen (adressbuecher-bern#4). «Ausgefallen»: Seiten, deren Lesung abbrach.
+40 Bände, 643 815 Einträge. 1899 ist auf Entscheid übernommen (adressbuecher-bern#4). «Ausgefallen»: Seiten, deren Lesung abbrach.
 
 | Band | Einträge | Stichprobe | Abgleich | ausgefallen | HLS | VS |
 |---|---|---|---|---|---|---|
+| 1860 | 4 495 | 75/80 (94 %) | – |  |  | ja |
 | 1861 | 6 434 | 16/20 (80 %) | – |  | 38 | ja |
 | 1862 | 6 700 | 16/20 (80 %) | – |  | 44 | ja |
 | 1863 | 6 738 | 18/20 (90 %) | – |  | 51 | ja |

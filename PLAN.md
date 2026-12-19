@@ -307,6 +307,9 @@ Verknüpfung und Bau laufen durch.
   `drop_quarter()` (link_ptt_ab.py, auch in cluster.py) lässt in Bern ein bekanntes Quartier vor dem Komma weg; folgt nur eine Ablage («Längg., Abl. Mtzg»), zählt das Quartier.
   Einheiten 1 309 507 → 1 295 216 (12 128 Berner Einheiten aus mehreren alten; Stichprobe 12, Seed 1912: 11 klar richtig, 1 schwach belegt), Telefonbuch Bern 44 481 → 44 616
   verknüpfte Einträge, Wanderungen 1 962 → 1 973.
+- ✔ 19.12.2026 **Bern 1860** (adressbuecher-bern 17c59e4: «Hand- und Adressbuch der Bundesstadt Bern», gemini-3.8-flash, Stichprobe 75 von 80): 4 495 Einträge
+  (Einwohner 3 067, Berufsregister 1 428). Einheiten 1 295 216 → 1 297 569; 1 825 Einheiten verbinden 1860 mit anderen Einträgen (Stichprobe 8, Seed 1860:
+  7 klar richtig, «v. Wattenwyl, C. A.» 1860 mit «C. R.» 1861 fraglich). Wanderungen 1 973 → 1 970. Zuzüge Bern 1861 jetzt gegen 1860 gerechnet.
 - Stand und Prüfungen je Adressbuch-Band: [docs/stand_baende.md](docs/stand_baende.md).
 - offen: Umzüge 1915–1937 warten auf die
   Neulesung der Telefonbücher.

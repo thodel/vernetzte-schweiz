@@ -428,7 +428,7 @@ Die Paarsuche oben sucht dieselbe Person an zwei Orten. Die Zuzüge fragen ander
 einem Band einer Stadt zum ersten Mal, und woher stammt er? Das geht nur, wo die Adressbücher den
 Heimatort nennen und mehrere Bände vorliegen, im Zeitfenster nur in **Aarau 1867–1913**
 (Gebäude- und Einwohnerlisten, bis 1899 rund 60 % der Personen mit Heimatort, 1901 24 %, 1913 35 %). **Zürich 1867–1914** hat
-mehrere Bände, aber keinen Heimatort: dort nur die Zuzüge selbst, ebenso in **Bern 1861–1914** (39 Bände) sowie
+mehrere Bände, aber keinen Heimatort: dort nur die Zuzüge selbst, ebenso in **Bern 1860–1914** (40 Bände) sowie
 **Baden und Lausanne** (je zwei Bände, 10 und 11 Jahre auseinander). **Basel 1862** kommt fertig gerechnet aus dem
 Basler Repo, mit dem Vorband 1850 vor dem Zeitfenster (unten); für die Bände 1865–1910 rechnet es noch keine Zuzüge. Die Seite zeigt alle sechs unter `#/wanderungen?v=zuzug`
 (Auswahl «Stadt»).
@@ -613,9 +613,9 @@ und 1850, die nicht eingelesen sind. Eine zweite Fassung der Regeln liefe ausein
 - Alle 7'463 Einträge haben ein Gegenstück in den Adressbuch-Einträgen und eine Einheit. Stichprobe im Basler Repo
   (30 Paare, Seed 2711): 27 plausibel, 3 unklar.
 
-### Bern 1861–1914 (ohne Heimatort)
+### Bern 1860–1914 (ohne Heimatort)
 
-Seit 17.12.2026 mit 39 Bänden: 1861–1879 in Fraktur (Gemini), dazu 1881, 1883/84, 1886, 1888, 1891, 1893, 1895, 1897, 1899–1912 und
+Seit 19.12.2026 mit 40 Bänden: 1860–1879 in Fraktur (Gemini; 1860 mit gemini-3.8-flash), dazu 1881, 1883/84, 1886, 1888, 1891, 1893, 1895, 1897, 1899–1912 und
 1914 sowie die Supplemente von 1894 und 1896, die vollständige Einwohnerverzeichnisse sind. 1899 liegt mit 77 % voll korrekten Einträgen unter der Schwelle von 80 % und ist auf Entscheid übernommen (adressbuecher-bern#4). Gerechnet wie
 Zürich (Hausnummer je Strasse, keine Quartiere), mit einer Umnummerierung 1882 («Die Häuser-Nummerirung in Bern»):
 Bei verknüpften Paaren stimmt die Hausnummer 1879→1883 in 9 von 2'640 Fällen, zwischen den Bänden 1861–1879 in
@@ -623,10 +623,12 @@ Bei verknüpften Paaren stimmt die Hausnummer 1879→1883 in 9 von 2'640 Fällen
 1883→1886 62 %. Über diese Grenze zählt die Hausnummer nicht, für «haushalt» gilt die Strasse (1883: 377 statt 3, mit den
 ausgeschriebenen Strassen 449).
 Der Heimatort steht bei rund 1 % der Einträge (1861 92 von 6'345); die Herkunft bleibt darum leer.
+Der Band 1860 nennt 2'999 Personen, 1861 schon 3'914; die Zuzüge 1861 (46 %) kommen zum grossen Teil vom grösseren Umfang.
 
 | Band | Vorband | Abstand | Personen | Zuzüge | davon Name neu | bleibt | witwe, haushalt | bleibt / Personen Vorband |
 |---|---|---|---|---|---|---|---|---|
-| 1862 | 1861 | 1 | 3'930 | 1'002 (25 %) | 243 | 2'598 | 330 | 66 % |
+| 1861 | 1860 | 1 | 3'914 | 1'785 (46 %) | 468 | 1'922 | 207 | 64 % |
+| 1862 | 1861 | 1 | 3'930 | 914 (23 %) | 224 | 2'725 | 291 | 70 % |
 | 1863 | 1862 | 1 | 3'891 | 693 (18 %) | 151 | 2'970 | 228 | 76 % |
 | 1864 | 1863 | 1 | 4'063 | 736 (18 %) | 149 | 3'069 | 258 | 79 % |
 | 1865 | 1864 | 1 | 4'056 | 628 (15 %) | 172 | 3'175 | 253 | 78 % |

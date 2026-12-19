@@ -58,6 +58,7 @@ e03e9bf3b3d,Q116992,Karl Schenk,1823,1895,004636,117227358,wahrscheinlich,stadt,
 e03ff1d9b8c,Q120279,Ludwig Hirzel,1838,1897,011660,116916567,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: seltener Name, Zeit passt, kein Beruf genannt",bern:1879-einwohner-187-021
 e041660fa1e,Q141609910,Carl Burckhardt,1805,1880,,,möglich,stadt,Basel-Bezug,,basel:1862-gebaeude-081-L040
 e042d99f908,Q1679241,Jakob Mosimann,1880,1967,006881,1047137593,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Sutter, Vorname und Beruf stimmen",basel:1909-einwohner-417-E049
+e043563f7a8,Q662344,Jakob Stämpfli,1820,1879,004635,117202827,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank",bern:1861-einwohner-132-039
 e0435fca4f9,Q78074837,Friedrich Wegmann,1832,1905,030991,139124780,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Schoch, Vorname und Beruf stimmen; Regel: Ehefrau Schoch stimmt; Regel: gleiche Adresse und gleicher Vorname wie ein belegter Eintrag",zuerich:1877-berufe-266-090
 e0439dc6dea,Q641957,Paul Cérésole,1832,1905,004287,116480238,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Anwaltsverzeichnis, gleiche Adresse wie «Ceresole-Secretan»",lausanne:1896-berufe-223-034
 e043dae96f6,Q15236011,Otto Hunziker,1841,1909,009032,117070181,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Professor, Rektor Industrieschule, Lehrer Kantonsschule",zuerich:1875-einwohner-093-054
@@ -313,7 +314,6 @@ e1b7501e0e9,Q77218559,Gustav Siber,1857,1924,030928,1081683325,wahrscheinlich,st
 e1b773a314d,Q122670,Eduard Thurneysen,1888,1974,010875,118622439,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Theologiestudium in Basel ab 1907, seltener Name",basel:1909-einwohner-608-E059
 e1b80cab8dd,Q20181084,Egbert Friedrich von Mülinen,1817,1887,027089,101397593,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Ehefrau von Mutach, Privatgelehrter, Gerechtigkeitsgasse",bern:1861-einwohner-118-042
 e1b832c8488,Q17305231,Albert Ursprung,1862,1935,003801,117315737,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Allianzname «Burger» = Ehefrau im HLS,lausanne:1907-einwohner-277-028
-e1b98fc4e48,Q125268,Eduard Blösch,1807,1866,004422,116203927,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Alt-Regierungsrat und Fürsprecher bis 1865,bern:1862-einwohner-093-009
 e1b9b5ee869,Q4024791,Friedrich von Wattenwyl,1852,1912,005668,1052644589,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Stadtoberförster 1887–1892, dann Regierungsrat, Marienstrasse 24",bern:1891-einwohner-281-012
 e1be583b1e7,Q28082980,Simon Simon,1857,1925,043542,1016974612,wahrscheinlich,stadt,am HLS-Artikel geprüft,bestätigt: Ingenieur-Topograf 1886 und 1889,basel:1886-einwohner-269-E057
 e1c08514dc4,Q16757492,Charles Kleiber,1875,1937,041261,143450174,wahrscheinlich,stadt,am HLS-Artikel geprüft,"plausibel: Bauzeichner, Lehre in Basel, vor Niederlassung in Moutier",basel:1897-einwohner-217-E050
@@ -397,7 +397,6 @@ e220fddc641,Q111248866,Hermann Hintermeister,1838,1901,030976,1080613277,wahrsch
 e222906e85f,Q3126967,Hans Jakob Oeri,1782,1868,022555,133225631,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Kunstmaler Hs. Jb. Oeri 1867, gestorben 1868 Zürich",zuerich:1867-einwohner-116-057
 e224486c8bb,Q136636728,Caspar Ott,1801,1880,030986,1080996591,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Ott-Trümpler, Ehefrau Trümpler, Part.",zuerich:1877-einwohner-157-030
 e226f70a473,Q2571824,Wilhelm Balmer,1865,1922,022139,125987471,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Vieillard, Vorname und Beruf stimmen",basel:1894-berufe-457-E051
-e22825cf4bb,Q78077074,Alexander von Tavel,1827,1900,048322,1052620183,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Burgerratsschreiber, Redaktor, Ehefrau von Wattenwyl",bern:1861-einwohner-136-014
 e228889750a,Q75298407,Charles Rudolphe Paravicini,1872,1947,014874,1068612789,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Rechtsstudent, Adresse des Vaters Paravicini-Bachofen",basel:1894-einwohner-273-E054
 e22a878ba7e,Q133371230,,1841,1912,,133710270,wahrscheinlich,stadt,Aarau-Bezug+Heimatort,,aarau:1879-gebaeude-007-E005
 e22cdc2c9de,Q96251917,Albert Benteli,1867,1944,041739,1080274081,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Ehefrau Kaiser, Druckereibesitzer, Effingerstrasse 10",bern:1895-einwohner-144-017
@@ -455,7 +454,6 @@ e26fb285e21,Q91942,Julius Kollmann,1834,1918,014437,116329645,wahrscheinlich,sta
 e2730871619,Q55675052,Theodor Odinga,1866,1931,003670,117095931,wahrscheinlich,stadt,HLS-Artikel bestätigt+HLS nennt Aarau+HLS-Heimatort+Heimatort,"bestätigt: Dr. phil. und Rektor der städtischen Mädchenschule Aarau, von Uster.",aarau:1892-gebaeude-075-L032
 e2739044667,Q94847929,Paul Steinmann,1885,1953,028952,117259330,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Burckhardt, Vorname und Beruf stimmen",basel:1910-einwohner-406-E038
 e273d74366e,Q96363147,Jules Dumur,1840,1920,023625,1068160683,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Allianzname «Buchmann» = Ehefrau im HLS,lausanne:1896-einwohner-076-088
-e2744587f1d,Q2061299,Paul Migy,1814,1879,004610,1052423884,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879",bern:1861-einwohner-117-042
 e2748075ca0,Q78074619,Otto Wanner,1867,1941,029541,1082210641,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Buchdrucker und Verleger des Badener Tagblatts,baden:1900-berufe-047-026
 e279328e750,Q1037983,Carl Friedrich Geiser,1843,1934,031355,116500905,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Professor und Privatdozent am Polytechnikum, Zeltweg 15",zuerich:1867-einwohner-084-017
 e27979edc93,Q138758593,Emil König,1871,1948,031916,,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Dr. phil. 1895, Promotion 1893 in Chemie",bern:1895-einwohner-217-006
@@ -495,7 +493,6 @@ e2aed2865c6,Q870322,Hermann Hubacher,1885,1976,022450,11870740X,wahrscheinlich,s
 e2b03ef6f65,Q5650681,Hans Rupe,1866,1951,045061,116708220,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Hagenbach, Vorname und Beruf stimmen",basel:1909-einwohner-496-E052
 e2b0f30a1f5,Q125230,Andreas Heusler,1834,1921,014802,118704389,wahrscheinlich,stadt,Basel-Bezug,"bestätigt: Regel: Ehefrau Sarasin, Vorname und Beruf stimmen; Regel: Ehefrau Sarasin stimmt; Ehefrau (andere Schreibung oder Lesefehler im Band) und Vorname",basel:1862-gebaeude-221-L021
 e2b2ecdcbe7,Q55194535,Johann Georg Müller,1800,1875,,137826141,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-386-L074
-e2b379745d9,Q94902838,Joseph Schild,1824,1866,032147,117265187,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Lehrer an der Kantonsschule Bern,bern:1863-einwohner-137-044
 e2b495e87b0,Q122535,Theodor Gohl,1844,1910,019854,132553066,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Architekt, seltener Name, nach St. Galler Amt bis 1891",bern:1893-berufe-305-033
 e2b4dab3522,Q96582,Max Wirth,1822,1900,031846,117412252,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Direktor des Eidg. Statistischen Bureaus ab 1864,bern:1865-einwohner-165-046
 e2b5b303105,Q2784923,Robert Briner,1885,1960,005918,1067744487,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: stud. jur., Waisenamtssekretär, gleiche Adresse",zuerich:1906-einwohner-085-023
@@ -509,6 +506,7 @@ e2bbfc9d41f,Q26943605,Julien Renevier,1847,1907,,1077453086,wahrscheinlich,stadt
 e2be225ac5f,Q1462563,Friedrich Trüssel,1873,1965,016630,117426385,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Fürsprecher, Oberrichter ab 1908",bern:1902-berufe-436-072
 e2be3f4f062,Q72049119,Theodor Felber,1849,1924,031267,1064888046,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Professor ETH, seltener Name, Zürich bis 1924",zuerich:1897-einwohner-163-036
 e2bec7de266,Q55843324,Eduard Schaer,1842,1913,032004,117100285,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Apotheker, Professor am Polytechnikum",zuerich:1875-berufe-227-031
+e2bedf8c304,Q41731961,Christian Müller,1816,1881,043664,119551403,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Apotheker in Bern bis 1881; gleiche Adresse und Beruf wie in den übrigen Einträgen,bern:1861-einwohner-118-053
 e2bf53bc79a,Q96322111,Johann Jakob Kern,1837,1915,041714,1080647759,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Kern-Attinger, Seidenzwirner, Ehefrau Attinger; gleiche Adresse und gleicher Vorname wie ein bestätigter Eintrag",zuerich:1877-einwohner-111-007
 e2c1a54800b,Q1428963,Joseph Friedrich Josenhans,1812,1884,010693,117183385,wahrscheinlich,stadt,am HLS-Artikel geprüft,bestätigt: Inspektor des Missionshauses,basel:1862-einwohner-365-L070
 e2c20790127,Q1649156,Josef Burgmeier,1844,1905,,,wahrscheinlich,stadt,Aarau-Bezug,,aarau:1892-gebaeude-018-L052
@@ -693,7 +691,6 @@ e3a8576ad37,Q118257,Emil Frey,1838,1922,003823,11883505X,wahrscheinlich,stadt,am
 e3ac7c1f26d,Q21033928,Eduard Balsiger,1845,1924,028140,103160345,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Leiter der Mädchenschule Bern ab 1891,bern:1891-einwohner-126-073
 e3acb39ccda,Q122552,Alfred Stern,1846,1936,027111,117274003,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Dr., Professor laut Eintragstext, Bern bis 1887",bern:1879-einwohner-255-041
 e3ad19c2485,Q80448827,Friedrich Gerber,1828,1905,010630,1049997956,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Pfarrer Nydegg, Direktor des Evangelischen Seminars Muristalden",bern:1863-einwohner-103-026
-e3ad8a7cc03,Q99305381,Samuel Steiner,1818,1882,032840,1052619541,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Müller und Gemeinderat, Matte 32",bern:1861-einwohner-133-054
 e3b00da8121,Q78070283,Jules Roulet,1849,1918,004358,1054260699,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Friedensrichter in Echallens,lausanne:1907-gemeinden-720-013
 e3b07e66724,Q110560705,Johann Alfred Keller,1876,1955,029611,1080647716,möglich,stadt,HLS nennt Aarau,ungeprüft,aarau:1899-einwohner-127-L042
 e3b0bc359ff,Q19187973,Eduard Blocher,1870,1942,011567,128388846,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Wigand, Vorname und Beruf stimmen; Regel: gleiche Adresse und gleicher Vorname wie ein belegter Eintrag",zuerich:1906-einwohner-071-009
@@ -769,6 +766,8 @@ e41453c48b5,Q124151,Adolf Frey,1855,1920,011796,116782544,möglich,stadt,HLS-Art
 e4171fcf578,Q76691,Adolf Fick,1829,1901,014356,118800000,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Professor Physiologie Zürich 1856-68,zuerich:1867-einwohner-080-036
 e417c9e5393,Q115675,Rudolf Wolf,1816,1893,028984,119160358,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Professor Astronomie, Sternwarte; Mathematiklehrer Kantonsschule 1859",zuerich:1877-einwohner-235-052
 e4180d0e251,Q136632161,Albert Huber,1863,1913,009031,1060405350,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Kaiser, Vorname und Beruf stimmen",zuerich:1906-einwohner-212-003
+e4190ae950a,Q23000785,Theodor Zeerleder,1820,1868,049078,132350963,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Architekt in Bern, gestorben 1868",bern:1861-berufe-146-037
+e41c0beb579,Q18626291,Johann August Weingart,1797,1878,004789,1037640918,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263,bern:1861-einwohner-140-033
 e41fb14d6d4,Q96261387,Wilhelm Bärwart,1857,1912,014791,1048064387,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Ehefrau Brunner, kaufmännischer Angestellter, bis zum Tod 1912; Kommis vor der Heirat 1888, seltener Name",basel:1886-einwohner-020-E032
 e42041f232a,Q2522310,Victor Emil Scherer,1881,1941,004681,126015465,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Advokat, Ehefrau Schneebeli; stud. jur., Adressen des Vaters Scherer-Fries; Ehefrau (andere Schreibung oder Lesefehler im Band) und Vorname",basel:1903-einwohner-437-E032
 e420c0e4efe,Q2419072,Theophil Passavant,1785,1864,010780,1048345092,wahrscheinlich,stadt,Basel-Bezug,bestätigt: Pfarrer St. Jakob 1830-41 = Pfarrer zu St. Jakob 1841; 1862 V.D.M. (im Ruhestand),basel:1862-gebaeude-182-L049
@@ -906,6 +905,7 @@ e4c85375116,Q2678863,Alfred Scheurer,1840,1921,004683,1063314275,wahrscheinlich,
 e4c8a6d0f91,Q138758593,Emil König,1871,1948,031916,,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Gymnasiallehrer, Direktor des Amts für Mass und Gewicht",bern:1896s-einwohner-100-055
 e4ca99ccf82,Q3057124,Ernest Perrier,1881,1958,003940,1058599097,wahrscheinlich,stadt,HLS-Artikel gelesen,plausibel: Student; studierte in Lausanne und Zürich Recht (lic. iur. 1905),lausanne:1907-einwohner-225-038
 e4cc86b9e3d,Q693588,Walter Hauser,1837,1902,003644,1051615984,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Bundesrat 1889–1902, Marienstrasse 17",bern:1891-einwohner-176-052
+e4ce1eb7313,Q78077074,Alexander von Tavel,1827,1900,048322,1052620183,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Burgerratsschreiber, Redaktor, Ehefrau von Wattenwyl",bern:1861-einwohner-136-014
 e4ce95aadcc,Q132229477,Fanny Ida Mina Frey,1872,1940,,,möglich,stadt,Aarau-Bezug,,aarau:1913-einwohner-158-L027
 e4d00a58648,Q125547191,Ferdinand Hangartner,1852,1909,,1342692608,wahrscheinlich,stadt,Aarau-Bezug+Heimatort+Beruf,,aarau:1888-einwohner-108-L036
 e4d0a110f3d,Q3166351,Jean-Jacques Mercier-de Molin,1859,1932,030802,1023724669,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Allianzname «de Molin» = Ehefrau im HLS,lausanne:1896-einwohner-141-043
@@ -913,6 +913,7 @@ e4d133e30ce,Q55847233,Emil Zürcher,1850,1926,003736,119320339,wahrscheinlich,st
 e4d18a1e78a,Q2172632,Rudolf Fisch,1856,1946,019721,118973231,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Ehefrau Schneider, Missionsarzt im Urlaub und Ruhestand",basel:1896-einwohner-108-E036
 e4d2094293e,Q24192527,Oskar Weber,1861,1930,031835,1047127474,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Architekt bei der eidgenössischen Baudirektion,bern:1893s-einwohner-183-050
 e4d21e6f67f,Q55851233,Friedrich Berchtold Haller,1844,1936,031904,136925456,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Ingenieurverzeichnis ohne Adresse, Initiale F",bern:1906-berufe-466-068
+e4d3fd285a5,Q96364075,Emmanuel Ludwig von Fellenberg,1811,1878,010985,1051905567,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger",bern:1862-einwohner-101-050
 e4d439d0097,Q14289777,Rudolf Rohr,1831,1888,004667,1052434525,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Regierungsrat 1872–1888, Junkerngasse",bern:1875-einwohner-236-038
 e4d5b5f0168,Q18019870,Eduard Wildbolz,1858,1932,024431,1057035793,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Kavallerieinstruktor und Waffenchef, Ehefrau Marcuard",bern:1881-einwohner-188-062
 e4d74c8b987,Q23661870,Paul Arbenz,1880,1943,031284,116317159,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Privatdozent Geologie, stud., gleiche Adresse",zuerich:1901-einwohner-043-010
@@ -926,7 +927,6 @@ e4e2a1a8d13,Q94908596,Albert Schädelin,1879,1961,010818,1061160580,wahrscheinli
 e4e2aa0fbbf,Q125315,Edmund von Steiger,1836,1908,004746,140298886,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Seltener Vorname, Zeit passt, Beruf nicht genannt",bern:1899-einwohner-323-048
 e4e3e2f2361,Q25525701,Karl Vorbrodt,1865,1932,044924,1089903227,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Commis Kirchg 21, Sohn Brunaustr",zuerich:1889-einwohner-338-044
 e4e63a10fbe,Q1235562,Alfred Kober,1885,1963,041609,1017150737,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Stähelin, Vorname und Beruf stimmen; Regel: Ehefrau Stähelin stimmt",basel:1909-einwohner-329-E049
-e4ec1942338,Q99305381,Samuel Steiner,1818,1882,032840,1052619541,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Müller und Gemeinderat, Matte 32",bern:1873-einwohner-230-012
 e4ec4c6c6ce,Q55194535,Johann Georg Müller,1800,1875,,137826141,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-386-L086
 e4ec70fc9b2,Q55843255,Johann Jakob Müller-Pack,1825,1899,041404,137860633,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Pack, Vorname und Beruf stimmen; Regel: Ehefrau Pack stimmt; Regel: gleiche Adresse und gleicher Vorname wie ein belegter Eintrag",basel:1887-einwohner-211-E073
 e4ec7ea116c,Q121761572,Johann Caspar Ulrich,1796,1883,015797,1049274903,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: a. Oberrichter und Buchdruckereibesitzer,zuerich:1875-einwohner-195-049
@@ -982,6 +982,7 @@ e537f07802e,Q1465603,Fritz Barth,1856,1912,010516,116063386,wahrscheinlich,stadt
 e53861a6ff3,Q110557027,Hermann Liechti [Liechty],1871,1952,031504,106499296X,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Eisenbahningenieur in Bern, Stelle beim Eisenbahndepartement im Artikel nicht genannt",bern:1912-berufe-561-064
 e53aa5e4fda,Q55194535,Johann Georg Müller,1800,1875,,137826141,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-386-L030
 e543d0ab5d7,Q1114730,Hermann Hitzig,1843,1918,045959,116917563,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Steiner, Vorname und Beruf stimmen; Regel: gleiche Adresse und gleicher Vorname wie ein belegter Eintrag",zuerich:1895-einwohner-226-095
+e543d4d3b71,Q78074711,Bernhard Friedrich von Wattenwyl,1801,1881,049138,1052642411,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Ehefrau de Portes, gestorben 1881",bern:1861-einwohner-139-043
 e544e042e86,Q118243,Edmund Schulthess,1868,1944,003791,118762281,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Bundesrat ab 1912,bern:1912-einwohner-426-050
 e5459bb4cc8,Q139228057,,1823,1867,,1020723718,wahrscheinlich,stadt,Basel-Bezug+Beruf,,basel:1862-gebaeude-158-L009
 e549b9416d4,Q1647505,Heinrich Fierz,1813,1877,003630,103105816,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Seide/Baumwolle, gleiche Adresse Zürichbergstr 8",zuerich:1875-einwohner-052-056
@@ -1073,7 +1074,6 @@ e5af79d09ed,Q15454250,Casimir Mösch,1827,1898,031991,101193831,wahrscheinlich,s
 e5b11ac2759,Q1372488,Eugen Fahrländer,1844,1917,023669,1051067766,möglich,stadt,Aarau-Bezug+Beruf,"zweifelhaft: Dipl. Ingenieur, von Aarau, geboren und gestorben in Aarau, militärische Kommandos nur im Nebenamt; Wohnsitz und Tätigkeit in Aarau 1888–1899 nennt der Artikel aber nicht (nur Topograph. Bureau in Bern).",aarau:1913-einwohner-154-L047
 e5b4426e863,Q94575037,,1871,1951,029594,1089124600,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Furrer, Vorname und Beruf stimmen; Regel: Ehefrau Furrer stimmt",zuerich:1913-berufe-678-001
 e5b48dee0c3,Q33026838,Marie Butts,1870,1953,,1347232931,wahrscheinlich,stadt,von Hand geprüft,plausibel: Englischlehrerin an der Ecole Vinet,lausanne:1896-einwohner-046-044
-e5b4b599295,Q23000785,Theodor Zeerleder,1820,1868,049078,132350963,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Architekt in Bern, gestorben 1868",bern:1861-berufe-146-037
 e5b64018526,Q1155962,Josef Zemp,1869,1942,022710,11697933X,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Bossard, Vorname und Beruf stimmen; Regel: gleiche Adresse und gleicher Vorname wie ein belegter Eintrag",zuerich:1905-einwohner-487-011
 e5b6c290626,Q94912659,Hermann Kurz,1880,1933,046049,12460272X,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Kaufmann, Fabrikant im Elternhaus des Wichsefabrikanten Friedrich Kurz; Firma für chemische Produkte, zuerst im Elternhaus",basel:1901-einwohner-269-E022
 e5b6e0367b4,Q1329130,Elias Schrenk,1831,1913,010833,118761749,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Prediger der Evangelischen Gesellschaft Bern 1879–1886,bern:1881-einwohner-169-009
@@ -1220,6 +1220,7 @@ e677f0a1169,Q15433495,Alfred Brüstlein,1853,1924,004436,116751940,wahrscheinlic
 e67a8f55a41,Q1539755,Gottlieb Berger,1826,1903,004416,1051818982,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Fürsprech 1879, Grossrat 1877–1882, Wohnsitz Bern nicht belegt",bern:1879-einwohner-146-014
 e67b8ad1c76,Q19347695,Gottfried Huber-Pestalozzi,1877,1966,048972,102084106,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Huber-Pestalozzi, Arzt Urologie, Ehefrau Pestalozzi; gleiche Adresse und gleicher Vorname wie ein bestätigter Eintrag",zuerich:1911-berufe-643-055
 e67bae89263,Q23639398,Albert von Rütte,1825,1903,032003,134144813,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Pfarrer im Ruhestand, Ehefrau Bitzius",bern:1899-einwohner-298-033
+e67be0d9614,Q2061299,Paul Migy,1814,1879,004610,1052423884,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Regierungsrat 1854–1870, Oberrichter 1875–1879",bern:1861-einwohner-117-042
 e67c83b0560,Q1597215,Heinrich Fick,1822,1895,015802,118683535,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Advokat, Professor Hochschule Zürich, 6 Rennweg 313 wie Bruder",zuerich:1875-berufe-225-003
 e67f559ab96,Q124822,Ernst Rüdin,1874,1952,014607,119133407,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Arzt 1900 Lenggstr 31, Assistent Burghölzli",zuerich:1900-einwohner-379-005
 e67fb1e7cfd,Q55196811,Carl Hess,1859,1912,047528,128665785,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: stud. phil., wohnt beim Vater Wahrmund Hess",basel:1880-einwohner-107-E047
@@ -1286,6 +1287,7 @@ e6c35795b59,Q96281560,Anton Camenzind,1825,1888,005227,1053322666,möglich,stadt
 e6c42030ce1,Q1406385,Rudolf Sprüngli,1816,1897,030907,129429856,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Marktg 5 oder Schokoladefabrik, evtl. Sohn",zuerich:1885-einwohner-264-020
 e6c8f88ebb8,Q112551863,Adolf Ritter,1850,1906,046210,1080108416,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Pfarrer Adolf Ritter in Zürich; gleiche Adresse und gleicher Vorname wie ein bestätigter Eintrag,zuerich:1878-berufe-293-032
 e6cbbece5d2,Q106819843,Karl Dürr,1875,1928,022740,1116875527,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Metallarbeitersekretär, hauptamtlicher Gewerkschafter",bern:1910-einwohner-209-046
+e6cca44e202,Q96322144,Johann Rudolf Koch,1832,1891,032034,1046079204,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Mathematiklehrer an Realschule und Gymnasium Bern,bern:1861-einwohner-108-059
 e6cd064eb2e,Q55845142,Edgar Munzinger,1847,1905,047537,117741760,wahrscheinlich,stadt,am HLS-Artikel geprüft,bestätigt: Musiklehrer in Basel,basel:1902-einwohner-347-E010
 e6cdb7d8599,Q47035104,Wilhelm Wartmann,1882,1970,027784,1055476768,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Konservator Kunsthaus, Allianzname Ruch passt zur Ehefrau",zuerich:1913-einwohner-592-025
 e6cef88bff3,Q137331709,Leonhard von Muralt,1806,1891,048216,121987051,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Arzt und Augenarzt, Rämistr 18; gleiche Adresse und gleicher Vorname wie ein bestätigter Eintrag",zuerich:1867-berufe-153-013
@@ -1630,7 +1632,6 @@ e8acc074c0b,Q15432162,Ida Somazzi,1882,1963,009076,1060405598,wahrscheinlich,sta
 e8ae6a9833e,Q2571798,Wilhelm Bachofen,1841,1922,,1208663275,wahrscheinlich,stadt,Basel-Bezug,,basel:1862-einwohner-320-L066
 e8b1789266b,Q110550963,Maria Tabitha Schaffner,1863,1932,009379,104713912X,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Lehrerin, Assistentin des Gewerbeinspektorats, Byfangweg 10",basel:1884-einwohner-236-E058
 e8b17d4f65a,Q2666503,August von Gonzenbach,1808,1887,004509,116772913,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: alt Grossrat, 1886 noch lebend, Bürger von Bern",bern:1886-einwohner-119-020
-e8b7a6148eb,Q685189,Johann Ulrich Schiess,1813,1883,004158,117230510,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Bundeskanzler 1848–1881,bern:1861-einwohner-128-001
 e8ba2114982,Q2958546,Charles Bessières,1826,1901,030705,1080376364,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Rentner, bis 1889 Bankier",lausanne:1896-einwohner-029-005
 e8baaed79c9,Q57228,Ferdinand Georg Frobenius,1849,1917,043117,119045605,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Professor am Polytechnikum ab 1875,zuerich:1884-einwohner-091-036
 e8bab12ded8,Q87392801,Franz Fröhlich,1849,1912,,1055138862,wahrscheinlich,stadt,Aarau-Bezug+Heimatort,,aarau:1879-gebaeude-037-E011
@@ -1660,7 +1661,6 @@ e8de636c5d6,Q94943377,Rudolf Philippi,1835,1903,005948,138548072,wahrscheinlich,
 e8e07288ec7,Q1036648,Carl Abegg,1860,1943,032290,1080249087,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Stockar, Vorname und Beruf stimmen; Regel: gleiche Adresse und gleicher Vorname wie ein belegter Eintrag",zuerich:1894-einwohner-027-032
 e8e16802ecc,Q96281192,Charles Burnier,1860,1929,043751,1044304960,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Allianzname «de Warrand» = Ehefrau im HLS,lausanne:1896-einwohner-045-064
 e8e190a671d,Q136636187,Johann Anton Neff,1853,1901,005550,1054432651,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Pächter eines Staatsguts in Basel, Ehefrau Dörig",basel:1897-einwohner-459-E049
-e8e1abffbdf,Q78074711,Bernhard Friedrich von Wattenwyl,1801,1881,049138,1052642411,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Ehefrau de Portes, gestorben 1881",bern:1861-einwohner-139-043
 e8e2676fbec,Q58466000,Friedrich Hennings,1838,1922,030141,135906474,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Ingenieur, später Professor am Polytechnikum Zürich",zuerich:1888-einwohner-134-004
 e8e81c5b31e,Q77512,Heinrich Weber,1842,1913,031705,1012808513,möglich,stadt,Geburtsort weicht ab,ungeprüft,aarau:1884-einwohner-053-L023
 e8e84520f13,Q78061277,Emma Eichenberger,1888,1962,024677,119424363,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Lehrerin in Zürich, Traubenstr 1",zuerich:1913-einwohner-147-020
@@ -1730,6 +1730,7 @@ e944e3903d0,Q55882284,Samuel Scherz,1842,1932,023071,12678020X,wahrscheinlich,st
 e944f69554e,Q78067292,Alois Muri,1879,1971,031821,1068611111,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: «empl. au téléphone»,lausanne:1907-einwohner-210-032
 e9450f88f54,Q110226679,Carl Täuber,1864,1945,046369,130161217,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Brown, Vorname und Beruf stimmen; Regel: gleiche Adresse und gleicher Vorname wie ein belegter Eintrag",zuerich:1905-einwohner-431-085
 e945744de14,Q96322300,Ernst Werner Krebs,1854,1937,012046,1089345895,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Sekretär des Gewerbevereins, Kantonsrat Zürich 1890–93",zuerich:1887-einwohner-197-042
+e945fb03f28,Q110576388,Rudolf Emanuel von Wurstemberger,1808,1876,024448,1023517167,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials,bern:1861-einwohner-142-042
 e946c870722,Q23060103,Johannes Schnell,1812,1889,015838,116840048,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,"bestätigt: Regel: Ehefrau Riggenbach, Vorname und Beruf stimmen; Regel: Ehefrau Riggenbach stimmt; Regel: gleiche Adresse und gleicher Vorname wie ein belegter Eintrag; Professor und Zivilgerichtspräsident, Ehefrau Riggenbach",basel:C01023-1862
 e947e223cb4,Q131583308,Samuel Merian,1803,1875,,1089904991,möglich,stadt,Basel-Bezug (Namensvetter im Band),,basel:1862-einwohner-381-L009
 e94aa1d7744,Q66686818,Rudolf Albert Koechlin,1859,1927,043706,124304052,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Hoffmann, Vorname und Beruf stimmen; Regel: Ehefrau Hoffmann stimmt",basel:1887-einwohner-164-E063
@@ -1776,6 +1777,7 @@ e979c37c4a0,Q78070738,Johann Jakob Schäublin,1822,1901,046156,123237890,wahrsch
 e97b4d06cc4,Q96413707,Harald Woker,1883,1944,023125,1175499900,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Fürsprecher in Bern, seltener Name",bern:1911-berufe-530-011
 e97bcf9e158,Q78057187,Gottfried Bangerter,1847,1923,004411,1020252103,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Fabrikant und Nationalrat, gestorben in Bern",bern:1900-einwohner-152-033
 e97c42cc0d3,Q96411180,Ferdinand Virieux,1855,1924,004864,1054265275,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Staatsrat, früher Anwalt",lausanne:1896-berufe-223-073
+e97c9387e65,Q99305381,Samuel Steiner,1818,1882,032840,1052619541,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Müller und Gemeinderat, Matte 32",bern:1861-einwohner-133-054
 e97c9e40d8a,Q30332128,Aymon de Crousaz,1835,1909,044534,1047094541,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Staatsarchivar,lausanne:1896-einwohner-065-068
 e97cf171311,Q27888274,Rudolf Maeglin,1892,1971,022508,11160947X,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Student, wohnt bei der Mutter Mäglin-Lindenmeyer, Schützenmattstrasse 16",basel:1913-einwohner-293-E042
 e97dd6c8e2c,Q11918125,Eduard Munzinger,1831,1899,046111,135251478,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Musikdirektor, Chorleiter in Zürich 1864-65",zuerich:1867-berufe-189-065
@@ -1874,7 +1876,6 @@ e9e4edaff10,Q138758637,Benjamin Sieber,1839,1908,032149,,wahrscheinlich,stadt,am
 e9e7bdf5cc4,Q111779716,Albert Reichen,1864,1929,013515,1051817005,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Commis 1885, in Zürich ab 1883",zuerich:1888-einwohner-239-090
 e9ea4277a43,Q678568,Victor Ruffy,1823,1869,004364,1046592378,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Bundesrat, gestorben Dezember 1869 in Bern",bern:1870-einwohner-203-001
 e9ef1661094,Q17352830,Jakob Heusser-Staub,1862,1941,030921,118854259,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Staub, Vorname und Beruf stimmen; Regel: gleiche Adresse und gleicher Vorname wie ein belegter Eintrag",zuerich:1903-einwohner-204-003
-e9ef910c94b,Q110576388,Rudolf Emanuel von Wurstemberger,1808,1876,024448,1023517167,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: eidgenössischer Oberst und Verwalter des Kriegsmaterials,bern:1861-einwohner-142-042
 e9efa2fdc1d,Q55675620,Carl Futterer,1873,1927,020577,118694367,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: stud. jur., Steinentorstrasse 30, wie im Artikel; gleiche Adresse, lückenlos anschliessend, ledig",basel:1894-einwohner-114-E025
 e9efdb16fb5,Q18237964,Ernst Buss,1843,1928,010559,135706750,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Müller, Vorname und Beruf stimmen",basel:1880-einwohner-048-E058
 e9f03d6f4e3,Q63481367,Alfred Schmid,1884,1946,014629,1025409566,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Arzt in Bern, Staatsexamen 1910",bern:1911-einwohner-408-061
@@ -2009,6 +2010,7 @@ eaaa8f08c3c,Q91158,Karl August Auberlen,1824,1864,010509,116376422,wahrscheinlic
 eaab3a2173a,Q27662066,Friedrich Siebenmann,1852,1928,014642,117339180,möglich,stadt,Aarau-Bezug,ungeprüft,aarau:1879-gebaeude-015-E021
 eaac1268476,Q55196811,Carl Hess,1859,1912,047528,128665785,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Ehefrau Rüetschi, Organist am Berner Münster",bern:1883-einwohner-121-026
 eaacbe6a4f9,Q94940311,Wilhelm Barth,1869,1934,027689,120350033,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Vidal, Vorname und Beruf stimmen",basel:1910-einwohner-042-E105
+eaadadd474a,Q685189,Johann Ulrich Schiess,1813,1883,004158,117230510,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Bundeskanzler 1848–1881,bern:1861-einwohner-128-001
 eaae7cccb98,Q1730951,Louis Chamorel,1879,1966,004288,105362512X,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Landwirt in Les Posses bei Bex,lausanne:1907-gemeinden-678-118
 eaae899990c,Q139013475,,1828,1900,,1089911521,möglich,stadt,Basel-Bezug+Basler Amt (Namensvetter im Band),,basel:C00030-1862
 eab0616d405,Q96364126,Marc Folletête,1865,1926,013610,1058877992,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Oberrichter 1903–1912, danach Professor, seltener Name",bern:1903-einwohner-197-016
@@ -2140,7 +2142,6 @@ eb56faedf34,Q55677444,Emil Faesch,1865,1915,019838,135932467,wahrscheinlich,stad
 eb581d496ce,Q21516887,Jakob,1829,1894,028861,1090007590,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Meyer, Vorname und Beruf stimmen; Regel: Ehefrau Meyer stimmt",zuerich:1886-einwohner-156-013
 eb589c85cdb,Q99196642,Hermann Schlatter,1873,1953,024744,125441401,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Buchdrucker in Bern bis um 1900,bern:1899-einwohner-306-019
 eb5b3deb079,Q1288463,Eduard Gerlich,1836,1904,045914,1047604701,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Professor Ingenieurschule Polytechnikum, Zeltweg; gleiche Adresse und gleicher Vorname wie ein bestätigter Eintrag",zuerich:1877-einwohner-068-042
-eb5cd58cdec,Q96364075,Emmanuel Ludwig von Fellenberg,1811,1878,010985,1051905567,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Ehefrau Wild, gewesener Zuchthausprediger",bern:1862-einwohner-101-050
 eb5e6c1c7d3,Q78512154,Adolf Jöhr,1878,1953,046271,137727569,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Generalsekretär, Generaldirektor Nationalbank, Kreditanstalt",zuerich:1914-einwohner-287-016
 eb5ef4ccd6e,Q15122206,Eugène Failletaz,1873,1943,030752,12956706X,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Allianzname «Ravey» = Ehefrau im HLS,lausanne:1907-einwohner-115-072
 eb606431636,Q123861,Johann Jakob Bachofen,1815,1887,011480,118505645,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,"bestätigt: Regel: Ehefrau Burckhardt, Vorname und Beruf stimmen; Regel: Ehefrau Burckhardt stimmt; Regel: gleiche Adresse und gleicher Vorname wie ein belegter Eintrag; Dr. iur. 1837, Prof. 1841 = «J. U. Dr» 1841. Tuchscherer, Traiteur und Bachofen-Brenner sind andere Personen (∞ erst 1865 Burckhardt)",basel:C00020-1862
@@ -2195,6 +2196,7 @@ eb9f7ddf36b,Q72048809,Ferdinand Porchet,1878,1951,004870,12666062X,wahrscheinlic
 eba07dd11ca,Q138758582,Arnold Härry,1884,1967,042107,1064725406,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Ingenieur, Sekretär SIA in Zürich 1910–15",zuerich:1911-einwohner-226-081
 eba3fc61369,Q118948,Alfred Friedrich Bluntschli,1842,1930,019827,119074206,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Architekt, gleiche Zeit und Adresse",zuerich:1883-einwohner-041-003
 eba494f6bb7,Q138758649,Jules Zimmermann,1873,1960,025372,,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Modellschreiner, wohnt bei Mutter Zimmermann-Eser",basel:1896-einwohner-435-E011
+eba9125589b,Q125268,Eduard Blösch,1807,1866,004422,116203927,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Alt-Regierungsrat und Fürsprecher bis 1865,bern:1862-einwohner-093-009
 eba9d46d2a1,Q2040441,Otto Schlaginhaufen,1879,1973,044205,118945149,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Professor Anthropologie, Ehefrau Wild",zuerich:1912-einwohner-485-065
 ebaa1a09554,Q96454335,Jean Baup,1880,1955,004877,1053303807,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Student; Rechtsstudium in Lausanne bis 1909,lausanne:1907-einwohner-035-076
 ebaa70da648,Q55847139,Nikolaus Wassilieff,1857,1920,014786,1013368207,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Dr. med. 1887 in Bern, ab 1890 Arbeitersekretär",bern:1888-einwohner-242-049
@@ -2311,10 +2313,8 @@ ec2a311d78f,Q5535844,Georg von Wyß,1816,1893,027128,117349569,wahrscheinlich,st
 ec2d1ee524c,Q5889391,Gustav Schneider,1834,1900,,1012394786,wahrscheinlich,stadt,Basel-Bezug+Beruf,,basel:1862-einwohner-404-L092
 ec31ec71c76,Q15818696,Gustave Falconnier,1845,1913,,1164479474,wahrscheinlich,stadt,von Hand geprüft,bestätigt: Architekt in Nyon,lausanne:1907-gemeinden-815-011
 ec32d8070d4,Q98809190,René Bonnard,1882,1949,,1177960664,wahrscheinlich,stadt,von Hand geprüft,bestätigt: Architekt,lausanne:1907-berufe-315-011
-ec33f9ced0c,Q1288550,Eduard Güder,1817,1882,010651,141578815,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Pfarrer an der Nydeggkirche 1855–1882,bern:1868-einwohner-143-051
 ec34f4fbb86,Q17486659,August Suter,1887,1965,049744,104500474X,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Buchbinder, wohnt bei der Mutter Suter-Schaub, St. Alban-Vorstadt 44; Kunstmaler, gleiche Adresse wie die Mutter Suter-Schaub",basel:1908-berufe-684-E006
 ec36aefb5b8,Q1493750,Robert Billeter,1857,1917,003609,1051423260,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Robert Billeter Kaufmann, Linthescherg 15 wie Gruppe 4",zuerich:1878-einwohner-031-087
-ec3743521c0,Q136637806,Johann Karl Meyer,1819,1885,024056,1068604921,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Oberzollsekretär, 1864–1872 Oberzolldirektor; Direktor der Bern-Luzern-Bahn und Oberst, Bundesgasse 226",bern:1861-einwohner-117-007
 ec377090871,Q1471617,Frédéric Rouge,1867,1950,022613,1025264541,wahrscheinlich,stadt,HLS-Artikel gelesen,plausibel: Maler in Aigle; im HLS seit 1903 in Ollon,lausanne:1907-gemeinden-674-091
 ec3821c33fd,Q101328,Gustav Volkmar,1809,1893,010899,118769146,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: seltener Name, in Zürich seit 1850er",zuerich:1875-einwohner-198-053
 ec38b43b50a,Q55851233,Friedrich Berchtold Haller,1844,1936,031904,136925456,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Ingenieurverzeichnis ohne Adresse, Initiale F",bern:1912-berufe-561-022
@@ -2323,7 +2323,6 @@ ec3aa4bd1ce,Q110521925,Johann Sommer,1852,1933,048781,1081684593,wahrscheinlich,
 ec3acdda371,Q78064583,Alfred Jaton,1862,1936,004329,1053877331,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Grossrat in Morges,lausanne:1907-gemeinden-776-039
 ec3ca84fd2e,Q35109253,Carl Diethelm Meyer,1840,1884,022524,1038716233,möglich,stadt,Heimatort,ungeprüft,aarau:1869-gebaeude-019-E029
 ec3f4aa8344,Q3144822,Hélène Monastier,1882,1976,023038,1020305622,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Lehrerin an der Ecole Vinet,lausanne:1907-berufe-393-048
-ec407aa4531,Q57356825,Adolf Vogt,1823,1907,048320,117467197,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Arzt und Professor, Marktgasse, Spitalgasse, Falkenplatz 14",bern:1861-einwohner-138-018
 ec41dc77007,Q94921304,Ferdinand Curti,1836,1921,005435,1066273332,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Direktor Strafanstalt Zürich 1891–1920,zuerich:1892-einwohner-116-017
 ec42c49031f,Q546965,Eduard von Steiger,1881,1962,004645,129967262,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Anwaltskanzlei in Bern ab 1909, Waisenhausplatz 4",bern:1905-berufe-434-060
 ec4682e54a3,Q133087704,,1856,1927,,1073419371,wahrscheinlich,stadt,Aarau-Bezug,,aarau:1913-gebaeude-047-L045
@@ -2385,6 +2384,7 @@ ec93b8a3bb6,Q96321694,August Herter,1852,1929,022994,1124567402,wahrscheinlich,s
 ec9460a11e0,Q78057490,Auguste Bernus,1844,1904,011041,1055219374,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau de Pressensé Pressensé, Vorname und Beruf stimmen",basel:1883-einwohner-028-E005
 ec950c70881,Q78067200,Eduard Ludwig Gabriel von Müller,1815,1892,042516,1049805836,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Gemischt: nur Zeilen Dr. jur. (Hofwyl), Laupenstrasse und Villette",bern:1886-einwohner-156-077
 ec9617741d6,Q1451056,François Guisan,1880,1953,016251,102019665,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: «étudiant», im HLS seit 1905 Dr. iur.",lausanne:1907-einwohner-146-067
+ec96d6d2457,Q94902838,Joseph Schild,1824,1866,032147,117265187,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Lehrer an der Kantonsschule Bern,bern:1863-einwohner-137-044
 ec96f3c058a,Q94847813,Felix Burckhardt,1883,1962,031420,117161233,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Student, wohnt beim Vater Albert Burckhardt-Finsler, Schaffhauserrheinweg 55",basel:1904-einwohner-085-E021
 ec984d65b58,Q55675500,Henri Evert Dufour,1852,1910,028810,117660582,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Allianzname «Bergier» = Ehefrau im HLS,lausanne:1896-einwohner-076-029
 ec988267122,Q94908744,Carl Emil Lang,1876,1963,043898,118972901,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Commis Emil Karl Lang, ab 1897 bei Schmid und Francke",bern:1900-einwohner-260-051
@@ -2445,6 +2445,7 @@ ecd6f467c79,Q108201633,Albert Huber,1847,1917,014803,1016389035,wahrscheinlich,s
 ecd9fdc1de1,Q2590860,Auguste Cornaz,1834,1896,004461,1052024203,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Allianzname «Maillardet» = Ehefrau im HLS,lausanne:1896-einwohner-060-002
 ecdafe5d7d4,Q110557027,Hermann Liechti [Liechty],1871,1952,031504,106499296X,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Eisenbahningenieur in Bern, Stelle beim Eisenbahndepartement im Artikel nicht genannt",bern:1910-berufe-493-021
 ecdb17ee2ac,Q94904391,Ludwig Friedrich Kurz,1819,1882,005659,1052361145,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Regierungsrat und Ratsschreiber, Postgasse 49",bern:1863-einwohner-119-012
+ecdce411055,Q57356825,Adolf Vogt,1823,1907,048320,117467197,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Arzt und Professor, Marktgasse, Spitalgasse, Falkenplatz 14",bern:1861-einwohner-138-018
 ecde8828928,Q17479614,Max Ulrich Schoop,1870,1956,031663,1055127186,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Max Ulrich Schoop, Elektrotechniker, Metallisierung; Ingenieur Ulrich M. Schoop, Gladbachstr 11; gleiche Adresse und gleicher Vorname wie ein bestätigter Eintrag",zuerich:1896-einwohner-484-058
 ece11e6f076,Q15805984,Dietrich Holzach,1836,1905,,,möglich,stadt,Aarau-Bezug (Namensvetter im Band),,aarau:1892-einwohner-119-L018
 ece26211b82,Q110557027,Hermann Liechti [Liechty],1871,1952,031504,106499296X,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Eisenbahningenieur in Bern, Stelle beim Eisenbahndepartement im Artikel nicht genannt",bern:1914-berufe-583-042
@@ -2525,6 +2526,7 @@ ed3869c9073,Q15720392,Naum Reichesberg,1867,1928,023060,116399600,wahrscheinlich
 ed3a6d7b61e,Q94944512,Ernst Fritzsche,1883,1971,014371,143979906,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: stud. med., Staatsexamen 1906 Zürich",zuerich:1906-einwohner-143-057
 ed3abc9d8f8,Q75743624,Heinrich Meili-Wapf,1860,1927,019899,1046847627,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Architekt 1887, später Luzern",zuerich:1887-einwohner-233-020
 ed3b7d95ab8,Q122742,Rodolphe Lindt,1855,1909,030995,129429929,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Schokoladefabrikant in der Matte, Direktor Lindt & Sprüngli",bern:1881-berufe-202-040
+ed3bef0ec08,Q99305381,Samuel Steiner,1818,1882,032840,1052619541,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Müller und Gemeinderat, Matte 32",bern:1873-einwohner-230-012
 ed3d433a39b,Q761032,August Buxtorf,1877,1969,028795,117189847,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Dr. phil., Ehefrau Burckhardt; stud. phil. 1900/01, Elternhaus Buxtorf-Rupp",basel:1900-einwohner-084-E028
 ed3d54b6130,Q66600,Karl Joseph Eberth,1835,1926,014344,118906232,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Professor Universität und Tierarzneischule Zürich,zuerich:1877-einwohner-048-041
 ed3fabce2ce,Q121761398,Johann Jakob Zeller,1806,1879,032394,1082222879,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Seidenfärberei Zeller, Niederdorf",zuerich:1867-einwohner-150-010
@@ -2708,7 +2710,6 @@ ee25961bdd4,Q107044261,Peter Feddersen,1812,1874,041601,1047348632,wahrscheinlic
 ee283a4fee2,Q55679758,Samuel Minder,1782,1868,007178,1018676996,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,"bestätigt: Regel: Ehefrau Merian, Vorname und Beruf stimmen; Regel: Ehefrau Merian stimmt; Kleinrat 1830-58 = Rathsherr 1841/50; Meister zu Schmieden 1834-63; ∞ Merian = Minder-Merian 1862",basel:C00781-1862
 ee2b6c3530a,Q78058551,Louis Henri Bornand,1862,1927,005025,107659221X,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Untersuchungsrichter («juge informateur») in Lausanne,lausanne:1896-berufe-261-033
 ee2c3f78bbc,Q107000170,August Brenner,1879,1946,005958,1048084655,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Advokat in Basel ab 1907; Rechtsstudent, gleiche Adresse Petersgraben 49 wie der Advokat",basel:1901-einwohner-066-E059
-ee2ffcfb650,Q78067585,Hans Nobs,1873,1945,029684,1080996303,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Bäckermeister, dann Kindermehlfabrik Berna, Spitalgasse 6",bern:1901-berufe-426-082
 ee3143d98f2,Q2708870,Gustav Adolf Seiler,1875,1949,003840,1047139200,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Honegger, Vorname und Beruf stimmen; Regel: gleiche Adresse und gleicher Vorname wie ein belegter Eintrag",basel:1906-berufe-631-E046
 ee347c6c84b,Q19223021,Otto Flückiger,1881,1942,045906,117736708,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Steinmann, Vorname und Beruf stimmen",zuerich:1907-einwohner-144-056
 ee35459fbbc,Q78070543,Robert Rychner,1851,1922,030759,1081161434,wahrscheinlich,stadt,HLS-Artikel gelesen,plausibel: Ingenieurverzeichnis; andere Adresse,lausanne:1896-berufe-258-040
@@ -2765,9 +2766,9 @@ ee663634c1d,Q71029,Hermann Weyl,1885,1955,031708,118816624,wahrscheinlich,stadt,
 ee69db7b15b,Q1641554,Johann Hirter,1855,1926,004531,1052288634,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Ehefrauen Böhlen und Weber, Spedition und Kohlenhandlung Gurtengasse 3; gleiche Adresse und Beruf wie in den übrigen Einträgen",bern:1891-berufe-302-050
 ee6c151bb7b,Q6226098,Wilhelm Vischer,1833,1886,014818,117436828,wahrscheinlich,stadt,Basel-Bezug (Namensvetter im Band),plausibel: Ehefrau Heussler; laut HLS ab 1862 in Göttingen,basel:1862-einwohner-418-L109
 ee6c8ba7c40,Q20926473,Anton Reckziegel,1865,1936,028668,1072155451,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Kunstmaler, seltener Name, um 1898 nach Bern",bern:1901-berufe-466-061
+ee6e2660bc8,Q78067585,Hans Nobs,1873,1945,029684,1080996303,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Bäckermeister, dann Kindermehlfabrik Berna, Spitalgasse 6",bern:1901-berufe-426-082
 ee6faf044d0,Q117588,Alfred Vogt,1879,1943,014684,118768980,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Assistenzarzt, Weiterbildung zum Augenarzt in Basel",basel:1905-einwohner-560-E005
 ee6fc57360f,Q94754482,Wilhelm Vischer,1861,1928,014819,100791743,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Iselin, Vorname und Beruf stimmen",basel:1890-einwohner-327-E018
-ee6fd510772,Q662344,Jakob Stämpfli,1820,1879,004635,117202827,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Bundesrat bis 1863, dann Präsident der Eidgenössischen Bank",bern:1861-einwohner-132-039
 ee737279783,Q96319037,Friedrich Greuter-Engel,1826,1900,032023,1046866648,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Engel, Vorname und Beruf stimmen; Regel: Ehefrau Engel stimmt",basel:1862-einwohner-350-L088
 ee74ead99da,Q96798,Stephan Born,1824,1898,022300,118513648,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Temme, Vorname und Beruf stimmen; Regel: Ehefrau Temme stimmt",basel:1880-einwohner-035-E027
 ee753f0c1c6,Q2644933,Alfred Ernst,1875,1968,028815,116556900,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Ernst Alfred bis 1930, danach Ernst-Schwarzenbach",zuerich:1907-einwohner-132-011
@@ -2833,11 +2834,13 @@ eed0c917933,Q61342,Gottfried Semper,1803,1879,019970,118613154,wahrscheinlich,st
 eed20a4c614,Q27178501,Ernst Pflüger,1846,1903,014582,140243755,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Professor für Augenheilkunde, Privat-Augenspital, Taubenstrasse 12",bern:1879-einwohner-229-004
 eed50d664c0,Q2156651,Robert Burri,1867,1952,032078,137228848,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Vorstand der milchwirtschaftlichen Anstalt Liebefeld, Bakteriologe",bern:1909-einwohner-192-024
 eed6c5842b2,Q139013475,,1828,1900,,1089911521,möglich,stadt,Basel-Bezug+Basler Amt (Namensvetter im Band),,basel:C00028-1862
+eed7324c59d,Q1288550,Eduard Güder,1817,1882,010651,141578815,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Pfarrer an der Nydeggkirche 1855–1882,bern:1868-einwohner-143-051
 eed7ae27390,Q55127683,Ferdinand Zehender,1829,1885,041394,139873120,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Rektor der höheren Töchterschule,zuerich:1877-einwohner-239-015
 eed942cf31e,Q94928088,Hans Müller,1867,1950,048351,1076102689,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Kellenberger, Vorname und Beruf stimmen",basel:1895-einwohner-264-E001
 eed94c02f91,Q1602036,Helene von Mülinen,1850,1924,009044,117165999,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Ledige Bernerin, Name selten, Wegmühle; kein Beruf genannt",bern:1914-einwohner-382-025
 eed9bf75223,Q96281308,Joseph Burtscher,1852,1908,025338,1012180808,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Vikar in Zürich 1877-81; gleiche Adresse und gleicher Vorname wie ein bestätigter Eintrag,zuerich:1878-berufe-293-009
 eedafd70d8a,Q979984,Carl Ludwig,1889,1967,005961,137877137,wahrscheinlich,stadt,am HLS-Artikel geprüft,"plausibel: Gleiche Adresse Hirzbodenweg 40, aber Beruf Kaufmann",basel:1910-einwohner-265-E101
+eedc4de8874,Q136637806,Johann Karl Meyer,1819,1885,024056,1068604921,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Oberzollsekretär, 1864–1872 Oberzolldirektor; Direktor der Bern-Luzern-Bahn und Oberst, Bundesgasse 226",bern:1861-einwohner-117-007
 eedc897a4df,Q2908222,Ferdinand Brändli,1828,1878,005896,1051426979,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Richard, Vorname und Beruf stimmen; Regel: Ehefrau Richard stimmt",zuerich:1877-berufe-279-071
 eedf1dce09b,Q2800146,Leo Merz,1869,1952,004605,116912944,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Fürsprecher und Oberrichter 1903–1910,bern:1903-berufe-426-047
 eedfcb2f9db,Q96337535,Armin Oskar Lusser,1882,1977,031933,1030212988,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Ingenieur Armin Lusser, Ingenieurbüros in Zürich, seltener Name",zuerich:1907-einwohner-293-054
@@ -2849,7 +2852,6 @@ eee4378511d,Q131296411,Jakob Kaiser,1833,1918,031750,,wahrscheinlich,stadt,HLS-A
 eee518ebcd3,Q121508,Ludwig Tobler,1827,1895,011694,117402559,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Hattemer, Vorname und Beruf stimmen",zuerich:1877-einwohner-211-065
 eee5c8be5e4,Q96322685,Oskar Läuffer,1881,1927,033546,1052362494,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Sekundarlehrer in Bern ab 1912,bern:1914-einwohner-348-061
 eee8c739bd7,Q59532431,Fernand Feyler,1863,1931,045112,1055246789,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Allianzname «Colomb» = Ehefrau im HLS,lausanne:1907-einwohner-120-007
-eee8e063734,Q96322144,Johann Rudolf Koch,1832,1891,032034,1046079204,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Mathematiklehrer an Realschule und Gymnasium Bern,bern:1861-einwohner-108-059
 eee93f71bea,Q94575029,Jakob Furrer,1818,1889,030970,1053147341,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Pferde- und Droschkenhalter, Bärengasse",zuerich:1886-berufe-384-067
 eeeb1ac433f,Q117594,Emil Strub,1858,1909,030396,130313165,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Eidgenössischer Kontrollingenieur 1888–1891,bern:1888-einwohner-233-015
 eeeed941725,Q98399981,Johann Ludwig Meyer,1858,1935,,1181732182,möglich,stadt,Geburtsort weicht ab+Aarau-Bezug,,aarau:1884-einwohner-039-L017
@@ -2892,7 +2894,6 @@ ef1e4079b04,Q55679298,Arnold Geiser,1844,1909,045913,1013365801,wahrscheinlich,s
 ef1f32c4090,Q63065733,Alexander Clavel,1805,1873,029866,108046221X,wahrscheinlich,stadt,am HLS-Artikel geprüft,"plausibel: Hauseigentum an der Unteren Rebgasse 25, nur Initiale",basel:1865-firmen-417-E021
 ef1ff3bf193,Q110576612,Carl Pfister,1847,1931,029587,1081085525,wahrscheinlich,stadt,HLS-Artikel gelesen,plausibel: Bazar an derselben Adresse wie der Direktor (Badstrasse 444); das Geschäft übernahm er vom Vater,baden:1900-einwohner-036-001
 ef2369f8717,Q78077210,Eusebius Vogt,1849,1917,032134,1070953040,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Ingenieur E. Vogt, Jahre passen, Register ohne Adresse",bern:1904-berufe-470-076
-ef242d1b42d,Q18626291,Johann August Weingart,1797,1878,004789,1037640918,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Buchdrucker J. A. Weingart am äusseren Bollwerk 263,bern:1861-einwohner-140-033
 ef2643b80ab,Q96281447,Constant Butticaz,1858,1938,031307,1070586358,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Ingenieur, gleiche Adresse wie «Butticaz-Mercanton»",lausanne:1907-berufe-364-015
 ef26c0c7ac3,Q55683206,Emil Schubiger,1834,1906,004022,1067740597,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Seidenindustrieller, Kaufmann Bahnhofstr 1878–83",zuerich:1878-einwohner-200-050
 ef27204c257,Q1618108,Hilarius Knobel,1830,1891,042755,120736691,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Architekt in Zürich ab 1859; gleiche Adresse und gleicher Vorname wie ein bestätigter Eintrag,zuerich:1877-berufe-249-037
@@ -2975,7 +2976,6 @@ ef95786f313,Q136632858,Christian Sprecher,1810,1883,049004,1081691360,wahrschein
 ef9ae4d4ba8,Q94778726,Kaspar Appenzeller,1820,1901,030979,141920750,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Kaufmann Caspar Appenzeller, Seidenkaufmann in Zürich",zuerich:1878-einwohner-018-038
 efa2cea78ed,Q17626760,Hans Bloesch,1878,1945,028187,116203943,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Schriftsteller und Redaktor in Bern,bern:1904-berufe-503-035
 efa497c3411,Q77810341,Eduard Sturzenegger,1854,1932,027775,121137236,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Stickerei/Broderie, Geschäft Bahnhofstr 48; gleiche Adresse und gleicher Vorname wie ein bestätigter Eintrag",zuerich:1897-berufe-679-067
-efa4cdf1180,Q41731961,Christian Müller,1816,1881,043664,119551403,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Apotheker in Bern bis 1881; gleiche Adresse und Beruf wie in den übrigen Einträgen,bern:1861-einwohner-118-053
 efa6184ea95,Q55846629,Paul Seippel,1858,1926,016169,117471852,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Professor am Polytechnikum, Zürichbergstr 4",zuerich:1912-einwohner-519-019
 efa6931368e,Q61466027,Johann Bucher,1816,1873,,1386794279,möglich,stadt,Basel-Bezug,,basel:1862-einwohner-330-L098
 efa8408f9da,Q122165,Friedrich Goll,1829,1903,014383,136048080,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Arzt und Privatdozent in Zürich,zuerich:1867-berufe-152-043
