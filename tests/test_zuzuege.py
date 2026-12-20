@@ -242,3 +242,9 @@ class Linking(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Teile(unittest.TestCase):
+    def test_teil_je_stadt_und_jahrzehnt(self):  # beim Rechnen ist volume eine Zahl (20.12.2026 auf idhefix gescheitert)
+        self.assertEqual(z.part({"record_id": "zuerich:1893-einwohner-1", "volume": 1893}), "zuerich-1890")
+        self.assertEqual(z.part({"record_id": "bern:1893s-einwohner-1", "volume": "1893s"}), "bern-1890")

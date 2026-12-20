@@ -314,10 +314,13 @@ Verknüpfung und Bau laufen durch.
   11 über andere Orte, 2 unklar, 1 falsch (Kappeler, nur im Basler Behördenverzeichnis 1862). Die Grenze bleibt bei 6 Jahren;
   die 19 direkten zählen einzeln (Beleg `lücke_geprüft`), Wanderungen 1 969 → 1 988 (stark 387 → 406).
   Dabei gefunden: Behördenverzeichnisse zählen nicht mehr als Wohnort; Alfred Escher «Basel 1862 → Zürich 1867» fällt weg, Wanderungen 1 970 → 1 969.
+- ✔ 20.12.2026 **Bern 1860/1861 am Bild berichtigt** (adressbuecher-bern 6bc1aad): 31 Verlesungen (Strassen wie «Gerbergrahen»; «Sulger, C.» 1861 war als «E.» gelesen).
+  Einheiten 1 297 569 → 1 297 565, Wanderungen unverändert 1 988.
+- ✔ 20.12.2026 **Zuzüge in Teilen** (`links/zuzuege/<stadt>-<jahrzehnt>.csv.gz`, 23 Teile, grösster Zürich 1900 mit 13 MB): die eine Datei hatte 55 MB, GitHub warnt ab 50 MB.
+  Inhalt unverändert (2 123 031 Zeilen); `test_dateigroesse` prüft die Aufteilung.
 - Stand und Prüfungen je Adressbuch-Band: [docs/stand_baende.md](docs/stand_baende.md).
 - offen: Umzüge 1915–1937 warten auf die
   Neulesung der Telefonbücher.
-- offen: Bern 1860 (Fraktur, nicht ganz gelesen).
 
 **M6 — Visualisierungen.** ✔ 10.11.2026: Karten «Wer bekam wann ein Telefon», «Berufe», «Namen» (`#/karten`), Berufssuche mit Karte und Quellenfilter in der Suche; [Aufbau und Messung](docs/karten.md). Umgesetzt sind die ersten drei Punkte; die weiteren Ideen bleiben offen. Nachgetragen: Regler für Jahre (ein Jahr oder Bereich) statt Zeiträumen, Quelle Telefon-/Adressbuch in «Berufe» und «Namen». Grundlage sind die Einheiten aus M3 (eine Person oder Firma
 zählt einmal, nicht einmal je Jahrgang) und die Orte aus M1 (Gemeinde 1914, Koordinaten).

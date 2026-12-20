@@ -444,7 +444,7 @@ Basler Repo, mit dem Vorband 1850 vor dem Zeitfenster (unten); für die Bände 1
 (Auswahl «Stadt»).
 
 ```bash
-make zuzuege                    # links/zuzuege.csv.gz, data/norm/zuzuege_stats.json
+make zuzuege                    # links/zuzuege/ (je Stadt und Jahrzehnt), data/norm/zuzuege_stats.json
 python scripts/zuzuege.py site  # site/data/zuzuege.json.gz (läuft im Pages-Workflow)
 python scripts/origins.py       # Auszählung: wie viele Heimatorte gehen auf?
 python scripts/origins.py ref DIR   # data/ref/places_foreign.csv neu aus GeoNames-Dumps (DE, AT, FR, IT, LI)

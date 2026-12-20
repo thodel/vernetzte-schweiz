@@ -42,6 +42,25 @@ class Dateigroesse(unittest.TestCase):
                          {c["id"] for c in config()["city"]})
         self.assertFalse((norm / "ab_entries.csv.gz").exists())
 
+    def test_zuzuege_je_stadt_und_jahrzehnt(self):
+        """Seit 20.12.2026 geteilt: in einer Datei 55 MB (GitHub warnt ab 50 MB), allein Zürich 44 MB."""
+        d = ROOT / "links" / "zuzuege"
+        cities = {c["id"] for c in config()["city"]}
+        for p in d.iterdir():
+            city, _, decade = p.name.removesuffix(".csv.gz").partition("-")
+            self.assertIn(city, cities, p.name)
+            self.assertRegex(decade, r"^1[89]\d0$", p.name)
+            self.assertLess(p.stat().st_size, 30_000_000, p.name)
+        self.assertFalse((ROOT / "links" / "zuzuege.csv.gz").exists())
+
+    def test_teile_mit_funktion(self):
+        rows = [{"id": "a:1", "year": "1861"}, {"id": "a:2", "year": "1875"}]
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp) / "t"
+            write_parts(d, ["id", "year"], rows, lambda r: f"{r['id'][0]}-{r['year'][:3]}0")
+            self.assertEqual(sorted(p.name for p in d.iterdir()), ["a-1860.csv.gz", "a-1870.csv.gz"])
+            self.assertEqual(open_csv(d), rows)
+
     def test_teile_lesen_sich_wie_eine_tabelle(self):
         rows = [{"id": "a:1", "city": "a"}, {"id": "b:1", "city": "b"}, {"id": "b:2", "city": "b"}]
         with tempfile.TemporaryDirectory() as tmp:

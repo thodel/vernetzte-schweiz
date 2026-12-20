@@ -7,7 +7,7 @@ import gzip
 import io
 import tomllib
 import urllib.request
-from collections.abc import Iterable, Iterator
+from collections.abc import Callable, Iterable, Iterator
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -62,11 +62,13 @@ def in_window(year: str | int, cfg: dict) -> bool:
     return cfg["window"]["year_from"] <= y <= cfg["window"]["year_to"]
 
 
-def write_parts(folder: Path, fields: list[str], rows: list[dict], key: str) -> None:
-    """Schreibt eine Tabelle in Teilen, `<folder>/<Wert von key>.csv.gz`; alte Teile ohne Zeilen fallen weg."""
+def write_parts(folder: Path, fields: list[str], rows: list[dict], key: str | Callable[[dict], str]) -> None:
+    """Schreibt eine Tabelle in Teilen, `<folder>/<Wert von key>.csv.gz`; alte Teile ohne Zeilen fallen weg.
+    key: Spaltenname oder Funktion Zeile → Name des Teils."""
+    part_of = key if callable(key) else (lambda r: r[key])
     parts: dict[str, list[dict]] = {}
     for r in rows:
-        parts.setdefault(r[key], []).append(r)
+        parts.setdefault(part_of(r), []).append(r)
     for old in folder.glob("*.csv.gz"):
         if old.name.removesuffix(".csv.gz") not in parts:
             old.unlink()

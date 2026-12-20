@@ -160,7 +160,7 @@ files = [
 id = "bern"
 label = "Bern"
 repo = "thodel/adressbuecher-bern"
-commit = "17c59e4300601ad916cffec21d9c3bd2d0efec3f"
+commit = "6bc1aadd76d64fed46e410287b90fe3335a37ded"
 site = "https://thodel.github.io/adressbuecher-bern/"
 authority = "data/csv/10_authority_links.csv"
 # Eine Datei je Band seit 3d4382e. 1883–84, 1900 gelesen mit qwen3.8 (Stichprobe 83–84 % voll korrekt);
@@ -173,6 +173,7 @@ authority = "data/csv/10_authority_links.csv"
 # Seit 16.12.2026, nachts, auch 1902–1912 und 1914 (Stichproben 67–72 von 80; einen Band 1913 gibt es nicht) und die am HLS-Artikel
 # geprüften Normdaten (adressbuecher-bern data/csv/32_hls_check.csv).
 # Seit 19.12.2026 1860 («Hand- und Adressbuch der Bundesstadt Bern», gemini-3.8-flash, Stichprobe 75 von 80).
+# Seit 20.12.2026 (6bc1aad) 31 am Bild geprüfte Verlesungen 1860/1861 berichtigt (Strassen, Sulger C. 1861).
 # Die Supplemente sind vollständige Einwohnerverzeichnisse, abgeschlossen im Juni 1894 und im November 1896 (Titelblatt).
 volume_years = { "1893s" = "1894", "1896s" = "1896" }
 files = [

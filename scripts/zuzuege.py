@@ -12,7 +12,7 @@ Baden und Lausanne haben je zwei Bände ohne Heimatort. Basel 1862 rechnet das B
 - Status im späteren Band: bleibt, haushalt (gleicher Name im selben Haus), witwe, neu_familie
   (Name schon in der Stadt), neu. Zuzüge = neu + neu_familie.
 
-    python scripts/zuzuege.py        # links/zuzuege.csv.gz, data/norm/zuzuege_stats.json
+    python scripts/zuzuege.py        # links/zuzuege/ (je Stadt und Jahrzehnt), data/norm/zuzuege_stats.json
     python scripts/zuzuege.py site   # site/data/zuzuege.json.gz
 """
 
@@ -25,14 +25,19 @@ import re
 import sys
 from collections import Counter, defaultdict
 
-from common import NORM, ROOT, config, fetch, in_window, open_csv, read_csv, write_csv
+from common import NORM, ROOT, config, fetch, in_window, open_csv, read_csv, write_parts
 from link_ptt_ab import WIDOW, compare_forenames, forename_tokens, nkey, skey, stems, token_match
 from occupations import CLASSES, LABELS
 from occupations import classify as occ_class
 from origins import classify as origin
 
 LINKS = ROOT / "links"
-OUT = LINKS / "zuzuege.csv.gz"
+OUT = LINKS / "zuzuege"  # je Stadt und Jahrzehnt (part): in einer Datei 55 MB, allein Zürich 44 MB (20.12.2026)
+
+
+def part(r: dict) -> str:
+    """Teil von links/zuzuege/: Stadt aus der record_id und Jahrzehnt des Bandes, «zuerich-1880»."""
+    return f"{r['record_id'].split(':', 1)[0]}-{str(r['volume'])[:3]}0"  # volume: Zahl beim Rechnen, Text aus der CSV
 STATS = NORM / "zuzuege_stats.json"
 # Städte mit mehreren Bänden: (Jahr der Umnummerierung der Gebäude oder 0, Nummern über die ganze Stadt).
 # Aarau nummeriert die Gebäude durch und hat zwischen 1869 und 1877 umnummeriert (gleiche Nummer bei
@@ -442,7 +447,7 @@ def find() -> None:
     rows, more = imported(entity, known)
     out += rows
     stats.update(more)
-    write_csv(OUT, FIELDS, out)
+    write_parts(OUT, FIELDS, out, part)
     STATS.write_text(json.dumps(stats, ensure_ascii=False, indent=1) + "\n")
     for city, st in stats.items():
         for v, s in st.items():
