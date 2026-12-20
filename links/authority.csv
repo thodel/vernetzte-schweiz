@@ -423,7 +423,6 @@ e246bdb3d71,Q20978924,Karl Marti,1855,1925,010748,116801727,wahrscheinlich,stadt
 e247fc7198d,Q22695677,André Langié,1871,1961,,126690863,wahrscheinlich,stadt,von Hand geprüft,bestätigt: Archivar,lausanne:1907-einwohner-173-007
 e24a3e94b03,Q31970001,Max Cloëtta,1868,1940,014324,128085088,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Arzt und Professor, Stud. med. bis 1893; gleiche Adresse und gleicher Vorname wie ein bestätigter Eintrag",zuerich:1891-einwohner-073-078
 e24a4501e7c,Q118215,Eugène Ruffy,1854,1919,004363,1046592335,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Bundesrat, danach Direktor des Weltpostvereins, gleiche Adresse",bern:1893s-einwohner-144-054
-e24aae4fe2b,Q1733122,Karl Stämpfli,1844,1894,004742,1052618944,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Buchdrucker, Ehefrau Studer, Druckerei an der Hallerstrasse",bern:1891-berufe-312-051
 e24b2298b0a,Q1557520,Paul Schläpfer,1881,1973,031661,1059895595,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Paul Schläpfer 1907–18, Assistent/Adjunkt, seltener Name",zuerich:1907-einwohner-397-103
 e24b8396157,Q133314962,,1819,1867,,1081666188,möglich,stadt,Basel-Bezug+Basler Amt (Namensvetter im Band),,basel:C00209-1862
 e24c2ee1772,Q59618315,Heinrich Schulthess,1813,1898,046243,1017338744,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau v. Meiss Meiss v., Vorname und Beruf stimmen; Regel: gleiche Adresse und gleicher Vorname wie ein belegter Eintrag",zuerich:1877-einwohner-188-070
@@ -2488,6 +2487,7 @@ ed0668bd8ca,Q77869981,Hans Herzog,1858,1929,,116762454,möglich,stadt,Aarau-Bezu
 ed073148f59,Q3068605,Ferdinand Lecomte,1826,1899,023964,138257574,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Allianzname «Panchaud» = Ehefrau im HLS,lausanne:1896-einwohner-126-068
 ed0815e49bf,Q124491,Hans Schinz,1858,1941,028933,117273945,wahrscheinlich,stadt,HLS-Artikel gelesen,plausibel: gleiche Adresse Seefeldstr 12,zuerich:1890-einwohner-315-064
 ed085f8b974,Q138758571,Gottlieb Haller,1867,1925,005794,,möglich,stadt,HLS-Heimatort+Heimatort,"zweifelhaft: Von Reinach passt, der Artikel kennt ihn aber nur als Zugführer und Wirt in Zug; Bäcker in Aarau 1892 ist nicht belegt.",aarau:1892-einwohner-115-L037
+ed09504edaf,Q1733122,Karl Stämpfli,1844,1894,004742,1052618944,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Buchdrucker, Ehefrau Studer, Druckerei an der Hallerstrasse",bern:1891-berufe-312-051
 ed096c6937c,Q96419754,Ernst Tavel,1858,1912,014662,1055418768,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Arzt, Direktor des Bakteriologischen Instituts, Professor der Chirurgie",bern:1888-einwohner-235-045
 ed0a4cf019b,Q27322826,Albert Schneider,1836,1904,015804,116822651,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Oberrichter und Professor; gleiche Adresse und gleicher Vorname wie ein bestätigter Eintrag,zuerich:1875-einwohner-167-023
 ed0a8f786ab,Q84477787,Johann Friedrich Schmid,1850,1916,031840,1069168270,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Direktor des schweizerischen Gesundheitsamtes; eidgenössischer Sanitätsreferent,bern:1891-einwohner-254-002
@@ -3257,6 +3257,7 @@ e37f225c858,Q78069123,Tobie de Raemy,1863-03-29,1949-05-20,007879,1070135410,mö
 e381ad91341,Q125044590,Carl Friedrich Forrer,1869-01-01,1903-12-19,,,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e3849187fe7,Q1606503,Henry Baudin,1876-01-31,1929-10-30,042780,188442049,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e385633803d,Q1696019,Johann Rudolf Geigy-Merian,1830-03-04,1917-02-17,004500,116495898,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
+e387d5b32bc,Q19258730,Albert Gerster,1864-11-10,1935-08-22,019852,143873768,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+wirkungsort+beruf,,
 e388bfceef1,Q41165690,Robert Schöpfer,1869-09-27,1941-12-27,003047,104922843X,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
 e389b41b761,Q139007685,Oskar Bosshardt,1873-10-11,1950-07-16,,1089495994,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e38ab4fcec5,Q55842627,Adrian von Arx,1847-11-15,1919-09-20,003052,126137595,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
@@ -3393,7 +3394,7 @@ e57a879af1a,Q61185659,Christian Friedrich Fritzsche,1851-10-22,1938-01-03,014370
 e57e9c868fc,Q55855143,Fritz Locher,1874-09-13,1942-01-25,031510,137878281,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e580c684b20,Q42328414,H. Frey,1864-01-01,1928-01-01,,,möglich,telefonbuch,vorname:gleich+wirkungsort,,
 e5878d6422c,Q1879412,Léon Fulpius,1840-12-29,1927-02-28,029109,1046357417,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
-e588f972c6f,Q16214283,Bernhard Studer,1820-04-07,1911-10-19,028958,1046341030,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
+e588f972c6f,Q16214283,Bernhard Studer,1820-04-07,1911-10-19,028958,1046341030,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e589c6d04fd,Q15857053,Carl Moser,1873-01-01,1961-03-26,032169,1064712711,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e58c77da157,Q121366,Frederick Pearson Treadwell,1857-02-05,1918-06-24,028967,11763512X,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e58cc5d5034,Q131739270,Arnold Bendel,1851-01-01,,,,möglich,telefonbuch,vorname:gleich+wohnort,,
@@ -3589,7 +3590,6 @@ e905c7276ba,Q131413002,Marie Wolf,1868-04-20,1935-02-28,,1347307826,möglich,tel
 e907bb60f92,Q62571041,Edouard Béguelin,1869-06-08,1945-08-05,016274,117582344,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e909cc2e727,Q1289539,Eduard Pfrunder,1877-10-06,1925-09-01,,,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e92687e96c8,Q122002,Arthur Piaget,1865-11-25,1952-04-15,031588,117685747,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
-e934d7d2bbc,Q19258730,Albert Gerster,1864-11-10,1935-08-22,019852,143873768,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+wirkungsort+beruf,,
 e936aff03da,Q131670528,Rudolf Fischli,1860-01-01,1916-08-19,,,möglich,telefonbuch,vorname:gleich+wohnort,,
 e938d0f5c0b,Q1336264,Emil Huber-Stockar,1865-07-15,1939-05-09,030985,117535680,möglich,telefonbuch,vorname:abkürzung+sterbeort+wirkungsort,,
 e938f447eb5,Q97154,Heinrich Burkhardt,1861-10-15,1914-11-02,043107,117173967,möglich,telefonbuch,vorname:abkürzung+wirkungsort,,

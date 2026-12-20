@@ -58,21 +58,21 @@
  },
  "bern": {
   "ptt_entries": 54818,
-  "ptt_linked": 44616,
-  "pairs": 1155495,
+  "ptt_linked": 44644,
+  "pairs": 1163259,
   "decisions": {
-   "kein-name": 710334,
-   "wahrscheinlich": 216152,
-   "mehrdeutig": 328641,
-   "möglich": 107561,
-   "zu-schwach": 373244,
-   "widerspruch": 198117,
-   "sicher": 258671
+   "kein-name": 710113,
+   "wahrscheinlich": 216991,
+   "mehrdeutig": 328734,
+   "möglich": 107645,
+   "zu-schwach": 372440,
+   "widerspruch": 197168,
+   "sicher": 259629
   },
   "by_tier": {
-   "wahrscheinlich": 402121,
-   "möglich": 172409,
-   "sicher": 580965
+   "wahrscheinlich": 405909,
+   "möglich": 172813,
+   "sicher": 584537
   }
  },
  "lausanne": {

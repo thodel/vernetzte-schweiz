@@ -318,6 +318,9 @@ Verknüpfung und Bau laufen durch.
   Einheiten 1 297 569 → 1 297 565, Wanderungen unverändert 1 988.
 - ✔ 20.12.2026 **Zuzüge in Teilen** (`links/zuzuege/<stadt>-<jahrzehnt>.csv.gz`, 23 Teile, grösster Zürich 1900 mit 13 MB): die eine Datei hatte 55 MB, GitHub warnt ab 50 MB.
   Inhalt unverändert (2 123 031 Zeilen); `test_dateigroesse` prüft die Aufteilung.
+- ✔ 20.12.2026 **Bern 1899 nachgebessert** (adressbuecher-bern 00918cb, Issue #4, frische Stichprobe 70 von 80): Bild 271 und 310 aus der Nachlese,
+  Feuerwehr-Gruppen, Firmen-Fortsetzungen, gleich verlesene Wörter, Rubriken am Spaltenanfang und Institutionen in allen Bänden.
+  Einheiten 1 297 565 → 1 297 315, Wanderungen 1 988 → 1 987 (fällt weg: «Gehrige» Bern 1899 → Basel 1901, jetzt «Gehrig»).
 - Stand und Prüfungen je Adressbuch-Band: [docs/stand_baende.md](docs/stand_baende.md).
 - offen: Umzüge 1915–1937 warten auf die
   Neulesung der Telefonbücher.

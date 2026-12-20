@@ -355,17 +355,17 @@ Ab 5000 Einwohnern ohne die Stadt Bern: 13 Einheiten, 2,7 Einträge je 100 Einwo
 
 | Gruppe | 1883–84: Personen | mit Telefon 1884–86 | Anteil | 1900: Personen | mit Telefon 1900–01 | Anteil |
 |---|---:|---:|---:|---:|---:|---:|
-| Personen im Einwohnerverzeichnis | 7 750 | 100 | 1,3 % | 14 064 | 987 | 7,0 % |
+| Personen im Einwohnerverzeichnis | 7 748 | 99 | 1,3 % | 14 059 | 1 051 | 7,5 % |
 | 1. Sektor | 118 | 0 | 0,00 % | 223 | 12 | 5,4 % |
-| 2. Sektor | 2 881 | 23 | 0,80 % | 5 002 | 304 | 6,1 % |
-| 3. Sektor | 3 346 | 58 | 1,7 % | 6 485 | 553 | 8,5 % |
-| ohne Erwerb (Privatier, Rentier) | 363 | 1 | 0,28 % | 858 | 32 | 3,7 % |
-| Angabe ohne Sektor | 208 | 7 | 3,4 % | 323 | 38 | 11,8 % |
-| keine Angabe | 834 | 11 | 1,3 % | 1 173 | 48 | 4,1 % |
-| Frauen | 1 606 | 10 | 0,62 % | 3 176 | 80 | 2,5 % |
-| Witwen | 426 | 8 | 1,9 % | 1 219 | 42 | 3,4 % |
-| Ärzte (mit Titel «Dr. med.») | 50 | 8 | 16,0 % | 121 | 56 | 46,3 % |
-| Spezereihandlungen | 53 | 5 | 9,4 % | 139 | 36 | 25,9 % |
+| 2. Sektor | 2 881 | 22 | 0,76 % | 5 002 | 322 | 6,4 % |
+| 3. Sektor | 3 346 | 58 | 1,7 % | 6 490 | 596 | 9,2 % |
+| ohne Erwerb (Privatier, Rentier) | 363 | 1 | 0,28 % | 858 | 35 | 4,1 % |
+| Angabe ohne Sektor | 208 | 7 | 3,4 % | 322 | 37 | 11,5 % |
+| keine Angabe | 832 | 11 | 1,3 % | 1 164 | 49 | 4,2 % |
+| Frauen | 1 606 | 10 | 0,62 % | 3 176 | 86 | 2,7 % |
+| Witwen | 426 | 8 | 1,9 % | 1 219 | 45 | 3,7 % |
+| Ärzte (mit Titel «Dr. med.») | 50 | 8 | 16,0 % | 121 | 57 | 47,1 % |
+| Spezereihandlungen | 53 | 5 | 9,4 % | 139 | 40 | 28,8 % |
 
 **Stichproben zur Zuordnung (Art des Eintrags, Frau/Witwe, Sektor)**
 

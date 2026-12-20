@@ -936,7 +936,7 @@
    "band": "1883–84",
    "telefonbuecher": "1884/1885/1886",
    "gruppe": "Personen im Einwohnerverzeichnis",
-   "personen": 7750,
+   "personen": 7748,
    "mit_telefon": 99,
    "anteil_prozent": 1.3
   },
@@ -984,7 +984,7 @@
    "band": "1883–84",
    "telefonbuecher": "1884/1885/1886",
    "gruppe": "keine Angabe",
-   "personen": 834,
+   "personen": 832,
    "mit_telefon": 11,
    "anteil_prozent": 1.3
   },
@@ -1024,9 +1024,9 @@
    "band": "1900",
    "telefonbuecher": "1900/1901",
    "gruppe": "Personen im Einwohnerverzeichnis",
-   "personen": 14064,
-   "mit_telefon": 1047,
-   "anteil_prozent": 7.4
+   "personen": 14059,
+   "mit_telefon": 1051,
+   "anteil_prozent": 7.5
   },
   {
    "band": "1900",
@@ -1048,9 +1048,9 @@
    "band": "1900",
    "telefonbuecher": "1900/1901",
    "gruppe": "3. Sektor",
-   "personen": 6485,
-   "mit_telefon": 592,
-   "anteil_prozent": 9.1
+   "personen": 6490,
+   "mit_telefon": 596,
+   "anteil_prozent": 9.2
   },
   {
    "band": "1900",
@@ -1064,7 +1064,7 @@
    "band": "1900",
    "telefonbuecher": "1900/1901",
    "gruppe": "Angabe ohne Sektor",
-   "personen": 323,
+   "personen": 322,
    "mit_telefon": 37,
    "anteil_prozent": 11.5
   },
@@ -1072,7 +1072,7 @@
    "band": "1900",
    "telefonbuecher": "1900/1901",
    "gruppe": "keine Angabe",
-   "personen": 1173,
+   "personen": 1164,
    "mit_telefon": 49,
    "anteil_prozent": 4.2
   },
