@@ -27,6 +27,10 @@ class OccupationTest(unittest.TestCase):
         self.assertNotEqual(classify("lithographie Marsens et Boivin"), "lebensmittel")  # «vin» in «Boivin»
         self.assertNotEqual(classify("Agenturen"), "industrie")  # «A.-G.» in «Agenturen»
         self.assertEqual(classify("Wohnung"), "")
+        # «anstalt» ist Bildung, die Waschanstalt Handwerk (Bern, Oberrubrik «Waschanstalten.», adressbuecher-bern#4)
+        self.assertEqual(classify("Waschanstalten. a) Fein- und Lohnwaschen."), "handwerk")
+        self.assertEqual(classify("Feinwascherin"), "handwerk")
+        self.assertEqual(classify("Erziehungsanstalt"), "bildung")
 
 
 if __name__ == "__main__":

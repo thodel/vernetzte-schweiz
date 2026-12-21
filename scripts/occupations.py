@@ -51,12 +51,12 @@ CLASSES: list[tuple[str, str, str]] = [
      r"|librairie|buchbind|buchh|papeter|photograph|photographe|fotograf|\bphot\b|xylogr|clich"),
     ("bildung", "Bildung, Kirche und Kultur",
      r"lehrer|instituteur|professeur|\bprof\b|prof\.|schule|école|ecole|gymnas|seminar|institut|pfarr|pasteur|curé"
-     r"|kirche|église|kloster|mission|anstalt|vorsteher|musik|musique|theater|théâtre|museum|bibliothek|künstler|bildhauer|sculpteur"),
+     r"|kirche|église|kloster|mission|(?<!wasch)anstalt|vorsteher|musik|musique|theater|théâtre|museum|bibliothek|künstler|bildhauer|sculpteur"),
     ("handwerk", "Handwerk",
      r"schneider|tailleur|couturi|modiste|schuhmach|cordonn|sattler|sellier|tapezier|tapissier|coiffeur|friseur"
      r"|schlosser|serrurier|schmied|maréchal|wagner|charron|küfer|tonnelier|glaser|vitrier|drechsler|goldschmied"
      r"|bijout|orfèvre|optiker|opticien|kaminfeger|ramoneur|gärtner|jardinier|horticult|blumen|näherin|lingère|repasseuse"
-     r"|wäscher|glätter|blanchiss|doreur|vergolder"),
+     r"|wäscher|wascher|waschanst|glätter|blanchiss|doreur|vergolder"),
     ("handel", "Handel und Agenturen",
      r"kaufm|négociant|negociant|commerçant|marchand|handlung|handel|magasin|magazin|laden|bazar|agent|agence|vertret"
      r"|représent|commis|import|export|en gros|grosshandl|eisenwaren|quincaill|mercerie|cigarren|tabac|konsum|consomm"

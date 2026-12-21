@@ -1,12 +1,12 @@
 {
- "kandidaten_vor_eindeutigkeit": 69668,
- "mehrdeutig": 57056,
- "zu_schwach": 9084,
- "mittel": 1272,
- "beide_vorliegend": 1561,
+ "kandidaten_vor_eindeutigkeit": 69670,
+ "mehrdeutig": 57060,
+ "zu_schwach": 9080,
+ "mittel": 1274,
+ "beide_vorliegend": 1562,
  "mit_normdaten": 110,
  "mit_hls_kandidat": 8,
- "mehrdeutig_aber_klar": 1640,
+ "mehrdeutig_aber_klar": 1639,
  "ortszuweisung:strasse_des_alten_orts": 379,
  "ortszuweisung:ortswort_des_alten_eintrags": 74,
  "ortszuweisung:nachbarzeilen_vom_alten_ort": 563,
@@ -24,8 +24,8 @@
  "geprüft_schon_gefunden": 13,
  "rückkehr_geprüft": 8,
  "geprüft_mit_zwischenstation": 1,
- "personen_einheiten": 1297315,
- "geprueft": 988061,
+ "personen_einheiten": 1297119,
+ "geprueft": 988015,
  "später_am_alten_ort": 497143,
- "vorher_am_neuen_ort": 117724
+ "vorher_am_neuen_ort": 117708
 }

@@ -321,6 +321,10 @@ Verknüpfung und Bau laufen durch.
 - ✔ 20.12.2026 **Bern 1899 nachgebessert** (adressbuecher-bern 00918cb, Issue #4, frische Stichprobe 70 von 80): Bild 271 und 310 aus der Nachlese,
   Feuerwehr-Gruppen, Firmen-Fortsetzungen, gleich verlesene Wörter, Rubriken am Spaltenanfang und Institutionen in allen Bänden.
   Einheiten 1 297 565 → 1 297 315, Wanderungen 1 988 → 1 987 (fällt weg: «Gehrige» Bern 1899 → Basel 1901, jetzt «Gehrig»).
+- ✔ 21.12.2026 **Bern: Oberrubriken im Berufsregister** (adressbuecher-bern 87e4a27): an 372 Laufanfängen am Bild gelesen,
+  21 668 Einträge heissen jetzt «Brennmaterialien. a) Holz u. Wedelen.» statt nur «a) Holz u. Wedelen.»; ohne gelesenen Beruf ist das
+  der Beruf in VS. Dabei Berufsklasse berichtigt: «Waschanstalt», «Wollwascherin» sind Handwerk, nicht Bildung («anstalt»).
+  Einheiten 1 297 315 → 1 297 119, Wanderungen 1 987 → 1 989 (zwei Wäscherinnen, «mittel»).
 - Stand und Prüfungen je Adressbuch-Band: [docs/stand_baende.md](docs/stand_baende.md).
 - offen: Umzüge 1915–1937 warten auf die
   Neulesung der Telefonbücher.
