@@ -1237,7 +1237,6 @@ e68668bee6b,Q55194535,Johann Georg Müller,1800,1875,,137826141,möglich,stadt,B
 e686f45a30d,Q3121287,Gustave Payot,1884,1960,030622,1073456528,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Student; Bruder Samuel an derselben Adresse,lausanne:1907-einwohner-221-084
 e687aa1775e,Q55679298,Arnold Geiser,1844,1909,045913,1013365801,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Rämistr 2 oder Tonhallestr, gleicher Name",zuerich:1896-berufe-642-079
 e68a1ae606c,Q1410414,Hans Georg Stehlin,1806,1871,029892,1012438678,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Dobler, Vorname und Beruf stimmen; Regel: Ehefrau Dobler stimmt",basel:1862-einwohner-411-L079
-e68c8679771,Q96319139,Karl Hakenholz,1877,1906,022986,1124109730,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Journalist, ab 1900 in Bern",bern:1905-einwohner-237-003
 e68e312b695,Q133363510,Alfred Kappeler,1845,1886,017025,138282633,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Oberrichter, Zeit und Beruf passend",zuerich:1881-einwohner-130-062
 e68efdcbd8e,Q55679546,Charles François Girard,1811,1875,,1016240988,wahrscheinlich,stadt,Basel-Bezug,,basel:1862-einwohner-348-L085
 e690ff13d4a,Q1732746,Karl Rudolf Stehlin,1831,1881,004744,1012532283,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,"bestätigt: Regel: Ehefrau Merian, Vorname und Beruf stimmen; Dr. iur., Anwalts- und Notariatskanzlei 1856-72 = Notar u. Advokat 1862; ∞ Merian 1858",basel:C01111-1862
@@ -1611,6 +1610,7 @@ e8934fc8247,Q78062191,Johann Sebastian Gerster,1833,1918,046770,116594330,wahrsc
 e8944b6e50d,Q136633023,Hans Landolt,1869,1951,029543,1053811691,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: stud. chem., Bederstr 64, Chemiestudium",zuerich:1889-einwohner-192-028
 e896c76a298,Q63120216,Martin Burckhardt,1817,1902,,120888395X,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,,basel:C00178-1862
 e896fb42467,Q15637891,Johann Jakob Rüttimann,1813,1876,003683,116700475,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Professor Rechtswissenschaft und Ständerat, Florhof",zuerich:1867-einwohner-124-005
+e89b81bb2e7,Q84477787,Johann Friedrich Schmid,1850,1916,031840,1069168270,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Direktor des schweizerischen Gesundheitsamtes; eidgenössischer Sanitätsreferent,bern:1891-einwohner-254-002
 e89c69efbf9,Q42182771,Hermann Hunziker,1840,1910,,1089402252,wahrscheinlich,stadt,Aarau-Bezug,,aarau:1888-einwohner-113-L040
 e89c826dceb,Q2610656,Heinrich David,1856,1935,004466,140796967,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Grossmann, Vorname und Beruf stimmen",basel:1898-einwohner-084-E064
 e89ea410576,Q9182668,Friedrich Meili,1848,1914,015771,11878286X,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Advokat in Zürich ab 1872; gleiche Adresse und gleicher Vorname wie ein bestätigter Eintrag,zuerich:1875-berufe-225-012
@@ -2490,7 +2490,6 @@ ed085f8b974,Q138758571,Gottlieb Haller,1867,1925,005794,,möglich,stadt,HLS-Heim
 ed09504edaf,Q1733122,Karl Stämpfli,1844,1894,004742,1052618944,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Buchdrucker, Ehefrau Studer, Druckerei an der Hallerstrasse",bern:1891-berufe-312-051
 ed096c6937c,Q96419754,Ernst Tavel,1858,1912,014662,1055418768,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Arzt, Direktor des Bakteriologischen Instituts, Professor der Chirurgie",bern:1888-einwohner-235-045
 ed0a4cf019b,Q27322826,Albert Schneider,1836,1904,015804,116822651,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Oberrichter und Professor; gleiche Adresse und gleicher Vorname wie ein bestätigter Eintrag,zuerich:1875-einwohner-167-023
-ed0a8f786ab,Q84477787,Johann Friedrich Schmid,1850,1916,031840,1069168270,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Direktor des schweizerischen Gesundheitsamtes; eidgenössischer Sanitätsreferent,bern:1891-einwohner-254-002
 ed0c80977d9,Q2059261,Paul Demiéville,1855,1947,014334,1064720064,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Allianzname «Manuel» = Ehefrau im HLS,lausanne:1896-berufe-266-031
 ed0d372ef9a,Q111325617,Johann Rudolf Wölfflin,1801,1882,,1122758472,wahrscheinlich,stadt,Basel-Bezug,,basel:1862-gebaeude-129-L006
 ed0f4edd4a6,Q124618,Alfred Ilg,1854,1916,031402,118708678,wahrscheinlich,stadt,HLS-Artikel gelesen,"plausibel: Ingenieur Alfred Ilg 1896, Ehefrau aus Hirslanden",zuerich:1896-einwohner-271-093
@@ -2711,6 +2710,7 @@ ee283a4fee2,Q55679758,Samuel Minder,1782,1868,007178,1018676996,wahrscheinlich,s
 ee2b6c3530a,Q78058551,Louis Henri Bornand,1862,1927,005025,107659221X,wahrscheinlich,stadt,HLS-Artikel gelesen,bestätigt: Untersuchungsrichter («juge informateur») in Lausanne,lausanne:1896-berufe-261-033
 ee2c3f78bbc,Q107000170,August Brenner,1879,1946,005958,1048084655,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Advokat in Basel ab 1907; Rechtsstudent, gleiche Adresse Petersgraben 49 wie der Advokat",basel:1901-einwohner-066-E059
 ee3143d98f2,Q2708870,Gustav Adolf Seiler,1875,1949,003840,1047139200,wahrscheinlich,stadt,am HLS-Artikel geprüft,"bestätigt: Regel: Ehefrau Honegger, Vorname und Beruf stimmen; Regel: gleiche Adresse und gleicher Vorname wie ein belegter Eintrag",basel:1906-berufe-631-E046
+ee33b256440,Q96319139,Karl Hakenholz,1877,1906,022986,1124109730,wahrscheinlich,stadt,HLS-Artikel gelesen,"bestätigt: Journalist, ab 1900 in Bern",bern:1905-einwohner-237-003
 ee347c6c84b,Q19223021,Otto Flückiger,1881,1942,045906,117736708,wahrscheinlich,stadt,Regel am HLS-Artikel,"bestätigt: Regel: Ehefrau Steinmann, Vorname und Beruf stimmen",zuerich:1907-einwohner-144-056
 ee35459fbbc,Q78070543,Robert Rychner,1851,1922,030759,1081161434,wahrscheinlich,stadt,HLS-Artikel gelesen,plausibel: Ingenieurverzeichnis; andere Adresse,lausanne:1896-berufe-258-040
 ee35b1c61d5,Q5588059,Gottlieb Burckhardt,1836,1907,014314,13061517X,wahrscheinlich,stadt,Basel-Bezug+Basler Amt,"bestätigt: Regel: Ehefrau Heusler, Vorname und Beruf stimmen; Regel: Ehefrau Heusler stimmt; Ehefrau (andere Schreibung oder Lesefehler im Band) und Vorname; Dr. med. Basel 1860, 1862 PD und praktizierender Arzt = M. et Ch. D 1862",basel:C00211-1862
@@ -3619,6 +3619,7 @@ e989de06b6a,Q28331319,Eugen Curti,1865-02-14,1951-02-05,044467,1059898772,wahrsc
 e98c1242df2,Q1733122,Karl Stämpfli,1844-02-13,1894-07-12,004742,1052618944,möglich,telefonbuch,vorname:gleich+sterbeort+wirkungsort,,
 e9983583655,Q78074678,Hans Wattelet,1851-11-14,1927-08-12,008277,1017298009,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 e998f81faca,Q55679694,Johann Jakob Linder,1828-01-20,1907-12-04,,101771214X,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
+e99a1e7cc7a,Q17194428,Max Walthard,1867-01-01,1933-01-01,,119046563,möglich,telefonbuch,vorname:initiale+wirkungsort+beruf,,
 e99c09ae5d7,Q119204,Maurice Turrettini,1878-07-24,1932-10-25,,142913316,möglich,telefonbuch,vorname:gleich+wirkungsort,,
 e9a0287b2ed,Q3089805,Frédéric Ferrière,1848-12-09,1924-06-14,,1123232571,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 e9a0904075d,Q35247835,Boris Lifschitz,1879-04-10,1967-12-03,,117004529,möglich,telefonbuch,vorname:initiale+wohnort+beruf,,
@@ -3671,6 +3672,7 @@ ea689e1a3d8,Q655614,Henri Fehr,1870-02-02,1954-11-02,043114,116433876,möglich,t
 ea6ccb22b39,Q131671803,Eugen Ziegler,1847-10-01,1921-11-11,,1304400719,möglich,telefonbuch,vorname:gleich+wohnort,,
 ea6fa5690e2,Q78311806,Auguste Boissonnas,1863-07-13,1940-01-29,,,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 ea700073cdd,Q43023787,Edouard Montet,1856-06-12,1934-02-21,011284,101406142,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
+ea74da987ba,Q77875549,Eduard Müller,1820-01-01,1900-01-01,,137764987,möglich,telefonbuch,vorname:initiale+wirkungsort+beruf,,
 ea75f770aff,Q1125249,Ernest Muret,1861-12-27,1940-03-24,046547,117610437,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 ea76285b72e,Q122147013,Amédée Schlumberger,1833-02-23,1905-08-29,025435,1015511430,möglich,telefonbuch,vorname:initiale+sterbeort+wirkungsort+beruf,,
 ea76d1b237c,Q3089805,Frédéric Ferrière,1848-12-09,1924-06-14,,1123232571,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
@@ -3816,7 +3818,6 @@ ecba642d7a2,Q59710993,Hermann Fischer,1855-11-12,1923-01-01,,,wahrscheinlich,tel
 ecbc5923418,Q96412578,Heinrich-Julius Weisflog,1872-04-04,1939-01-07,006749,1051890500,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
 ecbdd0972de,Q139347540,Carl Griot,1859-11-30,1944-02-29,,1065016611,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 ecc43f7a53f,Q118266,Johannes Baumann,1874-11-27,1953-09-08,004139,1045515728,möglich,telefonbuch,vorname:initiale+sterbeort+beruf,,
-ecc4424e100,Q17194428,Max Walthard,1867-01-01,1933-01-01,,119046563,möglich,telefonbuch,vorname:initiale+wirkungsort+beruf,,
 ecc909caf82,Q30050991,Auguste Reverdin,1848-12-02,1908-06-18,014594,117526509,wahrscheinlich,telefonbuch,vorname:abkürzung+sterbeort+beruf,,
 ecc9546813a,Q1733024,Johann Karl Bossard,1846-10-11,1914-12-27,022166,124634648,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,
 eccac855234,Q133057418,Johannes Naef,1860-09-09,1927-11-05,,1016835795,wahrscheinlich,telefonbuch,vorname:gleich+sterbeort+beruf,,

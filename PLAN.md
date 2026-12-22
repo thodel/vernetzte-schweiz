@@ -325,6 +325,10 @@ Verknüpfung und Bau laufen durch.
   21 668 Einträge heissen jetzt «Brennmaterialien. a) Holz u. Wedelen.» statt nur «a) Holz u. Wedelen.»; ohne gelesenen Beruf ist das
   der Beruf in VS. Dabei Berufsklasse berichtigt: «Waschanstalt», «Wollwascherin» sind Handwerk, nicht Bildung («anstalt»).
   Einheiten 1 297 315 → 1 297 119, Wanderungen 1 987 → 1 989 (zwei Wäscherinnen, «mittel»).
+- ✔ 22.12.2026 **Bern: Korrekturplan am Bild** (adressbuecher-bern 3bbeb10): langes s angeglichen, Angaben im falschen Feld,
+  41 gleich verlesene Wörter, 649 seltene Formen (521 Strassen) und fünf Rubrikgrenzen am Bild berichtigt; 738 Berufseinträge
+  1862–1879 erben die Rubrik über den Spaltenwechsel (alle 60 Stellen am Bild). Messung danach je 66 von 80 (1867, 1899, 1910).
+  Einheiten 1 297 119 → 1 295 884, Wanderungen 1 989 unverändert.
 - Stand und Prüfungen je Adressbuch-Band: [docs/stand_baende.md](docs/stand_baende.md).
 - offen: Umzüge 1915–1937 warten auf die
   Neulesung der Telefonbücher.
