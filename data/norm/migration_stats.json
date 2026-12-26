@@ -1,9 +1,9 @@
 {
  "kandidaten_vor_eindeutigkeit": 69632,
  "mehrdeutig": 57027,
- "zu_schwach": 9074,
- "mittel": 1274,
- "beide_vorliegend": 1562,
+ "zu_schwach": 9075,
+ "mittel": 1273,
+ "beide_vorliegend": 1561,
  "mit_normdaten": 110,
  "mit_hls_kandidat": 8,
  "mehrdeutig_aber_klar": 1635,
@@ -25,7 +25,7 @@
  "rückkehr_geprüft": 8,
  "geprüft_mit_zwischenstation": 1,
  "personen_einheiten": 1295884,
- "geprueft": 987457,
+ "geprueft": 987456,
  "später_am_alten_ort": 497001,
  "vorher_am_neuen_ort": 117655
 }

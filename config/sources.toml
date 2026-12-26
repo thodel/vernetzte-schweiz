@@ -160,7 +160,7 @@ files = [
 id = "bern"
 label = "Bern"
 repo = "thodel/adressbuecher-bern"
-commit = "3bbeb10ad4c1f65904d67b7cb158f81bdeb9bd59"
+commit = "542f93a1ad07ec23af0abb339fae3841741c18b3"
 site = "https://thodel.github.io/adressbuecher-bern/"
 authority = "data/csv/10_authority_links.csv"
 # Eine Datei je Band seit 3d4382e. 1883–84, 1900 gelesen mit qwen3.8 (Stichprobe 83–84 % voll korrekt);
@@ -178,6 +178,7 @@ authority = "data/csv/10_authority_links.csv"
 # Seit 20.12.2026 (87e4a27) Oberrubriken im Berufsregister am Bild gelesen («Brennmaterialien. a) Holz u. Wedelen.», 21 668 Einträge).
 # Seit 22.12.2026 (3bbeb10) Korrekturplan Schritte 1–6 (langes s, Angaben im falschen Feld, 41 gleich verlesene Wörter, 649 seltene
 # Formen und fünf Rubrikgrenzen am Bild) und 738 Berufseinträge 1862–1879 mit der Rubrik über den Spaltenwechsel.
+# Seit 26.12.2026 (542f93a) «Kammmacher» mit drei m (Rubrik 1860–1895, Beruf und Stand bis 1902; 143 Zeilen am Bild).
 # Die Supplemente sind vollständige Einwohnerverzeichnisse, abgeschlossen im Juni 1894 und im November 1896 (Titelblatt).
 volume_years = { "1893s" = "1894", "1896s" = "1896" }
 files = [

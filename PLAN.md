@@ -329,6 +329,8 @@ Verknüpfung und Bau laufen durch.
   41 gleich verlesene Wörter, 649 seltene Formen (521 Strassen) und fünf Rubrikgrenzen am Bild berichtigt; 738 Berufseinträge
   1862–1879 erben die Rubrik über den Spaltenwechsel (alle 60 Stellen am Bild). Messung danach je 66 von 80 (1867, 1899, 1910).
   Einheiten 1 297 119 → 1 295 884, Wanderungen 1 989 unverändert.
+- ✔ 26.12.2026 **Bern: Kammmacher** (adressbuecher-bern 542f93a): «Kammacher» am Bild zu «Kammmacher» (Rubrik 1860–1895,
+  Beruf und Stand bis 1902). Einheiten unverändert 1 295 884, Wanderungen 1 989 → 1 988.
 - Stand und Prüfungen je Adressbuch-Band: [docs/stand_baende.md](docs/stand_baende.md).
 - offen: Umzüge 1915–1937 warten auf die
   Neulesung der Telefonbücher.

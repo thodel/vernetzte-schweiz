@@ -1,17 +1,17 @@
 {
  "records": 4998669,
  "entities": 1295884,
- "entities_multi": 680319,
- "records_in_multi": 4383104,
+ "entities_multi": 680318,
+ "records_in_multi": 4383103,
  "with_ptt_and_ab": 32368,
  "span_10y": 106095,
  "edges": {
   "vereinigt": 3702785,
   "witwe": 91826,
-  "gleichzeitig": 1495663,
+  "gleichzeitig": 1495656,
   "nachfolger": 157284,
   "allianzname": 391068,
-  "schon": 16211888,
+  "schon": 16211892,
   "vorname": 296153,
   "person": 1939
  },

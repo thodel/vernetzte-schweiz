@@ -96,7 +96,7 @@ gleich, solange dieser Eintrag zur Einheit gehört; bei geänderten Regeln kann 
 |---|---|
 | Einträge | 4 998 669 |
 | Einheiten | 1 295 884 (Personen 1 211 967, Firmen und Ämter 83 917) |
-| Einheiten mit mehr als einem Eintrag | 680 319 (mit 4 383 104 Einträgen) |
+| Einheiten mit mehr als einem Eintrag | 680 318 (mit 4 383 103 Einträgen) |
 | über mindestens 10 Jahre belegt | 106 095 |
 | im Telefon- und im Adressbuch | 32 355 |
 
