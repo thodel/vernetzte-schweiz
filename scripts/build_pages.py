@@ -231,6 +231,15 @@ def main() -> None:
         for v in eos.values():
             v.sort(key=lambda x: (order.get(x[4], 3), -x[3]))
 
+    # Kirchenbücher von Trub: Personen zu Einheiten (scripts/trub_link.py)
+    trub: dict[str, list] = defaultdict(list)
+    if (ROOT / "links" / "trub_personen.csv").exists():
+        order = {"sicher": 0, "wahrscheinlich": 1, "möglich": 2}
+        for w in open_csv(ROOT / "links" / "trub_personen.csv"):
+            trub[w["entity_id"]].append([w["person"], w["name"], w["partner"], w["heirat"], w["stufe"], w["beleg"]])
+        for v in trub.values():
+            v.sort(key=lambda x: (order.get(x[4], 3), x[1]))
+
     # Einheiten und Suchindex
     shards: dict[str, dict] = defaultdict(dict)
     names: dict[str, list] = defaultdict(list)
@@ -257,6 +266,8 @@ def main() -> None:
             ent["esc"] = esc[eid]
         if eos.get(eid):
             ent["eos"] = eos[eid][:4]
+        if trub.get(eid):
+            ent["trub"] = trub[eid][:4]
         if zw.get(eid):
             ent["zw"] = zw[eid][:6]
         seen = {r["id"] for r in rs}
