@@ -559,6 +559,16 @@
           fam ? el("span", { class: "pill fam" }, " ", link(`${EOS}index.html?q=${encodeURIComponent(surname)}`, t.eos_family)) : "")),
         el("p", { class: "sub note" }, t.eos_note, " ", link("https://github.com/thodel/vernetzte-schweiz/blob/main/docs/eos.md", t.mw_doc))));
     }
+    if (e.trub) {
+      // Kirchenbücher von Trub (Staatsarchiv Bern, K Trub): vermutlich dieselbe Person, mit Beleg
+      const TRUB = "https://thodel.github.io/trub-kirchenbuecher-data/";
+      parts.push(el("section", { class: "card trub" }, el("h2", {}, t.trub_h),
+        ...e.trub.map(([id, name, partner, year, tier, how]) => el("p", {},
+          link(`${TRUB}#/person/${encodeURIComponent(id)}`, name),
+          partner && year ? ` · ${t.trub_married.replace("{p}", partner).replace("{y}", year)}` : "", " ", tierBadge(tier),
+          el("span", { class: "muted" }, ` — ${how}`))),
+        el("p", { class: "sub note" }, t.trub_note, " ", link("https://github.com/thodel/vernetzte-schweiz/blob/main/docs/trub.md", t.mw_doc))));
+    }
     parts.push(personFrames(e));
     parts.push(timeline(e.r));
     // gleiche Zeile im selben Jahr (mehrere Ausgaben, Haupt- und Nachtrag) nur einmal, mit allen Fundstellen

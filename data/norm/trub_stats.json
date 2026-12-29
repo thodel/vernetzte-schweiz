@@ -1,0 +1,10 @@
+{
+ "einheiten": 70,
+ "personen": 44,
+ "stufen": {
+  "möglich": 54,
+  "wahrscheinlich": 6,
+  "sicher": 11
+ },
+ "ohne_einheit": 0
+}
