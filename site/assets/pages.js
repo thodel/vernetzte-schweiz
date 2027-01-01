@@ -559,15 +559,15 @@
           fam ? el("span", { class: "pill fam" }, " ", link(`${EOS}index.html?q=${encodeURIComponent(surname)}`, t.eos_family)) : "")),
         el("p", { class: "sub note" }, t.eos_note, " ", link("https://github.com/thodel/vernetzte-schweiz/blob/main/docs/eos.md", t.mw_doc))));
     }
-    if (e.trub) {
-      // Kirchenbücher von Trub (Staatsarchiv Bern, K Trub): vermutlich dieselbe Person, mit Beleg
-      const TRUB = "https://thodel.github.io/trub-kirchenbuecher-data/";
-      parts.push(el("section", { class: "card trub" }, el("h2", {}, t.trub_h),
-        ...e.trub.map(([id, name, partner, year, tier, how]) => el("p", {},
-          link(`${TRUB}#/person/${encodeURIComponent(id)}`, name),
-          partner && year ? ` · ${t.trub_married.replace("{p}", partner).replace("{y}", year)}` : "", " ", tierBadge(tier),
+    if (e.kb) {
+      // Kirchenbücher (Staatsarchive Bern und Luzern): vermutlich dieselbe Person, mit Beleg
+      const KB = { trub: ["trub", "Trub"], kallnach: ["kallnach", "Kallnach"], luthern: ["luzern", "Luthern"] };
+      parts.push(el("section", { class: "card kb" }, el("h2", {}, t.kb_h),
+        ...e.kb.map(([id, name, partner, year, tier, how, par]) => el("p", {},
+          link(`https://thodel.github.io/${KB[par][0]}-kirchenbuecher-data/#/person/${encodeURIComponent(id)}`, name), ` · ${KB[par][1]}`,
+          partner && year ? ` · ${t.kb_married.replace("{p}", partner).replace("{y}", year)}` : "", " ", tierBadge(tier),
           el("span", { class: "muted" }, ` — ${how}`))),
-        el("p", { class: "sub note" }, t.trub_note, " ", link("https://github.com/thodel/vernetzte-schweiz/blob/main/docs/trub.md", t.mw_doc))));
+        el("p", { class: "sub note" }, t.kb_note, " ", link("https://github.com/thodel/vernetzte-schweiz/blob/main/docs/kirchenbuecher.md", t.mw_doc))));
     }
     parts.push(personFrames(e));
     parts.push(timeline(e.r));

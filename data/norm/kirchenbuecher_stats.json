@@ -1,0 +1,30 @@
+{
+ "trub": {
+  "einheiten": 77,
+  "personen": 50,
+  "stufen": {
+   "möglich": 60,
+   "sicher": 13,
+   "wahrscheinlich": 4
+  },
+  "ohne_einheit": 0
+ },
+ "kallnach": {
+  "einheiten": 6,
+  "personen": 6,
+  "stufen": {
+   "möglich": 5,
+   "sicher": 1
+  },
+  "ohne_einheit": 0
+ },
+ "luthern": {
+  "einheiten": 7,
+  "personen": 6,
+  "stufen": {
+   "möglich": 5,
+   "wahrscheinlich": 3
+  },
+  "ohne_einheit": 0
+ }
+}

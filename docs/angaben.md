@@ -54,4 +54,4 @@ Je Einheit gelten diese Quellen, die sicherste zuerst. Jede ergibt eine Reihe vo
 Ausserdem zeigt die Seite einer Basler Einheit die Häuser des Historischen Grundbuchs Basel
 (EOS, etwa 1400–1700) an derselben Adresse: [eos.md](eos.md). Das ist dasselbe Haus, nicht dieselbe Person.
 
-Wer aus Trub im Emmental stammt, führt teils zu einer Person der dortigen Kirchenbücher: [trub.md](trub.md).
+Wer aus Trub, Kallnach oder Luthern stammt, führt teils zu einer Person der dortigen Kirchenbücher: [kirchenbuecher.md](kirchenbuecher.md).
