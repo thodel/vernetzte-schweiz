@@ -7,7 +7,7 @@ Adressbüchern von Basel, Aarau, Bern oder Lausanne. Die Seite einer solchen Ein
 |---|---|---|---:|---:|---:|
 | [Trub](https://thodel.github.io/trub-kirchenbuecher-data/) | Staatsarchiv Bern, K Trub 1–32 | Taufen der Auswärtigen 1842–1875 (18–20) und Ehen 1853–1875 (26, 27), sonst Proben | 77 | 77 | 50 |
 | [Kallnach](https://thodel.github.io/kallnach-kirchenbuecher-data/) | Staatsarchiv Bern, K Kallnach 1–11 | ganz, 1653–1875 | 6 | 6 | 6 |
-| [Luthern](https://thodel.github.io/luzern-kirchenbuecher-data/) | Staatsarchiv Luzern, FA 29/124–127 | 1834–1875 und Teile von 1781–1860 | 8 | 7 | 6 |
+| [Luthern](https://thodel.github.io/luzern-kirchenbuecher-data/) | Staatsarchiv Luzern, FA 29/124–127 | 1781–1875; ältere Bände noch nicht | 6 | 5 | 5 |
 
 Skript: [scripts/kirchenbuecher_link.py](../scripts/kirchenbuecher_link.py) → `links/kirchenbuecher_personen.csv`,
 `data/norm/kirchenbuecher_stats.json`. Gesucht wird in den Repos der Kirchenbücher (`scripts/link_vs.py`).
@@ -22,9 +22,9 @@ Verglichen wird das Paar mit den Eherodeln und den Eltern der Taufen, in angegli
 |---|---|---:|
 | sicher | beide Familiennamen, Vorname, Heimatort in der Pfarrei (bei Trub auch «Trueb», «Trubschachen», «Lauperswylviertel»), und Ehe- oder Taufrodel nennen die Stadt als Wohn-, Trau- oder Taufort | 14 |
 | wahrscheinlich | dasselbe, ohne die Stadt im Rodel | 7 |
-| möglich | beide Familiennamen und Vorname, Heimatort im Adressbuch nicht genannt; das Namenspaar ist auf beiden Seiten einmalig, höchstens 45 Jahre nach der Heirat. Oder (Telefonbuch der Gemeinde) Familienname und Vorname, in Trub dazu der Hof | 70 |
+| möglich | beide Familiennamen und Vorname, Heimatort im Adressbuch nicht genannt; das Namenspaar ist auf beiden Seiten einmalig, höchstens 45 Jahre nach der Heirat. Oder (Telefonbuch der Gemeinde) Familienname und Vorname, in Trub dazu der Hof | 68 |
 
-Zusammen 91 Zeilen. Das Feld `heirat` ist leer, wenn die eigene Trauung nicht bekannt ist.
+Zusammen 89 Zeilen. Das Feld `heirat` ist leer, wenn die eigene Trauung nicht bekannt ist.
 Beanspruchen mehrere gleichnamige Paare eine Einheit, gilt das besser belegte; bei Gleichstand bleibt es bei «möglich».
 Dasselbe Paar, das in den Rodeln doppelt erfasst ist (Vornamen beider passen, Väter widersprechen sich nicht), zählt als eines.
 

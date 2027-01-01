@@ -19,10 +19,10 @@
   "ohne_einheit": 0
  },
  "luthern": {
-  "einheiten": 7,
-  "personen": 6,
+  "einheiten": 5,
+  "personen": 5,
   "stufen": {
-   "möglich": 5,
+   "möglich": 3,
    "wahrscheinlich": 3
   },
   "ohne_einheit": 0
