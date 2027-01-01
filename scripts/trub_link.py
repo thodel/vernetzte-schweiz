@@ -2,7 +2,7 @@
 
     python scripts/trub_link.py PFAD/trub-kirchenbuecher-data   # → links/trub_personen.csv, data/norm/trub_stats.json
 
-Gesucht wird im Repo der Kirchenbücher (scripts/link_vs.py): Ein Paar aus einem Eherodel steht mit
+Gesucht wird im Repo der Kirchenbücher (scripts/link_vs.py): Ein Paar aus Ehe- oder Taufrodel steht mit
 beiden Familiennamen, dem Vornamen und dem Heimatort Trub im Adressbuch. Dieses Skript übernimmt das
 Ergebnis (links/vernetzte_schweiz.json) und ordnet die Einträge über ihre ID der **heutigen** Einheit
 zu; nach einem Neubau der Einheiten genügt darum ein neuer Lauf (docs/trub.md).
@@ -33,7 +33,7 @@ def rows(links: list[dict], names: dict[str, str], partners: dict[str, str], ent
                 continue
             r = out.setdefault((eid, x["p"]), {
                 "entity_id": eid, "person": x["p"], "name": names[x["p"]], "partner": partners.get(x["p"], ""),
-                "heirat": x["ym"] if x["q"] == "ab" else "", "stufe": x["g"], "beleg": "; ".join(x["why"]),
+                "heirat": x["ym"] if x["q"] == "ab" and x.get("h", True) else "", "stufe": x["g"], "beleg": "; ".join(x["why"]),
                 "quelle": x["q"], "eintraege": []})
             if TIERS[x["g"]] < TIERS[r["stufe"]]:
                 r["stufe"], r["beleg"] = x["g"], "; ".join(x["why"])
